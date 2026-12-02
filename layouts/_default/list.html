@@ -1,93 +1,61 @@
-{{- /* Interim list template (phase 1) for the blog, projects, tags and other sections.
-       Keeps the blog's Language and Category filters and the JS pagination (decision 5);
-       phase 5 gives this page its final Palung design. */ -}}
+{{- /* Every list page: the blog, projects, the About section, tags and categories.
+       Sky header, then a grid of cards on the sea. The blog keeps its Language and Category
+       filters and pages in the browser (decision 5, assets/js/list.js). */ -}}
 {{ define "main" }}
+{{- $isBlog := eq .Type "blog" }}
+{{- $pages := .Pages.ByDate.Reverse }}
+{{- if eq .Type "project" }}{{ $pages = .Pages.ByWeight }}{{ end }}
+{{- if eq .Kind "taxonomy" }}{{ $pages = .Pages.ByTitle }}{{ end }}
+{{- /* Paginate on every list page, as blist did, so /blog/page/2/ and the /page/1/ addresses keep existing. */}}
+{{- $paginator := .Paginate $pages 6 }}
+{{- $n := len $pages }}
+{{- $noun := "pages" }}
+{{- if $isBlog }}{{ $noun = "posts" }}{{ else if eq .Type "project" }}{{ $noun = "projects" }}{{ else if eq .Kind "taxonomy" }}{{ $noun = .Data.Plural }}{{ else if eq .Kind "term" }}{{ $noun = "posts" }}{{ end }}
 <section class="page-head on-sky">
   <div class="wrap">
+    {{- if eq .Kind "term" }}
+    <p class="crumbs"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a><span aria-hidden="true">/</span></p>
+    {{- end }}
     <h1 class="t-h1">{{ .Title }}</h1>
-    {{- with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+    <p class="lede">{{ with .Description }}{{ . }}{{ else }}{{ $n }} {{ $noun }}{{ if $isBlog }}, in English and Bahasa Indonesia{{ end }}.{{ end }}</p>
   </div>
 </section>
 {{ partial "wave-header.html" . }}
 
-<div class="wrap">
-  {{- if eq .Type "blog" }}
+<div class="wrap listing on-sea">
+  {{- if $isBlog }}
   <div class="filters" role="group" aria-label="Filter posts">
     <fieldset>
       <legend class="t-label">Language</legend>
-      <button type="button" class="toggle" data-filter="language" data-value="indonesian" aria-pressed="false">Indonesian</button>
-      <button type="button" class="toggle" data-filter="language" data-value="english" aria-pressed="false">English</button>
       <button type="button" class="toggle" data-filter="language" data-value="all" aria-pressed="true">All</button>
+      <button type="button" class="toggle" data-filter="language" data-value="english" aria-pressed="false">English</button>
+      <button type="button" class="toggle" data-filter="language" data-value="indonesian" aria-pressed="false">Indonesian</button>
     </fieldset>
     <fieldset>
       <legend class="t-label">Category</legend>
+      <button type="button" class="toggle" data-filter="category" data-value="all" aria-pressed="true">All</button>
       <button type="button" class="toggle" data-filter="category" data-value="professional" aria-pressed="false">Professional</button>
       <button type="button" class="toggle" data-filter="category" data-value="personal" aria-pressed="false">Personal</button>
-      <button type="button" class="toggle" data-filter="category" data-value="all" aria-pressed="true">All</button>
     </fieldset>
   </div>
+  <p class="filter-count" data-list-count aria-live="polite"></p>
+  {{- /* Without JavaScript every post shows; the script hides what the filters and page leave out. */}}
+  <ul class="cards" data-list data-start-page="{{ $paginator.PageNumber }}">
+    {{- range $i, $p := $pages }}
+    <li data-tags="{{ delimit ($p.Params.tags | default slice) " " | lower }}">{{ partial "card-post.html" (dict "page" $p "eager" (lt $i 3)) }}</li>
+    {{- end }}
+  </ul>
+  <p class="empty" data-list-empty hidden>No posts match these filters. <button type="button" class="linkish" data-list-reset>Show all posts</button></p>
+  <nav class="pager" aria-label="Pages" data-list-pager hidden></nav>
+  {{- with resources.Get "js/list.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2018") | fingerprint "sha384" }}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" defer></script>
   {{- end }}
-
-  {{- $pages := .Pages.ByDate.Reverse }}
-  {{- /* Paginate on every list page, as blist did, so /blog/page/2/ keeps existing;
-         the blog itself filters and pages in the browser. */}}
-  {{- $paginator := .Paginate $pages 6 }}
-  {{- if eq .Type "blog" }}
-  <div class="grid-cards" id="blog-grid" style="margin-top:24px">
-    {{- range $pages }}
-    <div class="blog-card" data-tags="{{ delimit (.Params.tags | default slice) " " }}">{{ partial "entry-card.html" . }}</div>
-    {{- end }}
-  </div>
-  <p id="empty-state" class="t-lede" hidden>No posts match these filters.</p>
-  <nav id="js-pagination" class="pager" aria-label="Pages"></nav>
-  <script>
-  (function () {
-    var filters = { category: "all", language: "all" };
-    var page = 1, perPage = 6;
-    var grid = document.getElementById("blog-grid");
-    var cards = Array.prototype.slice.call(grid.querySelectorAll(".blog-card"));
-    var buttons = Array.prototype.slice.call(document.querySelectorAll(".filters .toggle"));
-    var pager = document.getElementById("js-pagination");
-    var empty = document.getElementById("empty-state");
-
-    function matches(card) {
-      var tags = (card.dataset.tags || "").toLowerCase().split(" ");
-      return (filters.category === "all" || tags.indexOf(filters.category) > -1) &&
-             (filters.language === "all" || tags.indexOf(filters.language) > -1);
-    }
-    function render() {
-      var visible = cards.filter(matches);
-      var pages = Math.max(1, Math.ceil(visible.length / perPage));
-      if (page > pages) page = pages;
-      cards.forEach(function (c) { c.hidden = true; });
-      visible.slice((page - 1) * perPage, page * perPage).forEach(function (c) { c.hidden = false; });
-      empty.hidden = visible.length > 0;
-      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(filters[b.dataset.filter] === b.dataset.value)); });
-      pager.innerHTML = "";
-      if (pages > 1) {
-        for (var i = 1; i <= pages; i++) {
-          var b = document.createElement("button");
-          b.type = "button"; b.className = "toggle"; b.textContent = i;
-          b.setAttribute("aria-label", "Page " + i);
-          if (i === page) b.setAttribute("aria-current", "page");
-          b.setAttribute("aria-pressed", String(i === page));
-          b.addEventListener("click", (function (n) { return function () { page = n; render(); grid.scrollIntoView(); }; })(i));
-          pager.appendChild(b);
-        }
-      }
-    }
-    buttons.forEach(function (b) {
-      b.addEventListener("click", function () { filters[b.dataset.filter] = b.dataset.value; page = 1; render(); });
-    });
-    render();
-  })();
-  </script>
   {{- else }}
-  <div class="grid-cards">
-    {{- range $paginator.Pages }}
-    {{ partial "entry-card.html" . }}
+  <ul class="cards">
+    {{- range $i, $p := $paginator.Pages }}
+    <li>{{ partial "card-post.html" (dict "page" $p "eager" (lt $i 3)) }}</li>
     {{- end }}
-  </div>
+  </ul>
   {{ partial "pagination.html" . }}
   {{- end }}
 </div>

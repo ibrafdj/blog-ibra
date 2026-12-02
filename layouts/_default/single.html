@@ -7,7 +7,7 @@
 {{- if and site.Params.toc (ne .Params.toc false) }}{{ $toc = partial "toc.html" . | strings.TrimSpace }}{{ end }}
 {{- $tags := slice }}
 {{- range .Params.tags }}{{ if ne . "highlight" }}{{ $tags = $tags | append . }}{{ end }}{{ end }}
-<div class="post-page{{ if $toc }} has-toc{{ end }}">
+<div class="post-page section-{{ .Section | default "home" }}{{ if $toc }} has-toc{{ end }}">
 <section class="page-head on-sky">
   <div class="wrap">
     <div class="cols">

@@ -281,7 +281,8 @@ a.tag:hover { text-decoration: underline; }
   font-size: 15px;
   cursor: pointer;
 }
-.toggle[aria-pressed="true"] { background: var(--ibra-card); color: var(--ibra-card-text); border-color: var(--ibra-card); }
+/* pressed: a light tile on the sea in both modes, so the state reads at a glance */
+.toggle[aria-pressed="true"] { background: var(--ibra-on-sea); color: var(--ibra-ground-sea); border-color: var(--ibra-on-sea); }
 
 /* ---------------------------------------------------------------- header
    Sky bar: lockup left; links, CV pill and the theme toggle right.
@@ -709,9 +710,10 @@ body::before { /* paint the notch area the same colour as the bar */
 .pcard-post img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .pcard-post > *:not(img) { padding-inline: 20px; }
 .pcard-post .meta { font-size: 14px; font-weight: 600; color: var(--ground-muted); }
-.pcard-post h3 { font-size: 19px; line-height: 1.25; font-weight: 700; }
+.pcard-post > :first-child:not(img) { margin-top: 20px; }
+.pcard-post h2, .pcard-post h3 { font-size: 19px; line-height: 1.25; font-weight: 700; }
 .pcard-post p { font-size: 15.5px; color: var(--ground-muted); }
-.pcard-post:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.pcard-post:hover h2, .pcard-post:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
 
 /* placeholders: only rendered under hugo server (partials/todo.html) */
 .todo { display: inline-block; vertical-align: middle; justify-self: start; align-self: start; width: fit-content; padding: 0 6px; border: 1px dashed var(--ibra-navy); border-radius: 6px; background: var(--ibra-amber); color: var(--ibra-navy); font-size: 12px; font-weight: 700; line-height: 1.6; }
@@ -742,19 +744,32 @@ body::before { /* paint the notch area the same colour as the bar */
   .outputs li { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
 
-/* ---------------------------------------------------------------- listing (interim) */
-.grid-cards { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
-.entry { display: flex; flex-direction: column; border-radius: var(--ibra-radius-md); box-shadow: var(--site-shadow); overflow: hidden; text-decoration: none; }
-.on-sea a.entry, a.entry { color: var(--ibra-card-text); }
-.entry img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-.entry .entry-body { padding: 18px 20px 22px; display: grid; gap: 8px; }
-.entry h2, .entry h3 { font-size: 20px; font-weight: 700; }
-.entry p { color: var(--ibra-card-muted); font-size: 16px; line-height: 1.5; }
-.entry:hover h2, .entry:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
-.filters { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+/* ---------------------------------------------------------------- list pages
+   Blog, projects, tags: sky header, then cards on the sea. Blog filters are square toggles. */
+.listing { padding-block: 28px 8px; }
+.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cards > li { min-width: 0; display: grid; }
+.cards > li[hidden] { display: none; }
+@media (max-width: 900px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .cards { grid-template-columns: minmax(0, 1fr); } }
+.filters { display: flex; flex-wrap: wrap; gap: 14px 32px; margin-bottom: 24px; }
 .filters fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.filters legend { float: left; margin-right: 6px; }
+.filters legend { float: left; margin-right: 6px; color: var(--ground-muted); }
+.filters legend + * { clear: none; }
+.toggle { color: inherit; }
+.filter-count { margin: -10px 0 16px; font-size: 15px; font-weight: 600; color: var(--ground-muted); }
+.filter-count:empty { display: none; }
+.empty { padding: 24px 0; font-size: 18px; }
+.linkish { padding: 0; border: 0; background: none; color: var(--ground-link); font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; min-height: 44px; }
 .pager { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 32px; }
+.pager .toggle { display: inline-grid; place-items: center; min-width: 44px; text-decoration: none; }
+.pager .toggle[aria-current="page"] { background: var(--ibra-on-sea); color: var(--ibra-ground-sea); border-color: var(--ibra-on-sea); }
+
+/* About: the portrait at the top of the page stays portrait-sized */
+.section-page .prose > figure:first-child { max-width: 300px; margin-top: 0; }
+
+/* 404 */
+.lost { padding-block: 32px 16px; display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------------------------------------------------------------- motion */
 @media (prefers-reduced-motion: no-preference) {

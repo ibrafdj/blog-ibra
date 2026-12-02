@@ -31,7 +31,7 @@
   <section class="block" id="writing" aria-labelledby="h-writing">
     <div class="label"><h2 id="h-writing">Notes from the field</h2><a class="more" href="{{ "blog/" | relURL }}">All posts</a></div>
     <div class="posts">
-      {{- range first 3 $posts }}{{ partial "home/post-card.html" . }}{{ end }}
+      {{- range first 3 $posts }}{{ partial "card-post.html" (dict "page" . "h" "h3") }}{{ end }}
     </div>
   </section>
 </div>

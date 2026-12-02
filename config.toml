@@ -2,8 +2,7 @@ baseurl = "https://ibrafdj.com/"
 metaDataFormat = "yaml"
 title = "ibrafdj"
 locale = "en"
-# No theme: every template lives in layouts/ (Palung redesign). The blist submodule
-# stays checked in, unused, until the cleanup phase removes it.
+# No theme: every template lives in layouts/ (Palung redesign).
  
 # Header links (Blog, Projects, About, CV; decision 4). "Book a call" lives in the landing header.
 [[menu.main]]

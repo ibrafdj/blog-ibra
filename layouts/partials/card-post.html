@@ -1,0 +1,18 @@
+{{- /* Listing card for a post, project or taxonomy term. Used on the landing page and every list page.
+       dict: page, h (heading tag, default "h2"), eager (bool, first row of a listing) */ -}}
+{{- $p := .page }}{{ $h := .h | default "h2" }}
+{{- $img := "" }}
+{{- with $p.Params.thumbnail }}{{ $img = . }}{{ end }}
+<a class="pcard-post on-sky" href="{{ $p.RelPermalink }}">
+  {{- with $img }}<img src="{{ . | relURL }}" alt=""{{ if not $.eager }} loading="lazy"{{ end }} decoding="async">{{ end }}
+  {{ printf "<%s>" $h | safeHTML }}{{ $p.Params.landing.title | default $p.Title }}{{ printf "</%s>" $h | safeHTML }}
+  {{- if eq $p.Kind "term" }}
+  <span class="meta">{{ len $p.Pages }} {{ cond (eq (len $p.Pages) 1) "post" "posts" }}</span>
+  {{- else if eq $p.Section "blog" }}
+  <span class="meta">{{ if eq $p.Params.language "indonesian" }}Bahasa Indonesia · {{ else if eq $p.Params.language "english" }}English · {{ end }}<time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "Jan 2006" }}</time></span>
+  {{- else if eq $p.Section "project" }}
+  <span class="meta">Project · {{ $p.Date.Format "2006" }}</span>
+  {{- end }}
+  {{- with $p.Params.landing.summary | default $p.Description }}<p>{{ . }}</p>{{ end }}
+</a>
+{{- /* chomp */ -}}

@@ -1,0 +1,3 @@
+Leaflet.awesome-markers 2.0.2 by Lennard Voogdt, MIT licence.
+Copied from the npm package drmonty-leaflet-awesome-markers@2.0.2 (js/ and css/), self-hosted so the
+map page does not load an unhashed script from a CDN.

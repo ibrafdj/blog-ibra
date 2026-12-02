@@ -1,6 +1,0 @@
-<a class="pcard-post on-sky" href="{{ .RelPermalink }}">
-  {{- with .Params.thumbnail }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async">{{ end }}
-  <h3>{{ .Title }}</h3>
-  <span class="meta">{{ if eq .Params.language "indonesian" }}Bahasa Indonesia{{ else if eq .Params.language "english" }}English{{ end }} · {{ .Date.Format "Jan 2006" }}</span>
-  {{- with .Description }}<p>{{ . }}</p>{{ end }}
-</a>
