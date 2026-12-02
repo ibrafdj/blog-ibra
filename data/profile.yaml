@@ -1,0 +1,21 @@
+# Landing page header. A value of todo is a placeholder: it shows as a yellow "to do" tag
+# under `hugo server` and is left out of the live site.
+name: "Ibrahim Fadhil Djauhari"
+role: "Underwater Robotics Engineer"
+lede: "Robotics lead, now a PhD researcher at the Ocean Perception Lab."
+portrait: "images/portrait.jpg"          # in assets/
+portrait_alt: "Ibrahim Fadhil Djauhari in a hard hat and hi-vis jacket on a boat"
+email: "ibrafdj@gmail.com"
+booking_url: "https://zcal.co/ibrafdj/meet"
+
+# "My PhD research" card
+research:
+  title: "Low-cost robots that see the seafloor"
+  summary: >-
+    Ships still rely on expendable CTD probes and drop cameras to sample the water column
+    and the seabed. My PhD at the Ocean Perception Lab explores how one low-cost, rapidly
+    deployable robot could do both, building on the lab's
+    [DriftCam](https://www.oceanperception.com), at sea since 2021. The exact focus is being
+    set in year 1.
+  # PhD research page ("Read about my PhD research"): replace todo with its URL
+  url: todo

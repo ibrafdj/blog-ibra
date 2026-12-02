@@ -8,6 +8,22 @@ date: "2020-01-01"
 # language: "english"
 thumbnail: "/project/itb-hug.jpg"
 hideMeta: true
+weight: 2
+landing:
+  title: "Hybrid Underwater Glider (ITB-HUG)"
+  summary: "Navigation, guidance and control for an AUV that switches between low-power gliding and thruster propulsion."
+  more: "Read more"
+gallery:
+  - src: hug-pool.jpg
+    alt: "ITB Hybrid Underwater Glider in a test pool"
+# outputs: number todo = patent number still to supply (title shows without it on the live site)
+outputs:
+  - kind: "Patent · ID"
+    text: "Navigation system and method for a hybrid autonomous underwater glider."
+    number: todo
+  - kind: "Patent · ID"
+    text: "Device and method for propelling and guiding a hybrid autonomous underwater glider."
+    number: todo
 ---
 
 A HUG can switch between moving in a low-power glide mode and a high-precision propulsion mode. This hybrid movement allows it to maximize its survey duration by first travelling to the survey site in glide mode, then switch to propulsion mode while surveying the site.

@@ -1,40 +1,38 @@
-{{- /* Interim homepage (phase 1): same content as before (intro, projects, featured writing)
-       on the Palung grounds. Phase 4 replaces it with the landing page from the mockup. */ -}}
+{{- /* Landing page: compact header, then four sections on the sea. Copy lives in data/
+       (profile, funders, updates, experience) and in the project front matter. */ -}}
 {{ define "main" }}
-<section class="page-head on-sky">
-  <div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px">
-    {{- with site.Params.introPhoto }}
-    <img src="{{ . | relURL }}" alt="Portrait of Ibrahim Fadhil Djauhari" width="112" height="112" style="width:112px;height:112px;border-radius:50%;object-fit:cover">
-    {{- end }}
-    <div class="stack" style="--stack:8px;flex:1 1 320px">
-      <p class="t-h3">Ibrahim Fadhil Djauhari</p>
-      <h1 class="t-display">Underwater Robotics Engineer</h1>
-      {{- with site.Params.introSubtitle }}<p class="lede">{{ . }}</p>{{ end }}
-    </div>
-  </div>
-</section>
+{{ partial "home/hero.html" . }}
 {{ partial "wave-header.html" . }}
 
-<div class="wrap stack" style="--stack:48px">
-  {{- $projects := where site.RegularPages.ByDate.Reverse "Type" "project" }}
-  {{- with $projects }}
-  <section class="stack" aria-labelledby="h-projects">
-    <h2 id="h-projects" class="t-h2">Projects</h2>
-    <div class="grid-cards">
-      {{- range first 6 . }}{{ partial "entry-card.html" . }}{{ end }}
+<div class="wrap home">
+  <section class="block" id="research" aria-labelledby="h-research">
+    <div class="label"><h2 id="h-research">My PhD research</h2></div>
+    <div class="row1">
+      {{ partial "home/research.html" . }}
+      {{ partial "home/updates.html" . }}
     </div>
   </section>
-  {{- end }}
 
-  {{- $featured := where (where site.RegularPages.ByDate.Reverse "Type" "blog") "Params.tags" "intersect" (slice "highlight") }}
-  {{- with $featured }}
-  <section class="stack" aria-labelledby="h-writing">
-    <h2 id="h-writing" class="t-h2">Notes from the field</h2>
-    <div class="grid-cards">
-      {{- range first 3 . }}{{ partial "entry-card.html" . }}{{ end }}
+  {{- $projects := sort (where site.RegularPages "Type" "project") "Weight" }}
+  <section class="block" id="projects" aria-labelledby="h-projects">
+    <div class="label"><h2 id="h-projects">Robots I've taken to sea</h2><a class="more" href="{{ "project/" | relURL }}">All projects</a></div>
+    {{- range first 1 (where $projects "Params.featured" true) }}{{ partial "home/featured-project.html" . }}{{ end }}
+    <div class="pair">
+      {{- range first 2 (where $projects "Params.featured" "!=" true) }}{{ partial "home/project-card.html" . }}{{ end }}
     </div>
-    <p><a class="btn" href="{{ "blog/" | relURL }}">All posts</a></p>
   </section>
-  {{- end }}
+
+  <section class="block" id="experience" aria-labelledby="h-experience">
+    <div class="label"><h2 id="h-experience">Leading engineering teams</h2></div>
+    {{ partial "home/experience.html" . }}
+  </section>
+
+  {{- $posts := where (where site.RegularPages.ByDate.Reverse "Type" "blog") "Params.tags" "intersect" (slice "highlight") }}
+  <section class="block" id="writing" aria-labelledby="h-writing">
+    <div class="label"><h2 id="h-writing">Notes from the field</h2><a class="more" href="{{ "blog/" | relURL }}">All posts</a></div>
+    <div class="posts">
+      {{- range first 3 $posts }}{{ partial "home/post-card.html" . }}{{ end }}
+    </div>
+  </section>
 </div>
 {{ end }}

@@ -1,0 +1,37 @@
+# "Leading engineering teams" on the landing page.
+feature:
+  title: "Lead Robotics Engineer at eBdesk Teknologi"
+  summary: "I founded the group's first robotics and IoT team and ran its projects end to end, from hiring and procurement to field safety."
+  facts:
+    - value: "1→9"
+      label: "engineers hired and led"
+    - value: "19"
+      label: "projects with stage-gate decisions"
+    - value: "IDR 3B+"
+      label: "of assets managed"
+  points:
+    - "Developed a mesh telemetry radio for drone swarms, 30% cheaper than commercial modules and the company's first patent application."
+    - "Led work across drone swarms, LoRa and Wi-Fi HaLow mesh radio, IoT and autonomous ground robots."
+    - "Wrote risk assessments for drone operations covering 25 hazards, cutting residual risk for LiPo charging from 15 to 8."
+  # Photos: replace todo with a path in assets/images/ and add alt text.
+  # While any is todo, the live site hides the photo column and the copy spans the card.
+  photos:
+    - src: todo
+      alt: "The robotics and IoT team"
+    - src: todo
+      alt: "Robots in the field"
+    - src: todo
+      alt: "Lab or test setup"
+roles:
+  - years: "2025"
+    title: "ROV Operator"
+    org: "Rovostech"
+  - years: "2024 to 2025"
+    title: "Research Assistant"
+    org: "University of Southampton"
+  - years: "2021 to 2023"
+    title: "Cloud Middleware Engineer"
+    org: "Samsung R&D Indonesia"
+  - years: "2020 to 2023"
+    title: "Research Assistant"
+    org: "Control & Computer Systems Lab, ITB"

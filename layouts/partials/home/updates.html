@@ -1,0 +1,21 @@
+{{- $u := hugo.Data.updates }}
+<section class="card on-sky updates" aria-labelledby="h-updates">
+  <h3 id="h-updates">Latest updates</h3>
+  <p class="legend"><span><i class="amb"></i>Papers and talks</span><span><i></i>Milestones</span></p>
+  <ol>
+    {{- $shown := 0 }}
+    {{- range $u.items }}
+      {{- $complete := and (partial "is-set.html" .date) (partial "is-set.html" .text) (or (not .link) (partial "is-set.html" .link)) }}
+      {{- if and (lt $shown 5) (or $complete hugo.IsServer) }}
+      {{- $shown = add $shown 1 }}
+    <li{{ if in (slice "Paper" "Talk") .kind }} class="paper"{{ end }}>
+      <div>{{ if partial "is-set.html" .date }}<time>{{ .date }}</time>{{ else }}{{ partial "todo.html" "date" }}{{ end }}<span class="kind">{{ .kind }}</span></div>
+      <p>{{ if partial "is-set.html" .link }}<a href="{{ .link }}">{{ .text }}</a>{{ else }}{{ .text }}{{ if .link }} {{ partial "todo.html" "link" }}{{ end }}{{ end }}</p>
+    </li>
+      {{- end }}
+    {{- end }}
+  </ol>
+  {{- if partial "is-set.html" $u.all_url }}
+  <a class="more" href="{{ $u.all_url }}">All updates</a>
+  {{- else }}{{ partial "todo.html" "All updates page" }}{{ end }}
+</section>

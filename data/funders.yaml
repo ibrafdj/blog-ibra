@@ -1,0 +1,8 @@
+# "Funded by" row on the PhD card. logo: todo shows the name as text until a logo file
+# (put it in assets/images/funders/ and give its path here) is supplied.
+- name: LPDP
+  logo: todo
+- name: SMMI
+  logo: todo
+- name: Sonardyne
+  logo: todo

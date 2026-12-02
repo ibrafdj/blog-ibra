@@ -1,0 +1,21 @@
+{{- $p := hugo.Data.profile }}
+<section class="hero on-sky">
+  <div class="wrap">
+    {{- with resources.Get $p.portrait }}
+    <div class="portrait">{{ partial "pic.html" (dict "res" (.Crop "448x448 Center") "alt" $p.portrait_alt "width" 112 "eager" true) }}</div>
+    {{- end }}
+    <div class="hero-copy">
+      <h1><span class="hi">{{ $p.name }}</span>{{ $p.role }}</h1>
+      <p class="lede">{{ $p.lede }}</p>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn--sm" href="{{ $p.booking_url }}">{{ partial "icon.html" "calendar" }}Book a call</a>
+      <a class="btn btn--sm btn--navy btn--mail" href="mailto:{{ $p.email }}" data-copy-email="{{ $p.email }}" title="Copy email: {{ $p.email }}" aria-label="Copy email address {{ $p.email }}">{{ partial "icon.html" "mail" }}Email</a>
+      <div class="icons">
+        {{- range where hugo.Data.social "sheet" true }}
+        <a href="{{ .url }}" title="{{ .name }}" aria-label="{{ .name }}">{{ partial "icon.html" .icon }}</a>
+        {{- end }}
+      </div>
+    </div>
+  </div>
+</section>

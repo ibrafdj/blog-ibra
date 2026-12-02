@@ -1,0 +1,2 @@
+{{- /* true when a data value is filled in: present and not the placeholder "todo". */ -}}
+{{- return (and . (ne (string .) "todo")) -}}

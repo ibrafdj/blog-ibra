@@ -8,6 +8,40 @@ date: "2025-01-01"
 # language: "english"
 thumbnail: "/project/auv-visual-subsea-cable-tracking.jpg"
 hideMeta: true
+featured: true
+weight: 1
+landing:
+  title: "AUV that finds and follows subsea cables"
+  summary: "A real-time system that lets an AUV detect a cable in its camera feed, follow it, and search for it again where it is buried, using a graph-SLAM map of the route. Tested at sea on a Sparus II off Plymouth."
+# Plymouth sea-trial video: replace todo with the YouTube URL. Until then the still shows without a play label.
+video: todo
+gallery:
+  - src: cable-plymouth-deck.jpg
+    alt: "Ibrahim on deck with the Sparus II AUV before a sea trial off Plymouth"
+  - src: cable-seabed.jpg
+    alt: "Seabed images with an orange cable visible"
+  - src: cable-route-map.jpg
+    alt: "Graph-SLAM cable route update diagram"
+  - src: cable-towing-tank.jpg
+    alt: "Ibrahim with the AUV at the towing tank"
+facts:
+  - value: "60%"
+    label: "of a 110 m cable observed at sea"
+  - value: "2 × 4"
+    label: "days of sea trials"
+  - value: "3"
+    label: "papers, incl. a Q1 journal"
+# outputs: kind, text, doi. A value of todo stays hidden on the live site.
+outputs:
+  - kind: "Journal · Q1"
+    text: todo
+    doi: todo
+  - kind: "IEEE UT 2025"
+    text: "Subsea Cable Search and Path Estimation Using Graph SLAM for AUV-Based Inspection."
+    doi: "https://doi.org/10.1109/UT61067.2025.10947380"
+  - kind: "IEEE AUV 2024"
+    text: "Real-time Subsea Communication Cable Detection for AUV-based Inspection."
+    doi: "https://doi.org/10.1109/AUV61864.2024.11030782"
 ---
 
 This research project is done with the [Ocean Perception Lab](https://www.oceanperception.com) at the University of Southampton. The cover image shows how an AUV can update its estimation of the cable map based on new observations [^1].
