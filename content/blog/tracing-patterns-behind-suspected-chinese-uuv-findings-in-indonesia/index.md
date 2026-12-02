@@ -8,18 +8,16 @@ tags:
   - "english"
   - "professional"
   - "highlight"
+translationKey: "uuv-findings-indonesia"
 language: "english"
 thumbnail: "/blog/auv_intrusion_map.png"
 ---
 
 > Note: **This article is accompanied by an [interactive map](/uuv-discoveries-map-indonesia/)!**
-> 
-> Baca artikel ini dalam [Bahasa Indonesia](/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/)
 
 Four years ago, when I applied for the Indonesia Endowment Fund for Education Agency (LPDP) scholarship for my master's studies, I wrote about the state of Indonesia's underwater security:
 
-{{<img caption="Excerpt from my application essay for the LPDP master's scholarship (2022)"
-src="/blog/uuv-discoveries/essay_lpdp_2022.png" >}}
+![Excerpt from my application essay for the LPDP master's scholarship (2022)](/blog/uuv-discoveries/essay_lpdp_2022.png "Excerpt from my application essay for the LPDP master's scholarship (2022)")
 
 Fast forward four years later, to three weeks ago. On Monday, April 6, 2026, a device suspected to be a Chinese Autonomous/Unmanned Underwater Vehicle (AUV/UUV) was discovered off the island of Gili Trawangan, Lombok.
 
@@ -31,53 +29,39 @@ This writing serves as a follow-up and concrete contribution to the issue I firs
 
 ### Poto Island, Bintan Regency, Riau Islands (March 2019)
 
-{{<img caption="Discovery of the device on Poto Island (2019)"
-source="[Harian Kepri](https://www.hariankepri.com/benda-asing-temuan-warga-mirip-torpedo-ternyata-itu-drone-laut/)"
-src="https://www.hariankepri.com/wp-content/uploads/2019/03/IMG-20190326-WA0085.jpg" >}}
+![Discovery of the device on Poto Island (2019)](https://www.hariankepri.com/wp-content/uploads/2019/03/IMG-20190326-WA0085.jpg "Discovery of the device on Poto Island (2019) Source: [Harian Kepri](https://www.hariankepri.com/benda-asing-temuan-warga-mirip-torpedo-ternyata-itu-drone-laut/)")
 
 The first discovery occurred in the waters off Tenggel village, Poto Island. A fisherman found a yellow, torpedo-shaped winged device, roughly two meters long, floating on the surface. Local military personnel then secured the device for further identification [^3].
 
 ### Masalembu Islands, Sumenep Regency, East Java (January 2020)
 
-{{<img caption="Discovery of the device in the Masalembu Islands (2020)"
-source="[Portal Madura](https://portalmadura.com/benda-mirip-rudal-gegerkan-nelayan-masalembu-sumenep-218981/)"
-src="https://portalmadura.com/wp-content/uploads/2020/01/Benda-mirip-rudal.webp" >}}
+![Discovery of the device in the Masalembu Islands (2020)](https://portalmadura.com/wp-content/uploads/2020/01/Benda-mirip-rudal.webp "Discovery of the device in the Masalembu Islands (2020) Source: [Portal Madura](https://portalmadura.com/benda-mirip-rudal-gegerkan-nelayan-masalembu-sumenep-218981/)")
 
 Fishermen in Masalembu found a missile-like device: yellow, very heavy, bearing Chinese characters, two camera-like objects, a red button, and cables. The device was found at sea about two miles from shore and towed to the beach. One night later, locals pushed it back out to sea, fearing the "missile" might explode [^4].
 
 ### Pasimarannu District, Selayar Islands, South Sulawesi (December 2020)
 
-{{<img caption="Discovery of the device in the Selayar Islands (2020)"
-source="[Detik](https://news.detik.com/berita/d-5312598/benda-mirip-rudal-dan-terpasang-kamera-ditemukan-nelayan-di-laut-selayar)"
-src="https://akcdn.detik.net.id/community/media/visual/2020/12/28/benda-asing-mirip-rudal-dan-terpasang-kamera-ditemukan-di-laut-selayar-dok-istimewa_169.jpeg?w=700&q=90" >}}
+![Discovery of the device in the Selayar Islands (2020)](https://akcdn.detik.net.id/community/media/visual/2020/12/28/benda-asing-mirip-rudal-dan-terpasang-kamera-ditemukan-di-laut-selayar-dok-istimewa_169.jpeg?w=700&q=90 "Discovery of the device in the Selayar Islands (2020) Source: [Detik](https://news.detik.com/berita/d-5312598/benda-mirip-rudal-dan-terpasang-kamera-ditemukan-nelayan-di-laut-selayar)")
 
 A fisherman named Saerudin (60) found a missile-like device with two wings each 50 cm long, an 18 cm tail fin, a 93 cm rear antenna, and a body length of 225 cm. Six days after the discovery, military personnel secured the device [^5].
 
 ### Air Putih Village, Anambas Islands, Riau Islands (January 2021)
 
-{{<img caption="Discovery of the device in the Anambas Islands (2021)"
-source="[Warta Kepri](https://wartakepri.co.id/2021/01/20/heboh-warga-desa-air-putih-anambas-temukan-benda-mirip-roket-pelacak/)"
-src="https://wartakepri.co.id/wp-content/uploads/2021/01/Roket-Pantai-Anambas.jpg" >}}
+![Discovery of the device in the Anambas Islands (2021)](https://wartakepri.co.id/wp-content/uploads/2021/01/Roket-Pantai-Anambas.jpg "Discovery of the device in the Anambas Islands (2021) Source: [Warta Kepri](https://wartakepri.co.id/2021/01/20/heboh-warga-desa-air-putih-anambas-temukan-benda-mirip-roket-pelacak/)")
 
 Residents of Air Putih village, East Siantan, found a blue cylindrical object on the beach. It was 1.5 meters long and weighed 25 kg. One end was open, and the other had a small four-blade propeller, with a metal plate bearing Chinese characters [^61]. The device was subsequently secured by local military authorities.
 
-{{<img caption="Chinese characters engraved on the device found in the Anambas Islands"
-source="[Kumparan](https://kumparan.com/kepripedia/warga-anambas-kepri-temukan-benda-mirip-rudal-bertulisan-china-1v1JZOGzftA/1)"
-src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_1024/v1611201046/k0r510ubnumjpyxkdttj.jpg" >}}
+![Chinese characters engraved on the device found in the Anambas Islands](https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_1024/v1611201046/k0r510ubnumjpyxkdttj.jpg "Chinese characters engraved on the device found in the Anambas Islands Source: [Kumparan](https://kumparan.com/kepripedia/warga-anambas-kepri-temukan-benda-mirip-rudal-bertulisan-china-1v1JZOGzftA/1)")
 
 ### South Mataru Village, Alor Island, East Nusa Tenggara (March 2022)
 
-{{<img caption="Discovery of the device in South Mataru Village (2022)"
-source="[Kata NTT](https://www.katantt.com/artikel/44390/warga-di-alor-heboh-dengan-penemuan-benda-asing-mirip-bahan-peledak/)"
-src="https://www.katantt.com/webmin/images/posts/1/2022/2022-03-30/2383e51324efa1de66ac51bf18dbeb32_1.jpeg" >}}
+![Discovery of the device in South Mataru Village (2022)](https://www.katantt.com/webmin/images/posts/1/2022/2022-03-30/2383e51324efa1de66ac51bf18dbeb32_1.jpeg "Discovery of the device in South Mataru Village (2022) Source: [Kata NTT](https://www.katantt.com/artikel/44390/warga-di-alor-heboh-dengan-penemuan-benda-asing-mirip-bahan-peledak/)")
 
 A resident named Bernadus Kamata (42) found a missile-like device washed ashore at Kalunan beach. The device was 2.5 m long and made of dense fiberglass. It was subsequently secured by local military personnel [^6].
 
 ### Gili Trawangan, Lombok, West Nusa Tenggara (April 2026)
 
-{{<img caption="Discovery of the device on Gili Trawangan island (2026)"
-source="[SCMP](https://www.scmp.com/week-asia/politics/article/3350349/chinese-drone-exposes-indonesias-insufficient-undersea-capabilities)"
-src="https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/04/16/520d0b5d-d27f-4257-80cf-d94a68e441cd_f845a592.jpg" >}}
+![Discovery of the device on Gili Trawangan island (2026)](https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/04/16/520d0b5d-d27f-4257-80cf-d94a68e441cd_f845a592.jpg "Discovery of the device on Gili Trawangan island (2026) Source: [SCMP](https://www.scmp.com/week-asia/politics/article/3350349/chinese-drone-exposes-indonesias-insufficient-undersea-capabilities)")
 
 A fisherman named Ariyanto (38) found a UUV-like device in the waters of the North Trawangan Strait, 10 miles from Gili Trawangan island. The device was 3.8 m long and notably different in shape from the previously discovered devices. Its body bore the inscription "CSIC" along with Chinese characters. The device has been secured by the Navy at Lanal Mataram [^7].
 
@@ -102,16 +86,13 @@ Among the six discoveries, three types of UUV can be identified: Underwater Glid
 
 ### Sea Wing (Haiyi) Underwater Glider
 
-{{<img caption="Sea Wing (Haiyi) UUV"
-src="/blog/uuv-discoveries/haiyi.jpg" >}}
+![Sea Wing (Haiyi) UUV](/blog/uuv-discoveries/haiyi.jpg "Sea Wing (Haiyi) UUV")
 
 The first three devices (2019–2020) are strongly suspected to be **Sea Wing (Haiyi)** UUVs, an underwater glider developed by the Shenyang Institute of Automation, Chinese Academy of Sciences. All three can be identified by three identical features: the sensor configuration at the nose of the device, the wing position on the body, and the long antenna at the tail. The fifth device (2022) closely resembles an underwater glider in form but is not exactly the same as the Sea Wing, its wings are positioned too close to the tail side, unlike the Sea Wing's more centrally positioned wings.
 
 Underwater gliders can travel long distances to collect subsea data, covering tens to hundreds of kilometers. They do not use propellers to move forward. Instead, they move by gliding, controlling their buoyancy.
 
-{{<img caption="Glide motion used to propel an <i>underwater glider</i>"
-source="[SeaGlide](http://seaglide.org/about)"
-src="https://images.squarespace-cdn.com/content/v1/52f69916e4b0393d858e6f9f/1391897542872-AHSFKSCSSGJ9WF7VMAZ4/GliderMecnaicsOverview.png?format=2500w" >}}
+![Glide motion used to propel an underwater glider](https://images.squarespace-cdn.com/content/v1/52f69916e4b0393d858e6f9f/1391897542872-AHSFKSCSSGJ9WF7VMAZ4/GliderMecnaicsOverview.png?format=2500w "Glide motion used to propel an <i>underwater glider</i> Source: [SeaGlide](http://seaglide.org/about)")
 
 Buoyancy is controlled using a buoyancy engine, a pump that transfers fluid from an internal reservoir to an external bladder. When the bladder expands, the vehicle's volume increases and its effective mass becomes lighter than water, causing it to rise to the surface. Conversely, when the bladder deflates, the vehicle sinks. The two wings convert this vertical motion into forward thrust, exactly like an airplane's wings. The full specifications of the Sea Wing UUV is as follows [^107]:
 
@@ -128,15 +109,11 @@ Buoyancy is controlled using a buoyancy engine, a pump that transfers fluid from
 
 ### Profiling Float? (2021)
 
-{{<img caption="Suspected components of the <i>Profiling Float</i> device found on Anambas Island (2021)"
-source="[Covert Shores](https://www.hisutton.com/Object-found-on-Indonesian-beach.html)"
-src="https://www.hisutton.com/images/China-Sensor-Float-Indonesia-Jan19-2021.jpg" >}}
+![Suspected components of the Profiling Float device found on Anambas Island (2021)](https://www.hisutton.com/images/China-Sensor-Float-Indonesia-Jan19-2021.jpg "Suspected components of the <i>Profiling Float</i> device found on Anambas Island (2021) Source: [Covert Shores](https://www.hisutton.com/Object-found-on-Indonesian-beach.html)")
 
 Several features of the device found in 2021 resemble a profiling float, commonly known as an Argo float [^9]. A profiling float is a device that collects subsea data over an extended period at a specific location. It moves up and down beneath the surface while collecting data at various depth levels. This device **cannot propel itself forward**, it can only drift with ocean currents.
 
-{{<img caption="How a <i>Profiling Float</i> works"
-source="[Argo](https://argo.ucsd.edu/how-do-floats-work/)"
-src="https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/06/float_cycle_1.png" >}}
+![How a Profiling Float works](https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/06/float_cycle_1.png "How a <i>Profiling Float</i> works Source: [Argo](https://argo.ucsd.edu/how-do-floats-work/)")
 
 However, no specific profiling float model exactly matches the device found on Anambas Island. Furthermore, several features of the discovered device are inconsistent with typical profiling float designs. First, the discovered device used a propeller at its lower end. Profiling floats generally move up and down in the water by controlling buoyancy using a buoyancy engine (the same as an underwater glider), not a propeller. Second, no data-collection sensors such as a CTD were found on the body of the discovered device, unlike the Sea Wing UUV discoveries where the primary sensors were still intact.
 
@@ -144,15 +121,11 @@ Therefore, the theory that the device found in the Anambas Islands (2021) is a p
 
 ### Deep-Sea Real-Time Transmission Mooring System (2026)
 
-{{<img caption="The <i>Deep-Sea Real-Time Transmission Mooring System</i> device from CSIC"
-source="[Qingdao Hishun Ocean Equipment Co., Ltd.](https://www.qdhisun.com/pd.jsp?fromColId=106&id=15)"
-src="/blog/uuv-discoveries/subbuoy.jpg" >}}
+![The Deep-Sea Real-Time Transmission Mooring System device from CSIC](/blog/uuv-discoveries/subbuoy.jpg "The <i>Deep-Sea Real-Time Transmission Mooring System</i> device from CSIC Source: [Qingdao Hishun Ocean Equipment Co., Ltd.](https://www.qdhisun.com/pd.jsp?fromColId=106&id=15)")
 
 The device found at Gili Trawangan (2026) has been identified as a Sub-buoy or Deep-Sea Real-Time Transmission Mooring System, developed by the 710 / Yichang Research Institute, part of China Shipbuilding Industry Corporation (CSIC). This system has been under testing since 2016 by the Institute of Oceanology, Chinese Academy of Sciences, and at that time successfully transmitted deep-sea data in real time for 190 days from the Western Pacific [^10].
 
-{{<img caption="Diagram of the Deep-Sea Real-Time Transmission Mooring System"
-source="Chen, S., Li, X. (2022). Underwater Information Sensing Technology. In: Cui, W., Fu, S., Hu, Z. (eds) Encyclopedia of Ocean Engineering."
-src="/blog/uuv-discoveries/subbuoy-diagram.png" >}}
+![Diagram of the Deep-Sea Real-Time Transmission Mooring System](/blog/uuv-discoveries/subbuoy-diagram.png "Diagram of the Deep-Sea Real-Time Transmission Mooring System Source: Chen, S., Li, X. (2022). Underwater Information Sensing Technology. In: Cui, W., Fu, S., Hu, Z. (eds) Encyclopedia of Ocean Engineering.")
 
 Unlike the profiling float, this device cannot move forward, and unlike the underwater glider, it also cannot move up or down. This device is **completely stationary** and must be installed in a fixed position. It can only be moored to the seabed with an anchor and mooring line, with an endurance of up to 12 months. It can operate at depths of 4,000 meters below the surface, but can be moored at depths of 80–300 m from the surface [^11].
 
@@ -160,10 +133,10 @@ This device carries two ADCPs (300 kHz and 75 kHz), one CTD, and one acoustic se
 
 ## Tracing the Pattern of UUV Discoveries
 
-<iframe id="uuv-discoveries-map-indonesia" title="Map of Suspected Chinese UUV Discoveries in Indonesia 2019--2026" src="/uuv-discoveries-map-indonesia/?lang=en" style="width: 100%; height: clamp(350px, 35vh, 600px); border: none; border-radius: 8px; margin: 1rem 0;"></iframe>
-<p style="text-align: center; font-size: 0.9em; color: gray; margin-top: -1rem;">
-  Map of Suspected Chinese UUV Discoveries in Indonesia 2019–2026. Open the full map <a href="/uuv-discoveries-map-indonesia/?lang=en" target="_blank" rel="noopener noreferrer">here.</a>
-</p>
+<figure class="map-embed">
+<iframe id="uuv-discoveries-map-indonesia" title="Map of Suspected Chinese UUV Discoveries in Indonesia 2019--2026" src="/uuv-discoveries-map-indonesia/?lang=en" loading="lazy"></iframe>
+<figcaption>Map of Suspected Chinese UUV Discoveries in Indonesia 2019–2026. Open the full map <a href="/uuv-discoveries-map-indonesia/?lang=en" target="_blank" rel="noopener noreferrer">here.</a></figcaption>
+</figure>
 
 When the six UUV discovery locations are plotted on a map, no immediately obvious pattern emerges. However, taking into account the Sea Wing underwater glider's range (500 km), a larger pattern becomes visible: the Indonesian Archipelagic Sea Lanes (ALKI). Specifically, the UUVs were found near three ALKI routes: ALKI I, ALKI II, and ALKI IIIA.
 
@@ -194,9 +167,7 @@ Is it possible these devices were launched from a moving ship? **Very likely.** 
 
 Launching a UUV from a surface ship is far simpler than from a submarine. A Launch & Recovery System can be mounted on the stern of a ship for rapid UUV deployment. With such a system, UUVs can be launched while a vessel transits slowly or pauses briefly along an ALKI route.
 
-{{<img caption="The Launch & Recovery System from HII used to deploy the REMUS AUV/UUV."
-source="[Naval News](https://www.navalnews.com/naval-news/2026/01/hii-successfully-demonstrates-sea-launcher-ship-based-automated-launch-and-recovery-of-remus-auv/)"
-src="https://www.navalnews.com/wp-content/uploads/2026/01/hii-remus-scaled.png.webp" >}}
+![The Launch & Recovery System from HII used to deploy the REMUS AUV/UUV.](https://www.navalnews.com/wp-content/uploads/2026/01/hii-remus-scaled.png.webp "The Launch & Recovery System from HII used to deploy the REMUS AUV/UUV. Source: [Naval News](https://www.navalnews.com/naval-news/2026/01/hii-successfully-demonstrates-sea-launcher-ship-based-automated-launch-and-recovery-of-remus-auv/)")
 
 The plausible scenario is therefore: a vessel legally transits ALKI, and en route, deploys a Sea Wing UUV. The UUV then carries out its mission autonomously for days or weeks. Upon completion, it surfaces to transmit data via satellite. At the surface, the UUV can either be recovered by a ship or left to drift with ocean currents.
 
@@ -218,9 +189,7 @@ In addition, these deep-water lanes are the primary corridors of the **Indonesia
 
 When acoustic waves from a surface ship's sonar strike these thermocline layers, the sound refracts and bends downward. This extreme refraction creates a phenomenon called the ***shadow zone***, a "blind spot" in the water column where surface sonar simply cannot reach [^14]. This is the safest place for a submarine to maneuver without being detected by sonar.
 
-{{<img caption="Visualization of sonar wave refraction in the underwater shadow zone."
-source="[Naval Gazing](https://www.navalgazing.net/Sound-in-the-Ocean)"
-src="https://www.navalgazing.net/attach/SurfaceDuct.png?v=1653056267.png" >}}
+![Visualization of sonar wave refraction in the underwater shadow zone](https://www.navalgazing.net/attach/SurfaceDuct.png?v=1653056267.png "Visualization of sonar wave refraction in the underwater shadow zone. Source: [Naval Gazing](https://www.navalgazing.net/Sound-in-the-Ocean)")
 
 Basically, the perfect place for a submarine to move undetected (not like they're easily detectable to begin with).
 

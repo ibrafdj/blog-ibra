@@ -39,8 +39,7 @@ _“Tidak ada yang akan tahu juga toh”_, pikiranmu berbisik. _“Kamu berhak u
 
 Sedikit demi sedikit segala pembelajaran hilang dari perhatian, pandangan kembali ditutup kegelapan, dan badan menyerahkan diri ke bawah alam kesadaran.
 
-{{<img caption="Gambaran keseharian kegiatan mahasiswa selama melaksanakan perkuliahan _online_  "
-src=https://ibrafdj.files.wordpress.com/2020/08/image.png?w=674 >}}
+![Gambaran keseharian kegiatan mahasiswa selama melaksanakan perkuliahan online](https://ibrafdj.files.wordpress.com/2020/08/image.png?w=674 "Gambaran keseharian kegiatan mahasiswa selama melaksanakan perkuliahan _online_")
 
 Cerita di atas hanyalah gambaran kecil dari keseharian kita dalam menjalani perkuliahan _online_.
 
@@ -79,9 +78,7 @@ Walaupun sekarang kita dapat belajar dari kenyamanan rumah masing-masing, **kete
 
 Pada tahun 2020, sebanyak 93.25% kelurahan dan desa di Indonesia telah terjangkau oleh layanan seluler [^2], namun baru sebanyak 65% dari penduduk Indonesia merupakan pengguna internet [^3]. Hal ini menunjukkan bahwa masih terdapat permasalahan dalam berbagai sektor yang menghambat pemerataan akses internet di seluruh Indonesia.
 
-{{<img caption="Peta cakupan jaringan selular Telkomsel, _provider_ layanan internet terbesar di Indonesia."
-source="[https://www.nperf.com/id/map/ID/](https://www.nperf.com/id/map/ID/)"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-2.png?w=940 >}}
+![Peta cakupan jaringan selular Telkomsel, provider layanan internet terbesar di Indonesia](https://ibrafdj.files.wordpress.com/2020/08/image-2.png?w=940 "Peta cakupan jaringan selular Telkomsel, _provider_ layanan internet terbesar di Indonesia. Source: [https://www.nperf.com/id/map/ID/](https://www.nperf.com/id/map/ID/)")
 
 Selain masalah infrastruktur, faktor ekonomi pun juga menghambat akses internet. Kenaikan kebutuhan internet tentu meningkatkan kebutuhan biaya untuk berlangganan atau membeli kuota ke _Internet Service Provider_ (ISP). Kebutuhan untuk membeli perangkat pengakses internet seperti _Handphone_ dan Laptop yang berkualitas pun meningkat.
 
@@ -109,9 +106,7 @@ Hal ini disebabkan oleh faktor-faktor seperti ketakutan untuk menjangkit penyaki
 
 **Mereka yang memiliki daya tahan tubuh rendah memerlukan waktu dan usaha lebih banyak dalam menjaga kesehatan**. Hal ini dapat menyebabkan banyak waktu yang terpakai untuk beristirahat atau berobat. Maka kondisi ini pun dapat mengganggu proses perkuliahan.
 
-{{<img caption="Sedikit pengingat untuk kita semua agar selalu menjaga kesehatan, baik fisik maupun mental"
-src="https://images.unsplash.com/photo-1587815280777-90694ad8c4ac?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=80"
->}}
+![Sedikit pengingat untuk kita semua agar selalu menjaga kesehatan, baik fisik maupun mental](https://images.unsplash.com/photo-1587815280777-90694ad8c4ac?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1000&q=80 "Sedikit pengingat untuk kita semua agar selalu menjaga kesehatan, baik fisik maupun mental")
 
 ### Kecepatan Belajar
 
@@ -137,17 +132,13 @@ Dalam kondisi ini, perguruan tinggi perlu mengevaluasi diri dan beradaptasi untu
 
 Untuk mengevaluasi kualitas pendidikan dalam perkuliahan _online_, kita akan meninjau faktor-faktor yang mempengaruhi ketercapaian tujuan pendidikan dalam kondisi ini. Tujuan pendidikan dibagi menjadi tiga ranah yaitu **kognitif**, **afektif**, dan **psikomotorik** [^8].
 
-{{<img caption="Tiga ranah penddiikan"
-source="[https://teacherofsci.com/learning-theories-in-education/](https://teacherofsci.com/learning-theories-in-education/)"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-3.png?w=781 >}}
+![Tiga ranah penddiikan](https://ibrafdj.files.wordpress.com/2020/08/image-3.png?w=781 "Tiga ranah penddiikan Source: [https://teacherofsci.com/learning-theories-in-education/](https://teacherofsci.com/learning-theories-in-education/)")
 
 ### Kognitif
 
 Ranah pendidikan kognitif meliputi pengembangan kemampuan akal, logika, dan pengetahuan. Capaian pendidikan kognitif terdiri atas: _Remembering, Understanding, Applying, Analyzing, Evaluating,_ dan _Creating_ [^9].
 
-{{<img caption="Taksonomi pendidikan kognitif beserta penjelasaan setiap tingkat capaian nya"
-source="[https://courses.dcs.wisc.edu/design-teaching/PlanDesign\_Fall2016/2-Online-Course-Design/2\_Learning-Objectives-Alignment/6\_objectives\_blooms-taxonomy.html](https://courses.dcs.wisc.edu/design-teaching/PlanDesign_Fall2016/2-Online-Course-Design/2_Learning-Objectives-Alignment/6_objectives_blooms-taxonomy.html)"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-4.png?w=940 >}}
+![Taksonomi pendidikan kognitif beserta penjelasaan setiap tingkat capaian nya](https://ibrafdj.files.wordpress.com/2020/08/image-4.png?w=940 "Taksonomi pendidikan kognitif beserta penjelasaan setiap tingkat capaian nya Source: [https://courses.dcs.wisc.edu/design-teaching/PlanDesign\_Fall2016/2-Online-Course-Design/2\_Learning-Objectives-Alignment/6\_objectives\_blooms-taxonomy.html](https://courses.dcs.wisc.edu/design-teaching/PlanDesign_Fall2016/2-Online-Course-Design/2_Learning-Objectives-Alignment/6_objectives_blooms-taxonomy.html)")
 
 Saat ini, teknologi perkuliahan _online_ sudah cukup memadai untuk memfasilitasi pendidikan kognitif dengan baik dalam setiap tingkat. Faktor-faktor yang memudahkan pembelajaran _online_ dalam ranah kognitif diantara lain:
 
@@ -163,9 +154,7 @@ Perangkat yang diperlukan untuk memfasilitasi pendidikan kognitif dengan teknolo
 
 Metode yang dibutuhkan untuk memenuhi seluruh tingkat capaiannya pun semuanya dapat disubstitusikan dengan mudah di ranah digital, seperti yang tertera di gambar berikut:
 
-{{<img caption="Contoh-contoh aktivitas digital yang dapat dilakukan untuk memenuhi capaian pendidikan kognitif"
-source="[https://teachonline.asu.edu/2016/05/integrating-technology-blooms-taxonomy/](https://teachonline.asu.edu/2016/05/integrating-technology-blooms-taxonomy/)"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-5.png?w=940 >}}
+![Contoh-contoh aktivitas digital yang dapat dilakukan untuk memenuhi capaian pendidikan kognitif](https://ibrafdj.files.wordpress.com/2020/08/image-5.png?w=940 "Contoh-contoh aktivitas digital yang dapat dilakukan untuk memenuhi capaian pendidikan kognitif Source: [https://teachonline.asu.edu/2016/05/integrating-technology-blooms-taxonomy/](https://teachonline.asu.edu/2016/05/integrating-technology-blooms-taxonomy/)")
 
 Kesimpulannya, **pendidikan kognitif tidak banyak terhambat dan dapat diadaptasikan dengan mudah ke dalam metode perkuliahan _online_.** Capaian pendidikan kognitif pun berpotensi untuk ditingkatkan untuk memaksimalkan potensi dari teknologi dan menutupi keterbatasan dari ranah pendidikan lain.
 
@@ -173,9 +162,7 @@ Kesimpulannya, **pendidikan kognitif tidak banyak terhambat dan dapat diadaptasi
 
 Ranah pendidikan afektif meliputi pengembangan nilai, sikap, dan emosi. Capaian pendidikan afektif terdiri dari: _Receiving, Responding, Valuing, Organization,_ dan _Characterization_ [^10].
 
-{{<img caption="Taksonomi pendidikan afektif dan penjelasan setiap tingkat capaiannya"
-source="http://henrythiele.blogspot.com/2015/03/in-response-to-grant-wiggins-5.html"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-6.png?w=940 >}}
+![Taksonomi pendidikan afektif dan penjelasan setiap tingkat capaiannya](https://ibrafdj.files.wordpress.com/2020/08/image-6.png?w=940 "Taksonomi pendidikan afektif dan penjelasan setiap tingkat capaiannya Source: http://henrythiele.blogspot.com/2015/03/in-response-to-grant-wiggins-5.html")
 
 Ranah pendidikan afektif memerlukan usaha besar untuk diajarkan dan dievaluasi karena secara umum bersifat subjektif [^11]. Setiap tingkat capaian afektif sulit untuk dievaluasi dalam kuliah _online_ karena faktor berikut:
 
@@ -195,9 +182,7 @@ Lingkungan sosial dan akademik yang diberikan kampus ini sulit digantikan dalam 
 
 Kondisi seperti ini menghilangkan momen untuk melakukan observasi dan interaksi sosial secara spontan dengan lingkungan sekitarnya. Hal ini dapat membatasi kemampuan mahasiswa untuk mencapai capaian afektif tingkat tinggi yaitu _Valuing, Organization,_ dan _Characterization_.
 
-{{<img caption="Kegiatan kemahasiswaan dengan segala warna warni nya memiliki peran penting dalam proses pembelajaran mahasiswa selama di kampus"
-source="https://www.instagram.com/p/B1lxDM8F0gy/"
-src=https://ibrafdj.files.wordpress.com/2020/08/67958600_408305143151622_4031814880054638126_n.jpg?w=1024 >}}
+![Kegiatan kemahasiswaan dengan segala warna warni nya memiliki peran penting dalam proses pembelajaran mahasiswa selama di kampus](https://ibrafdj.files.wordpress.com/2020/08/67958600_408305143151622_4031814880054638126_n.jpg?w=1024 "Kegiatan kemahasiswaan dengan segala warna warni nya memiliki peran penting dalam proses pembelajaran mahasiswa selama di kampus Source: https://www.instagram.com/p/B1lxDM8F0gy/")
 
 Kesimpulannya, **pendidikan afektif sulit dilaksanakan dengan baik dalam perkuliahan _online_** karena ketebatasan observasi dan interaksi antara pelajar dengan pengajarnya dan lingkungannya.
 
@@ -205,9 +190,7 @@ Kesimpulannya, **pendidikan afektif sulit dilaksanakan dengan baik dalam perkuli
 
 Ranah pendidikan psikomotorik meliputi pengembangan keterampilan dan keahlian motorik. Terdapat beberapa versi taksonomi psikomotorik dari berbagai ahli. Salah satu versi yang umum digunakan adalah taksonomi buatan Elizabeth Simpson yang terdiri dari: _Perception, Set, Guided Response, Mechanism, Complex Overt Response, Adaptation,_ dan _Origination_ [^13].
 
-{{<img caption="Taksonomi pendidikan psikomotorik"
-source="http://www.nwlink.com/~donclark/hrd/Bloom/psychomotor/_domain.html"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-7.png?w=625 >}}
+![Taksonomi pendidikan psikomotorik](https://ibrafdj.files.wordpress.com/2020/08/image-7.png?w=625 "Taksonomi pendidikan psikomotorik Source: http://www.nwlink.com/~donclark/hrd/Bloom/psychomotor/_domain.html")
 
 Capaian pendidikan psikomotorik tingkat tinggi sulit untuk dicapai dan dievaluasi dalam kuliah _online_ karena:
 
@@ -227,8 +210,7 @@ Contohnya adalah dalam pendidikan tari-menari. Pelajar dapat melakukan _video ca
 
 Solusi yang dapat dilakukan adalah menggunakan simulasi virtual yang dapat memfasilitasi _body tracking_. Dengan ini pelajar dan pengajar dapat berinteraksi secara virtual dalam tiga dimensi, walaupun tidak dapat berinteraksi secara fisik. Namun, teknologi _Augmented Reality_ dan _Virtual Reality_ yang dapat memfasilitasi hal tersebut saat ini masih kurang terjangkau untuk penggunaan umum.
 
-{{<img caption="Gerakan olahraga sulit untuk dipelajari melalui layar kaca karena ketebatasan media interaksi "
-src="https://verv.com/wp-content/uploads/2020/04/man_working_out_at_home-1-e1585901635874.jpg" >}}
+![Gerakan olahraga sulit untuk dipelajari melalui layar kaca karena ketebatasan media interaksi](https://verv.com/wp-content/uploads/2020/04/man_working_out_at_home-1-e1585901635874.jpg "Gerakan olahraga sulit untuk dipelajari melalui layar kaca karena ketebatasan media interaksi")
 
 Kesimpulannya, **pendidikan psikomotorik sulit dilaksanakan dengan baik dalam perkuliahan _online_** karena keterbatasan alat peraga dan interaksi fisik.
 
@@ -244,8 +226,7 @@ Walaupun belum berhasil mendisrupsi sistem pendidikan secara menyeluruh, kesukse
 
 Contoh _platform_ MOOC yang terkenal diantara lain adalah Coursera, edX, dan Udemy.
 
-{{<img caption="Tampilan dari Coursera, salah satu _platform_ MOOC paling besar di dunia"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-9.png?w=928 >}}
+![Tampilan dari Coursera, salah satu platform MOOC paling besar di dunia](https://ibrafdj.files.wordpress.com/2020/08/image-9.png?w=928 "Tampilan dari Coursera, salah satu _platform_ MOOC paling besar di dunia")
 
 Berikut adalah beberapa metode unggulan yang digunakan _platform_ MOOC:
 
@@ -279,8 +260,7 @@ Perkembagnan teknologi telah membuka jalan bagi kita untuk memanfaatkan _softwar
 
 Untuk tingkat pendidikan dasar, _software_ sederhana dengan tingkat abstraksi yang tinggi dapat membantu siswa dalam memahami konsep-konsep ilmiah dasar secara visual dan interaktif. Contohnya adalah menggunakan Geogebra untuk belajar matematika, Scratch untuk belajar pemrograman, dan Minecraft: Education Edition untuk belajar berbagai pengetahuan alam dalam dunia virtual.
 
-{{<img caption="Minecraft: Education Edition menyediakan dunia virtual yang interaktif untuk mempelajari berbagai konsep ilmiah; mulai dari materi sederhana seperti perubahan fasa zat sampai materi rumit seperti _Artificial Intelligence_."
-src=https://o.aolcdn.com/images/dims?thumbnail=640%2C&quality=95&image_uri=https%3A%2F%2Fs.yimg.com%2Fuu%2Fapi%2Fres%2F1.2%2F23ET3JhWADqABUx9Rq6FZg--%7EB%2FaD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u%2Fhttps%3A%2F%2Fo.aolcdn.com%2Fhss%2Fstorage%2Fmidas%2Fbc5aab5e2963b9149690dd553e2e2e83%2F205225495%2FC-06TklXUAARy33.jpg&client=amp-blogside-v2&signature=4e47901c80b4cefc3a94b9963dc9eb773dccf763 >}}
+![Minecraft](https://o.aolcdn.com/images/dims?thumbnail=640%2C&quality=95&image_uri=https%3A%2F%2Fs.yimg.com%2Fuu%2Fapi%2Fres%2F1.2%2F23ET3JhWADqABUx9Rq6FZg--%7EB%2FaD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u%2Fhttps%3A%2F%2Fo.aolcdn.com%2Fhss%2Fstorage%2Fmidas%2Fbc5aab5e2963b9149690dd553e2e2e83%2F205225495%2FC-06TklXUAARy33.jpg&client=amp-blogside-v2&signature=4e47901c80b4cefc3a94b9963dc9eb773dccf763 "Minecraft: Education Edition menyediakan dunia virtual yang interaktif untuk mempelajari berbagai konsep ilmiah; mulai dari materi sederhana seperti perubahan fasa zat sampai materi rumit seperti _Artificial Intelligence_.")
 
 Di tingkat pendidikan tinggi, dibutuhkan tingkat abstraksi yang lebih akurat untuk mensimulasikan konsep ilmiah yang mendekati kenyataan. Oleh karena itu _software_ dasar yang disebut di atas hanya cukup membantu dalam pemahaman konsep dasar. Pengaplikasian keilmuan tingkat lanjut dapat difasilitasi oleh _software_ simulasi tingkat tinggi seperti MATLAB, Wolfram Mathematica, dan SolidWorks.
 
@@ -302,9 +282,7 @@ Dengan mengimplementasikan konsep _asynchronous_ dan _personalized learning_ ini
 
 Metode yang dapat mengimplementasi konsep pendidikan ini adalah metode _flipped classroom_. **Dalam _flipped classroom_, proses pemberian materi dilakukan di luar kelas. Sedangkan waktu kelas digunakan untuk melakukan kegiatan belajar secara interaktif [^18].** Dalam konsep ini pengajar berperan sebagai fasilitator yang membantu kesulitan setiap pelajar dalam proses pembelajaran.
 
-{{<img caption="Konsep _Flipped Classroom_ akan memaksimalkan peran pelajar dengan dibantu fasilitas yang memadai dari pengajar"
-source="https://www.kajianpustaka.com/2020/03/model-pembelajaran-flipped-classroom.html"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-10.png?w=937 >}}
+![Konsep Flipped Classroom akan memaksimalkan peran pelajar dengan dibantu fasilitas yang memadai dari pengajar](https://ibrafdj.files.wordpress.com/2020/08/image-10.png?w=937 "Konsep _Flipped Classroom_ akan memaksimalkan peran pelajar dengan dibantu fasilitas yang memadai dari pengajar Source: https://www.kajianpustaka.com/2020/03/model-pembelajaran-flipped-classroom.html")
 
 Dengan konsep ini, capaian taksonomi kognitif tingkat rendah. yaitu _Understanding_ dan _Remembering_ dapat dicapai di luar kelas. Maka sebelum masuk kelas, masing-masing pelajar wajib mempelajari materi yang akan dibahas terlebih dahulu. Hal ini dapat dilakukan melalui bahan penyampaian materi yang diberikan oleh pengajar.
 
@@ -316,8 +294,7 @@ Apakah mungkin konsep _flipped classroom_ ini bisa diimplementasikan? Dalam rapa
 
 **_Hybrid_ atau _blended learning_ adalah sistem pembelajaran yang mengintegrasikan metode _offline_ dan _online_** untuk saling melengkapi kelebihan dan kekurangan kedua metode tersebut [^20].
 
-{{<img caption="_Blended learning_ dapat memaksimalkan potensi dari metode pembelajaran _offline_ dan _online_"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-11.png?w=848 >}}
+![Blended learning dapat memaksimalkan potensi dari metode pembelajaran offline dan online](https://ibrafdj.files.wordpress.com/2020/08/image-11.png?w=848 "_Blended learning_ dapat memaksimalkan potensi dari metode pembelajaran _offline_ dan _online_")
 
 Konsep _flipped classroom_ dan _blended learning_ dapat dikombinasikan untuk membentuk sistem perkuliahan ideal selama dan setelah pandemi ini. Dimulai dengan mahasiswa mempelajari materi perkuliahan secara _online_, dilanjutkan dengan diskusi dalam kelas baik secara _online_ maupun _offline_, dan ditambah praktikum secara _offline_ sebagai bentuk pendalaman dan pengaplikasian materi yang telah didapatkan.
 
@@ -355,10 +332,7 @@ Pelaksanaan kegiatan _offline_ selama pandemi COVID-19 harus disertai oleh komit
 
 Kesehatan mental mahasiswa menjadi sebuah prioritas dalam kondisi yang tidak menentu dan minim interaksi sosial. Fasilitas utama yang dapat diberikan adalah layanan konsultasi _online_, _support group_, serta kampanye kesadaran kesehatan mental yang professional, gratis, dan inklusif.
 
-{{<img caption="Berdasarkan piramida Maslow, menjamin pemenuhan kebutuhan dasar dapat membantu mahasiswa untuk mengaktualiasi dirinya"
-source="https://www.simplypsychology.org/maslow.html"
-src="https://simplypsychology.org/wp-content/uploads/maslow-hierachy-of-needs-min-1024x724.jpg"
->}}
+![Berdasarkan piramida Maslow, menjamin pemenuhan kebutuhan dasar dapat membantu mahasiswa untuk mengaktualiasi dirinya](https://simplypsychology.org/wp-content/uploads/maslow-hierachy-of-needs-min-1024x724.jpg "Berdasarkan piramida Maslow, menjamin pemenuhan kebutuhan dasar dapat membantu mahasiswa untuk mengaktualiasi dirinya Source: https://www.simplypsychology.org/maslow.html")
 
 ### **Menyediakan fasilitas yang memadai untuk mengimplementasi sistem _blended learning_**
 
@@ -370,8 +344,7 @@ Pelaksanaan pembelajaran _online_ perlu difasilitasi oleh sebuah _platform_ teri
 
 Instansi yang tidak sanggup membuat _platform_ sendiri dapat memanfaatkan penyedia _platform_ seperti Google Classroom, Schoology, Moodle, dsb.
 
-{{<img caption="Tampilan Schoology, salah satu _platform_ LMS terbesar di dunia"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-12.png?w=940 >}}
+![Tampilan Schoology, salah satu platform LMS terbesar di dunia](https://ibrafdj.files.wordpress.com/2020/08/image-12.png?w=940 "Tampilan Schoology, salah satu _platform_ LMS terbesar di dunia")
 
 - **Ruang interaksi antar dosen dengan mahasiswa**
 
@@ -379,22 +352,19 @@ Ruang interaksi diperlukan untuk memfasilitasi diskusi, evaluasi, dan tanya jawa
 
 Contoh interaksi _online_ adalah melalui kelas _online_ secara komunal dan pengadaan waktu _office hours_ dimana mahasiswa bisa bebas menghubungi dosen secara personal.
 
-{{<img caption="_Video call_ dapat membuka ruang interaksi yang tidak terbatas oleh ruang"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-13.png?w=940 >}}
+![Video call dapat membuka ruang interaksi yang tidak terbatas oleh ruang](https://ibrafdj.files.wordpress.com/2020/08/image-13.png?w=940 "_Video call_ dapat membuka ruang interaksi yang tidak terbatas oleh ruang")
 
 - **Fasilitas virtual untuk _interactive learning_**
 
 Penggunaan _software_ simulasi dan _video games_ dapat memberikan pengalaman pembelajaran yang lebih _hands-on_ dan interaktif. Penggunaan fasilitas ini dengan capaian belajar yang terukur dan terawasi dapat memberikan pemahaman lebih dalam terhadap materi perkuliahan. Penggunaan fasilitas virtual seperti ini berpotensi untuk merepresentasikan, atau bahkan melebihi, apa yang bisa kita lakukan di dunia nyata.
 
-{{<img caption="Tampilan Labster, sebuah _software_ simulasi laboratorium virtual"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-8.png?w=940 >}}
+![Tampilan Labster, sebuah software simulasi laboratorium virtual](https://ibrafdj.files.wordpress.com/2020/08/image-8.png?w=940 "Tampilan Labster, sebuah _software_ simulasi laboratorium virtual")
 
 - **Fasilitas fisik untuk kegiatan perkuliahan yang hanya bisa dilakukan secara _offline_**
 
 Dengan keterbatasan teknologi sekarang, tidak semua kegiatan perkuliahan bisa dilakasanakan secara _online_ tanpa menurunkan kualitas dan tujuan pembelajaran. Oleh karena itu kampus tetap perlu menyediakan sarana dan prasarana fisik seperti laboratorium, _workshop_, dan lapangan. Pelaksanaan perkuliahan _offline_ dalam kondisi pandemi harus dilakukan secara terbatas dan dengan protokol kesehatan yang ketat.
 
-{{<img caption="Laboratorium memiliki peran penting dalam pendidikan yang belum dapat tergantikan secara _online_"
-src=https://ibrafdj.files.wordpress.com/2020/08/image-14.png?w=940 >}}
+![Laboratorium memiliki peran penting dalam pendidikan yang belum dapat tergantikan secara online](https://ibrafdj.files.wordpress.com/2020/08/image-14.png?w=940 "Laboratorium memiliki peran penting dalam pendidikan yang belum dapat tergantikan secara _online_")
 
 ### Bagaimana dengan mahasiswa?
 

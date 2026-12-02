@@ -1,29 +1,14 @@
-<!--
-	class: class of the figure
-	link: url the image directs to
-	alt: alternative text
-	caption: caption
-	mouse: what the image says when moused over ("title" in HTML)
--->
-<figure {{ with .Get "class" }}class="{{.}}"{{ end -}}>
-	{{- with .Get "link"}}<a href="{{.}}">{{ end -}}
-	<img style="display: block; margin-left: auto; margin-right: auto;" src="{{ .Get "src" }}"
-	     {{- with .Get "mouse" }} title="{{.}}"{{ end -}}
-	     {{- with .Get "alt" }} alt="{{.}}"{{ end -}}
-	>
-	{{- if .Get "link"}}</a>{{ end -}}
-
-	{{ if .Get "caption" }}
-		{{if .Get "source"}}
-			<figcaption style="text-align: center;">
-				{{- (.Get "caption") | markdownify -}}
-				<br>
-				{{- (delimit (slice "Source: " (.Get "source")) "" ) | markdownify -}}
-			</figcaption>
-		{{else}}
-			<figcaption style="text-align: center;">
-				{{- (.Get "caption") | markdownify -}}
-			</figcaption>
-		{{end}}
-	{{- end -}}
-</figure>
+{{- /* Legacy image shortcode, kept for one release so posts outside this repo still build.
+       New posts use Markdown images (see layouts/_default/_markup/render-image.html).
+       Same parameters as before: src, alt, caption, source, link, class, mouse. */ -}}
+{{- $caption := .Get "caption" | default "" }}
+{{- with .Get "source" }}{{ if $caption }}{{ $caption = printf "%s Source: %s" $caption . }}{{ end }}{{ end }}
+{{- partial "figure.html" (dict
+  "page" .Page
+  "src" (.Get "src")
+  "alt" (.Get "alt" | default "")
+  "caption" $caption
+  "block" true
+  "link" (.Get "link")
+  "class" (.Get "class")
+) -}}

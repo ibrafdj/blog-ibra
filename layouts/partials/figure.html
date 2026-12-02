@@ -1,0 +1,56 @@
+{{- /* One figure, shared by the Markdown image render hook and the legacy img shortcode.
+       dict: page, src, alt, caption (Markdown; "… Source: …" puts the source on its own line),
+             block (bool), link (optional URL around the image), class (optional).
+       Page-bundle images are resized to WebP with a srcset; /static images and other sites'
+       images pass through, with width and height read from the file when it is local. */ -}}
+{{- $page := .page }}
+{{- $src := .src }}{{ $alt := .alt | default "" }}
+{{- $w := 0 }}{{ $h := 0 }}{{ $srcset := "" }}{{ $sizes := "(min-width: 1100px) 680px, calc(100vw - 72px)" }}
+{{- $u := urls.Parse .src }}
+{{- if not $u.IsAbs }}
+  {{- with $page.Resources.Get (strings.TrimPrefix "./" $u.Path) }}
+    {{- if and (eq .ResourceType "image") (ne .MediaType.SubType "svg") (ne .MediaType.SubType "gif") }}
+      {{- $set := slice }}
+      {{- $orig := . }}
+      {{- range slice 480 800 1200 1600 }}
+        {{- if lt . $orig.Width }}
+          {{- $r := $orig.Resize (printf "%dx webp q78" .) }}
+          {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) }}
+        {{- end }}
+      {{- end }}
+      {{- $big := $orig.Resize (printf "%dx webp q80" (cond (gt $orig.Width 1600) 1600 $orig.Width)) }}
+      {{- $set = $set | append (printf "%s %dw" $big.RelPermalink $big.Width) }}
+      {{- $src = $big.RelPermalink }}{{ $w = $big.Width }}{{ $h = $big.Height }}
+      {{- $srcset = delimit $set ", " }}
+    {{- else }}
+      {{- $src = .RelPermalink }}
+    {{- end }}
+  {{- else }}
+    {{- if strings.HasPrefix $u.Path "/" }}
+      {{- with try (images.Config (path.Join "static" $u.Path)) }}
+        {{- with .Value }}{{ $w = .Width }}{{ $h = .Height }}{{ end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- $img := printf `<img src="%s" alt="%s"%s%s loading="lazy" decoding="async">`
+    $src $alt
+    (cond (gt $w 0) (printf ` width="%d" height="%d"` $w $h) "")
+    (cond (ne $srcset "") (printf ` srcset="%s" sizes="%s"` $srcset $sizes) "") }}
+{{- with .link }}{{ $img = printf `<a href="%s">%s</a>` . $img }}{{ end }}
+{{- if .block }}
+<figure{{ with .class }} class="{{ . }}"{{ end }}>
+  {{- $img | safeHTML }}
+  {{- with .caption }}
+    {{- $m := findRESubmatch `(?s)^(.*?)\s*\bSource:\s+(.+)$` . 1 }}
+    {{- if $m }}
+      {{- $cap := index (index $m 0) 1 }}{{ $srcText := index (index $m 0) 2 }}
+  <figcaption>{{ with $cap }}{{ . | markdownify }}<br>{{ end }}Source: {{ $srcText | markdownify }}</figcaption>
+    {{- else }}
+  <figcaption>{{ . | markdownify }}</figcaption>
+    {{- end }}
+  {{- end }}
+</figure>
+{{- else }}
+  {{- $img | safeHTML }}
+{{- end }}

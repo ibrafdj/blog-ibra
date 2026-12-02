@@ -59,6 +59,12 @@ locale = "en"
   [markup.highlight]
     # Colours come from the Palung code styles in assets/css/site.css
     noClasses = false
+  [markup.goldmark.parser]
+    # a standalone image is its own block, so render-image.html can make it a figure
+    wrapStandAloneImageWithinParagraph = false
+    [markup.goldmark.parser.attribute]
+      block = true
+      title = true
   [markup.goldmark.renderer]
     # Enable to include inline HTML
     unsafe = true

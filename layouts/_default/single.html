@@ -1,34 +1,97 @@
-{{- /* Interim post and page template (phase 1): sky header band, wave, one sky card with the
-       cover image and the Markdown body. Phase 3 replaces it with the full post layout
-       (breadcrumb, square tags, sticky contents list, prev/next). */ -}}
+{{- /* Blog post (and any single page): sky header with breadcrumb, square tags, title and lede;
+       wave; then the post on one sky card, with the contents list as a sticky side card from
+       1100 px, or a sticky "Contents" bar above the card below that. */ -}}
 {{ define "main" }}
 {{- $showMeta := not (or site.Params.hideMeta .Params.hideMeta) }}
+{{- $toc := "" }}
+{{- if and site.Params.toc (ne .Params.toc false) }}{{ $toc = partial "toc.html" . | strings.TrimSpace }}{{ end }}
+{{- $tags := slice }}
+{{- range .Params.tags }}{{ if ne . "highlight" }}{{ $tags = $tags | append . }}{{ end }}{{ end }}
+<div class="post-page{{ if $toc }} has-toc{{ end }}">
 <section class="page-head on-sky">
-  <div class="wrap measure">
-    {{- if $showMeta }}
-    <p class="crumbs">
-      {{- with .Parent }}{{ if not .IsHome }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><span aria-hidden="true">/</span>{{ end }}{{ end }}
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
-      <span aria-hidden="true">/</span>
-      <span>{{ .ReadingTime }} min read</span>
-      {{- with .Params.language }}<span class="tag">{{ . }}</span>{{ end }}
-    </p>
-    {{- end }}
-    <h1 class="t-h1">{{ .Title }}</h1>
-    {{- with .Description }}
-    <p class="lede">{{ . }}</p>
-    {{- end }}
+  <div class="wrap">
+    <div class="cols">
+      <div class="main-col stack" style="--stack:14px">
+        {{- if $showMeta }}
+        <p class="crumbs">
+          {{- with .Parent }}{{ if not .IsHome }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><span aria-hidden="true">/</span>{{ end }}{{ end }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+          <span aria-hidden="true">/</span>
+          <span>{{ .ReadingTime }} min read</span>
+          {{- range $tags }}<span class="tag">{{ . }}</span>{{ end }}
+        </p>
+        {{- end }}
+        <h1 class="t-h1">{{ .Title }}</h1>
+        {{- with .Description }}
+        <p class="lede">{{ . }}</p>
+        {{- end }}
+      </div>
+    </div>
   </div>
 </section>
 {{ partial "wave-header.html" . }}
-<div class="wrap measure">
-  <article class="post-card on-sky">
-    {{- if and .Params.thumbnail (not (or site.Params.hidePageThumbnail .Params.hidePageThumbnail)) }}
-    <img class="cover" src="{{ .Params.thumbnail | relURL }}" alt="{{ .Params.thumbnailAlt | default .Title }}">
+
+<div class="wrap post-body">
+  <div class="cols">
+    {{- with $toc }}
+    <aside class="side-col" aria-label="Contents">
+      <div class="side on-sky">
+        <p class="t-label muted">Contents</p>
+        <nav aria-label="Contents">{{ . | safeHTML }}</nav>
+        <a class="top-link" href="#top">{{ partial "icon.html" "arrow-up" }}Back to top</a>
+      </div>
+    </aside>
     {{- end }}
-    <div class="prose">
-      {{ .Content }}
+
+    <div class="main-col">
+      {{- with $toc }}
+      <div class="mbar" data-toc-bar>
+        <button type="button" class="on-sky" aria-expanded="false" aria-controls="toc-drop">
+          <span class="t-label muted">Contents</span>
+          <span class="cur" data-toc-current>Introduction</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <nav class="drop on-sky" id="toc-drop" aria-label="Contents" hidden>{{ . | safeHTML }}</nav>
+      </div>
+      {{- end }}
+
+      <article class="post-card on-sky" id="post">
+        {{- if and .Params.thumbnail (not (or site.Params.hidePageThumbnail .Params.hidePageThumbnail)) }}
+        <img class="cover" src="{{ .Params.thumbnail | relURL }}" alt="{{ .Params.thumbnailAlt | default .Title }}">
+        {{- end }}
+
+        {{- /* bilingual note: posts that share a translationKey link to each other */}}
+        {{- with .Params.translationKey }}
+          {{- $key := . }}
+          {{- range where (where site.RegularPages "Params.translationkey" $key) "RelPermalink" "ne" $.RelPermalink }}
+          <p class="note" lang="{{ cond (eq .Params.language "indonesian") "id" "en" }}">
+            {{- if eq .Params.language "indonesian" }}Baca artikel ini dalam <a href="{{ .RelPermalink }}" hreflang="id" lang="id">Bahasa Indonesia</a>.
+            {{- else }}Read this article in <a href="{{ .RelPermalink }}" hreflang="en" lang="en">English</a>.{{ end -}}
+          </p>
+          {{- end }}
+        {{- end }}
+
+        <div class="prose">
+          {{ .Content }}
+        </div>
+      </article>
+
+      {{- if eq .Type "blog" }}
+      {{- $prev := .PrevInSection }}{{ $next := .NextInSection }}
+      {{- if or $prev $next }}
+      <nav class="post-nav" aria-label="More posts">
+        {{- with $next }}<a class="on-sky" href="{{ .RelPermalink }}"><span class="t-label muted">Older</span><span class="t">{{ .Title }}</span></a>{{ end }}
+        {{- with $prev }}<a class="on-sky next" href="{{ .RelPermalink }}"><span class="t-label muted">Newer</span><span class="t">{{ .Title }}</span></a>{{ end }}
+      </nav>
+      {{- end }}
+      {{- end }}
     </div>
-  </article>
+  </div>
 </div>
+</div>
+{{- if $toc }}
+{{- with resources.Get "js/toc.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2018") | fingerprint "sha384" }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" defer></script>
+{{- end }}
+{{- end }}
 {{ end }}

@@ -1,0 +1,28 @@
+{{- /* Contents list built from Hugo's heading tree (.Fragments.Headings): h2 sections with
+       their h3 subsections. The same markup serves the side card (from 1100 px) and the
+       phone dropdown; assets/js/toc.js marks the current item and opens its subsections. */ -}}
+{{- $items := slice }}
+{{- range .Fragments.Headings }}
+  {{- range .Headings }}
+    {{- if and (eq .Level 2) .ID }}
+      {{- $subs := slice }}
+      {{- range .Headings }}{{ if and (eq .Level 3) .ID }}{{ $subs = $subs | append (dict "id" .ID "title" .Title) }}{{ end }}{{ end }}
+      {{- $items = $items | append (dict "id" .ID "title" .Title "subs" $subs) }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- with $items }}
+<ol class="toc-list" data-toc>
+  {{- range . }}
+  <li class="lv2"><a href="#{{ .id }}" data-id="{{ .id }}">{{ .title | safeHTML }}</a>
+    {{- with .subs }}
+    <ol>
+      {{- range . }}
+      <li class="lv3"><a href="#{{ .id }}" data-id="{{ .id }}">{{ .title | safeHTML }}</a></li>
+      {{- end }}
+    </ol>
+    {{- end }}
+  </li>
+  {{- end }}
+</ol>
+{{- end }}
