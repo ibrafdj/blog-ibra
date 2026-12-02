@@ -1,0 +1,462 @@
+/* ibrafdj.com · Palung site stylesheet
+   Loaded after assets/brand/palung.css (brand tokens, synced from ibrafdj-brand) and
+   assets/css/fonts.css (self-hosted fonts). Brand colours come only from --ibra-* variables.
+   Website-only values are --site-* variables built on them. No new hex codes in this file:
+   a colour that is missing belongs in ibrafdj-brand/tokens/palung.css.
+
+   Grounds: header = sky, body = sea, footer = seabed. Cards match the sky.
+   Light is day, dark is night: the sky and the cards turn night navy; sea, seabed, red and amber stay.
+   Highlights follow the ground under the text, not the mode (see "Grounds" below). */
+
+/* ---------------------------------------------------------------- tokens */
+:root {
+  --site-wrap: 1160px;
+  --site-gutter: 16px;
+  --site-measure: 776px;
+  --site-toc-w: 248px;
+  --site-gap: 40px;
+
+  /* surfaces that change with the mode */
+  --site-bar: var(--ibra-ground-sky);
+  --site-bar-ink: var(--ibra-navy);
+  --site-bar-muted: var(--ibra-card-muted);
+  --site-line: var(--ibra-line);
+  --site-tint: var(--ibra-card-tint);
+  --site-link: var(--ibra-link);
+  --site-cv-bg: var(--ibra-navy);
+  --site-cv-ink: var(--ibra-on-sea);
+  --site-shadow: var(--ibra-shadow-card);
+
+  /* highlight on the sky ground and cards: a light ground in day mode */
+  --site-sky-hl-bg: var(--ibra-hl-on-light-bg);
+  --site-sky-hl-ink: var(--ibra-hl-on-light-ink);
+
+  /* code blocks: one navy panel that reads on day and night cards */
+  --site-code-bg: var(--ibra-navy);
+  --site-code-ink: var(--ibra-card-tint);
+  --site-code-muted: var(--ibra-on-sea-muted);
+  --site-code-line: var(--ibra-on-sea-line);
+
+  --site-font-head: var(--ibra-font-head);
+  --site-font-body: var(--ibra-font-body);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --site-bar-ink: var(--ibra-card-text);
+    --site-cv-bg: var(--ibra-sky);
+    --site-cv-ink: var(--ibra-navy);
+    --site-link: var(--ibra-link-on-sea);
+    --site-sky-hl-bg: var(--ibra-hl-on-dark-bg);
+    --site-sky-hl-ink: var(--ibra-hl-on-dark-ink);
+    --site-shadow: 0 14px 32px -16px rgba(0, 0, 0, .75);
+  }
+}
+:root[data-theme="dark"] {
+  --site-bar-ink: var(--ibra-card-text);
+  --site-cv-bg: var(--ibra-sky);
+  --site-cv-ink: var(--ibra-navy);
+  --site-link: var(--ibra-link-on-sea);
+  --site-sky-hl-bg: var(--ibra-hl-on-dark-bg);
+  --site-sky-hl-ink: var(--ibra-hl-on-dark-ink);
+  --site-shadow: 0 14px 32px -16px rgba(0, 0, 0, .75);
+  color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
+
+/* ---------------------------------------------------------------- reset */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ibra-ground-sea);
+  color: var(--ibra-on-sea);
+  font-family: var(--site-font-body);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+main { flex: 1 0 auto; display: block; }
+img, svg, video { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--site-font-head);
+  margin: 0;
+  line-height: 1.15;
+  letter-spacing: var(--ibra-head-tracking);
+  text-wrap: balance;
+}
+h1 { font-weight: 800; }
+h2, h3, h4, h5, h6 { font-weight: 700; }
+p, figure, blockquote, ul, ol, dl, pre, table { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+a { color: var(--ibra-link-on-sea); text-underline-offset: 3px; }
+
+/* focus: two-tone ring, clears 3:1 on every ground (brand --ibra-focus) */
+:focus-visible {
+  outline: 3px solid var(--ibra-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--ibra-focus-halo);
+}
+
+/* ---------------------------------------------------------------- layout */
+.wrap {
+  max-width: var(--site-wrap);
+  margin-inline: auto;
+  padding-left: max(var(--site-gutter), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--site-gutter), env(safe-area-inset-right, 0px));
+}
+.measure { max-width: var(--site-measure); margin-inline: auto; }
+.stack > * + * { margin-top: var(--stack, 16px); }
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -100px;
+  z-index: 100;
+  background: var(--ibra-btn-bg);
+  color: var(--ibra-btn-text);
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: var(--ibra-radius-pill);
+  text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
+}
+
+/* ---------------------------------------------------------------- grounds
+   .on-sky   : the header band and every card (day sky in light mode, night sky in dark mode)
+   .on-sea   : the body (same deep blue in both modes)
+   .on-seabed: the footer (brown in both modes)
+   Each ground sets its own text colours and the highlight pair, so a highlight
+   straight on the sea is amber text even in light mode, and one inside a day card is a marker. */
+.on-sky {
+  background: var(--ibra-card);
+  color: var(--ibra-card-text);
+  --ground-muted: var(--ibra-card-muted);
+  --ground-line: var(--site-line);
+  --ground-tint: var(--site-tint);
+  --ground-link: var(--site-link);
+  --ibra-hl-bg: var(--site-sky-hl-bg);
+  --ibra-hl-ink: var(--site-sky-hl-ink);
+}
+.on-sea {
+  background: var(--ibra-ground-sea);
+  color: var(--ibra-on-sea);
+  --ground-muted: var(--ibra-on-sea-muted);
+  --ground-line: var(--ibra-on-sea-line);
+  --ground-tint: var(--ibra-on-sea-line);
+  --ground-link: var(--ibra-link-on-sea);
+  --ibra-hl-bg: var(--ibra-hl-on-dark-bg);
+  --ibra-hl-ink: var(--ibra-hl-on-dark-ink);
+}
+.on-seabed {
+  background: var(--ibra-ground-seabed);
+  color: var(--ibra-on-seabed);
+  --ground-muted: var(--ibra-on-seabed);
+  --ground-link: var(--ibra-on-seabed-strong);
+  --ibra-hl-bg: var(--ibra-hl-on-dark-bg);
+  --ibra-hl-ink: var(--ibra-hl-on-dark-ink);
+}
+.on-sky a, .on-sea a, .on-seabed a { color: var(--ground-link); }
+.muted { color: var(--ground-muted); }
+
+/* highlight: <mark> or .hl. Marker on light grounds, amber text on dark ones */
+mark, .hl {
+  background: var(--ibra-hl-bg);
+  color: var(--ibra-hl-ink);
+  font-weight: 700;
+  padding: 0 .14em;
+  margin: 0 -.04em;
+  border-radius: .16em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* divider waves (partials wave-header / wave-seabed inline the brand SVGs) */
+.wave { display: block; width: 100%; line-height: 0; }
+.wave svg { display: block; width: 100%; height: 100%; }
+.wave--header { height: 72px; background: var(--site-bar); }
+.wave--seabed { height: 70px; background: var(--ibra-ground-sea); }
+@media (max-width: 760px) {
+  .wave--header { height: 44px; }
+  .wave--seabed { height: 44px; }
+}
+
+/* ---------------------------------------------------------------- type scale */
+.t-display { font-size: clamp(34px, 5vw, 56px); font-weight: 800; letter-spacing: -.035em; line-height: 1.05; }
+.t-h1 { font-size: clamp(30px, 4.2vw, 48px); font-weight: 800; letter-spacing: -.035em; line-height: 1.08; }
+.t-h2 { font-size: clamp(26px, 2.6vw, 32px); font-weight: 800; }
+.t-h3 { font-size: clamp(20px, 1.9vw, 23px); font-weight: 700; }
+.t-lede { font-size: 19px; line-height: 1.5; }
+.t-small { font-size: 15px; }
+.t-label {
+  font-family: var(--site-font-body);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------------- buttons
+   Every button is red with white bold text and a 4 px drop. Pills are for real buttons only. */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: var(--ibra-radius-pill);
+  background: var(--ibra-btn-bg);
+  color: var(--ibra-btn-text);
+  box-shadow: var(--ibra-shadow-btn);
+  font-family: var(--site-font-body);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+.on-sky a.btn, .on-sea a.btn, .on-seabed a.btn { color: var(--ibra-btn-text); }
+.btn:hover { filter: brightness(1.06); }
+.btn:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ibra-red-dark); }
+.btn:focus-visible { box-shadow: 0 0 0 2px var(--ibra-focus-halo), var(--ibra-shadow-btn); }
+.btn svg { width: 18px; height: 18px; flex: none; }
+/* small buttons keep a 44 px hit area with an invisible ::before */
+.btn--sm { min-height: 36px; padding: 6px 16px; font-size: 15px; }
+.btn--sm::before { content: ""; position: absolute; inset: -4px 0; }
+/* the CV pill and the Email button: navy by day, sky by night */
+.btn--navy { background: var(--site-cv-bg); color: var(--site-cv-ink); box-shadow: none; }
+.on-sky a.btn--navy, .on-sea a.btn--navy { color: var(--site-cv-ink); }
+
+/* ---------------------------------------------------------------- cards and labels */
+.card {
+  border-radius: var(--ibra-radius-md);
+  box-shadow: var(--site-shadow);
+  padding: 24px;
+  min-width: 0;
+  overflow: hidden;
+}
+@media (min-width: 761px) { .card { padding: 32px; } }
+
+/* square labels: tags, language, category. Never pills. */
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  line-height: 1.5;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--ground-tint, var(--site-tint));
+  color: inherit;
+  text-decoration: none;
+}
+a.tag:hover { text-decoration: underline; }
+
+/* toggles (blog filters): square, aria-pressed carries the state */
+.toggle {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 2px solid var(--ground-line);
+  border-radius: 8px;
+  background: transparent;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+.toggle[aria-pressed="true"] { background: var(--ibra-card); color: var(--ibra-card-text); border-color: var(--ibra-card); }
+
+/* ---------------------------------------------------------------- interim shell
+   A plain header bar and footer so the site builds on its own layouts.
+   Phase 2 replaces these with the full header (lockup, CV pill, theme toggle, menu sheet)
+   and the seabed footer. */
+.site-bar { background: var(--site-bar); color: var(--site-bar-ink); }
+.site-bar .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  padding-block: 12px;
+}
+.site-bar .brand { display: inline-flex; align-items: center; gap: .32em; font-size: 24px; color: inherit; text-decoration: none; min-height: 44px; }
+.site-bar .brand svg { width: 1.25em; height: 1.25em; flex: none; }
+.site-bar ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 0; padding: 0; }
+.site-bar ul a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--site-bar-ink); text-decoration: none; font-weight: 600; font-size: 15.5px;
+  padding: 5px 10px; border-radius: 8px;
+}
+.site-bar ul a[aria-current] { font-weight: 800; }
+.site-bar ul a:hover { background: var(--site-tint); }
+
+.site-foot { margin-top: 72px; }
+.site-foot .floor .wrap {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 14px 20px;
+  padding-block: 8px calc(36px + env(safe-area-inset-bottom, 0px));
+}
+.site-foot small { font-size: 14.5px; }
+
+/* wordmark sizes (classes .wm and .ibra-url come from palung.css) */
+.wm { color: inherit; }
+
+/* ---------------------------------------------------------------- page header band */
+.page-head { padding-block: 28px 8px; }
+.page-head > .wrap > * + * { margin-top: 14px; }
+.page-head .lede { color: var(--ground-muted); font-size: 19px; max-width: 62ch; }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 14px; font-weight: 700; color: var(--ground-muted); }
+.crumbs a { color: inherit; }
+
+/* ---------------------------------------------------------------- post card + prose
+   Markdown body styles. Used inside a sky card (.on-sky), so headings, links and
+   highlights follow the card's ground. */
+.post-card {
+  border-radius: var(--ibra-radius-md);
+  box-shadow: var(--site-shadow);
+  padding: 28px 20px 36px;
+  overflow: hidden;
+}
+@media (min-width: 761px) { .post-card { padding: 44px 48px 52px; } }
+.post-card > .cover {
+  display: block;
+  width: calc(100% + 40px);
+  max-width: none;
+  margin: -28px -20px 28px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+@media (min-width: 761px) { .post-card > .cover { width: calc(100% + 96px); margin: -44px -48px 32px; } }
+
+.prose { font-size: 18.5px; line-height: 1.7; overflow-wrap: break-word; }
+.prose > * + * { margin-top: 20px; }
+.prose a { color: var(--ground-link); }
+.prose strong, .prose b { font-weight: 700; }
+.prose h2 { font-size: clamp(26px, 2.6vw, 32px); font-weight: 800; margin-top: 56px; scroll-margin-top: 24px; }
+.prose h3 { font-size: clamp(20px, 1.9vw, 23px); font-weight: 700; margin-top: 40px; scroll-margin-top: 24px; }
+.prose h4 { font-size: 19px; font-weight: 700; margin-top: 32px; scroll-margin-top: 24px; }
+.prose h2 + *, .prose h3 + *, .prose h4 + * { margin-top: 14px; }
+.prose h2 + h3 { margin-top: 24px; }
+.prose ul, .prose ol { padding-left: 24px; }
+.prose li + li { margin-top: 6px; }
+.prose li > ul, .prose li > ol { margin-top: 6px; }
+.prose ul > li::marker { color: var(--ibra-amber); }
+.prose ol > li::marker { font-weight: 700; color: var(--ground-muted); }
+.prose hr { border: 0; height: 2px; background: var(--ground-line); margin-block: 40px; }
+.prose blockquote {
+  border-left: 4px solid var(--ibra-amber);
+  padding: 4px 0 4px 20px;
+  color: var(--ground-muted);
+  font-style: italic;
+}
+.prose blockquote > * + * { margin-top: 12px; }
+.prose sup { line-height: 0; font-size: .72em; font-weight: 700; }
+.prose sup a { text-decoration: none; padding: 0 1px; }
+.prose img { border-radius: var(--ibra-radius-sm); margin-inline: auto; }
+.prose figure { margin-top: 28px; }
+.prose figure img { width: 100%; }
+.prose figcaption { font-size: 15px; line-height: 1.45; color: var(--ground-muted); margin-top: 8px; text-align: left !important; }
+.prose figcaption a { color: inherit; }
+.prose iframe { display: block; width: 100%; max-width: 100%; border: 0; border-radius: var(--ibra-radius-sm); }
+.prose video { border-radius: var(--ibra-radius-sm); }
+.prose kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .85em; padding: 1px 6px; border-radius: 6px;
+  border: 1px solid var(--ground-line); background: var(--ground-tint);
+}
+
+/* tables scroll inside their own box (render hook adds the wrapper in phase 3) */
+.prose table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.45; display: block; overflow-x: auto; }
+.prose th, .prose td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--ground-line); vertical-align: top; }
+.prose th { font-weight: 700; border-bottom-width: 2px; }
+.prose thead th { white-space: nowrap; }
+
+/* inline code and code blocks: navy panel in both modes (Chroma classes, noClasses = false) */
+.prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .86em;
+  padding: .1em .35em;
+  border-radius: 6px;
+  background: var(--ground-tint);
+}
+.prose pre {
+  background: var(--site-code-bg);
+  color: var(--site-code-ink);
+  border-radius: var(--ibra-radius-sm);
+  padding: 16px 20px;
+  overflow-x: auto;
+  font-size: 15px;
+  line-height: 1.55;
+  tab-size: 4;
+}
+.prose pre code { background: none; padding: 0; font-size: inherit; color: inherit; }
+.chroma { background: var(--site-code-bg); color: var(--site-code-ink); }
+.chroma .c, .chroma .c1, .chroma .cm, .chroma .cs, .chroma .ch, .chroma .cp, .chroma .cpf { color: var(--site-code-muted); font-style: italic; }
+.chroma .k, .chroma .kc, .chroma .kd, .chroma .kn, .chroma .kp, .chroma .kr, .chroma .nt { color: var(--ibra-amber); font-weight: 700; }
+.chroma .kt, .chroma .nc, .chroma .nn, .chroma .nb, .chroma .bp { color: var(--ibra-wave-1); }
+.chroma .s, .chroma .s1, .chroma .s2, .chroma .sb, .chroma .sc, .chroma .sd, .chroma .se, .chroma .sh, .chroma .si, .chroma .sr, .chroma .ss, .chroma .sx { color: var(--ibra-link-on-sea); }
+.chroma .m, .chroma .mb, .chroma .mf, .chroma .mh, .chroma .mi, .chroma .il, .chroma .mo { color: var(--ibra-amber); }
+.chroma .nf, .chroma .fm, .chroma .na { color: var(--ibra-on-sea); font-weight: 700; }
+.chroma .o, .chroma .ow, .chroma .p { color: var(--site-code-muted); }
+.chroma .gd { color: var(--ibra-on-sea-muted); text-decoration: line-through; }
+.chroma .gi { color: var(--ibra-amber); }
+.chroma .err { color: inherit; text-decoration: underline wavy var(--ibra-red); }
+.chroma .hl { display: block; background: var(--site-code-line); color: inherit; font-weight: inherit; padding: 0; margin: 0; border-radius: 0; }
+.chroma .lnt, .chroma .ln { color: var(--site-code-muted); margin-right: .8em; user-select: none; }
+.chroma .lntable { border-spacing: 0; display: table; }
+.chroma .lntd { padding: 0; border: 0; vertical-align: top; }
+
+/* footnotes (Goldmark): uncited notes are not rendered by Hugo */
+.prose .footnotes {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 2px solid var(--ground-line);
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--ground-muted);
+}
+.prose .footnotes hr { display: none; }
+.prose .footnotes ol { padding-left: 28px; }
+.prose .footnotes li + li { margin-top: 8px; }
+.prose .footnotes li:target { background: var(--ground-tint); border-radius: 6px; outline: 2px solid var(--ibra-amber); outline-offset: 2px; }
+.prose .footnote-backref { text-decoration: none; margin-left: 4px; }
+.prose [id^="fn:"], .prose [id^="fnref:"] { scroll-margin-top: 24px; }
+
+/* KaTeX blocks scroll instead of overflowing on phones */
+.prose .katex-display { overflow-x: auto; overflow-y: hidden; padding-block: 4px; }
+
+/* ---------------------------------------------------------------- listing (interim) */
+.grid-cards { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.entry { display: flex; flex-direction: column; border-radius: var(--ibra-radius-md); box-shadow: var(--site-shadow); overflow: hidden; text-decoration: none; }
+.on-sea a.entry, a.entry { color: var(--ibra-card-text); }
+.entry img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.entry .entry-body { padding: 18px 20px 22px; display: grid; gap: 8px; }
+.entry h2, .entry h3 { font-size: 20px; font-weight: 700; }
+.entry p { color: var(--ibra-card-muted); font-size: 16px; line-height: 1.5; }
+.entry:hover h2, .entry:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.filters { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+.filters fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.filters legend { float: left; margin-right: 6px; }
+.pager { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 32px; }
+
+/* ---------------------------------------------------------------- motion */
+@media (prefers-reduced-motion: no-preference) {
+  .btn, .toggle, .site-bar ul a { transition: background-color .15s ease, filter .15s ease, transform .1s ease; }
+}

@@ -1,0 +1,34 @@
+{{- /* Interim post and page template (phase 1): sky header band, wave, one sky card with the
+       cover image and the Markdown body. Phase 3 replaces it with the full post layout
+       (breadcrumb, square tags, sticky contents list, prev/next). */ -}}
+{{ define "main" }}
+{{- $showMeta := not (or site.Params.hideMeta .Params.hideMeta) }}
+<section class="page-head on-sky">
+  <div class="wrap measure">
+    {{- if $showMeta }}
+    <p class="crumbs">
+      {{- with .Parent }}{{ if not .IsHome }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><span aria-hidden="true">/</span>{{ end }}{{ end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+      <span aria-hidden="true">/</span>
+      <span>{{ .ReadingTime }} min read</span>
+      {{- with .Params.language }}<span class="tag">{{ . }}</span>{{ end }}
+    </p>
+    {{- end }}
+    <h1 class="t-h1">{{ .Title }}</h1>
+    {{- with .Description }}
+    <p class="lede">{{ . }}</p>
+    {{- end }}
+  </div>
+</section>
+{{ partial "wave-header.html" . }}
+<div class="wrap measure">
+  <article class="post-card on-sky">
+    {{- if and .Params.thumbnail (not (or site.Params.hidePageThumbnail .Params.hidePageThumbnail)) }}
+    <img class="cover" src="{{ .Params.thumbnail | relURL }}" alt="{{ .Params.thumbnailAlt | default .Title }}">
+    {{- end }}
+    <div class="prose">
+      {{ .Content }}
+    </div>
+  </article>
+</div>
+{{ end }}

@@ -1,0 +1,111 @@
+/* Web fonts (or self-host from /fonts):
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"> */
+
+/* Colour rules (guide v9):
+   - Amber and red are the same in light and dark mode.
+   - Amber is for highlights, dots and big numbers. Red is for buttons: every website button is red
+     by default (white bold text). There are no amber buttons. Red is never text. Amber is a fill on light grounds (dots, marker highlights) and may be text on dark grounds (emphasis, display).
+     Text is navy, white or muted. Large display numbers may be amber on navy.
+   - The wordmark and URL dots are always #FFB224, on sky too. */
+:root {
+  /* brand, fixed in both themes */
+  --ibra-navy: #0A2B45;
+  --ibra-sky: #DCEFF6;
+  --ibra-amber: #FFB224;
+  --ibra-red: #D42A3C;          /* hi-vis red: every button, white bold text */
+  --ibra-red-dark: #A51B2B;     /* the 4px drop under buttons */
+  --ibra-sea: #0E5A80;
+  --ibra-sea-mark: #1A78AE;     /* the sea inside logo Option C */
+
+  /* website grounds: header = sky, body = sea, footer = seabed. One flat colour per band,
+     no colour change while scrolling. The sea (Dalam) is the same in both modes.
+     Light is day, dark is night. Cards always match the sky.
+     The seabed is brown in both modes. Brown is a special case for the website footer only,
+     not a palette colour: don't use it anywhere else. Divider waves are flat colour, no white line. */
+  --ibra-ground-sky: #DCEFF6;
+  --ibra-ground-sea: #0E3A5C;
+  --ibra-ground-seabed: #3A2A1E;
+  --ibra-ground-seabed-top: #5C4330;  /* upper layer of the seabed wave */
+  --ibra-card: #DCEFF6;         /* cards on the sea = the sky */
+  --ibra-card-tint: #C6E2EE;
+  --ibra-card-text: #0A2B45;
+  --ibra-card-muted: #3B5D73;
+  --ibra-on-sea: #FFFFFF;       /* text straight on the sea */
+  --ibra-link-on-sea: #8ED3EC;
+  --ibra-on-sea-muted: #BCD6E6;  /* secondary text straight on the sea */
+  --ibra-on-sea-line: #2D5B7C;   /* rules and borders straight on the sea */
+  --ibra-on-seabed: #BFD8E6;     /* footer text on the seabed */
+  --ibra-on-seabed-strong: #E4F1F7; /* footer links on the seabed (amber underline) */
+
+  /* divider wave, sky to sea: three layers, top to bottom = wave-1, wave-2, then the sea itself.
+     Shapes in assets/waves/web-header.svg; the seabed wave (web-seabed.svg) uses the two seabed tokens. */
+  --ibra-wave-1: #6CBDE0;
+  --ibra-wave-2: #1F6E9E;
+
+  /* highlights follow the GROUND under the text, not the mode.
+     Light grounds (day sky, day cards): amber marker behind navy text.
+     Dark grounds (sea, night sky, night cards): amber text, no fill.
+     Set --ibra-hl-bg / --ibra-hl-ink per ground from the four fixed values below. */
+  --ibra-hl-on-light-bg: #FFB224;
+  --ibra-hl-on-light-ink: #0A2B45;
+  --ibra-hl-on-dark-bg: transparent;
+  --ibra-hl-on-dark-ink: #FFB224;
+  --ibra-hl-bg: var(--ibra-hl-on-light-bg);
+  --ibra-hl-ink: var(--ibra-hl-on-light-ink);
+
+  /* focus ring, two-tone so it clears 3:1 on every ground (red alone is 2.4:1 on the sea):
+     outline: 3px solid var(--ibra-focus); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ibra-focus-halo); */
+  --ibra-focus: #D42A3C;
+  --ibra-focus-halo: #FFFFFF;
+
+  /* theme, light (pages without the grounds, like the guide itself) */
+  --ibra-bg: #DCEFF6;
+  --ibra-surface: #FFFFFF;
+  --ibra-text: #0A2B45;
+  --ibra-muted: #3B5D73;
+  --ibra-line: #BBD7E3;
+  --ibra-tint: #C1E3EF;
+  --ibra-link: #0E5A80;
+
+  --ibra-font-head: "Sora", "Trebuchet MS", sans-serif;   /* 800 display, 700 headings */
+  --ibra-font-body: "Source Sans 3", "Segoe UI", sans-serif; /* 400 / 700, labels 800 caps .1em */
+  --ibra-head-tracking: -0.035em;
+  --ibra-radius-sm: 12px;
+  --ibra-radius-md: 24px;
+  --ibra-radius-pill: 999px;    /* website buttons only. Never in slides or carousels; highlights use --ibra-radius-md */
+  --ibra-shadow-card: 0 10px 28px -14px rgba(10, 43, 69, .45);
+  --ibra-shadow-btn: 0 4px 0 #A51B2B;
+  --ibra-btn-bg: #D42A3C; --ibra-btn-text: #FFFFFF;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ibra-bg: #071E31; --ibra-surface: #0D2A42; --ibra-text: #E4F1F7; --ibra-muted: #9BB8CA;
+    --ibra-line: #1D4563; --ibra-tint: #123A57; --ibra-link: #4FA8D2;
+    --ibra-ground-sky: #061A2B; --ibra-ground-sea: #0E3A5C;
+    --ibra-card: #061A2B; --ibra-card-tint: #0F2D46; --ibra-card-text: #E4F1F7; --ibra-card-muted: #B9D2E0;
+    --ibra-wave-1: #1A78AE; --ibra-wave-2: #13608F;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ibra-bg: #071E31; --ibra-surface: #0D2A42; --ibra-text: #E4F1F7; --ibra-muted: #9BB8CA;
+  --ibra-line: #1D4563; --ibra-tint: #123A57; --ibra-link: #4FA8D2;
+  --ibra-ground-sky: #061A2B; --ibra-ground-sea: #0E3A5C;
+  --ibra-card: #061A2B; --ibra-card-tint: #0F2D46; --ibra-card-text: #E4F1F7; --ibra-card-muted: #B9D2E0;
+  --ibra-wave-1: #1A78AE; --ibra-wave-2: #13608F;
+  color-scheme: dark;
+}
+
+/* wordmark: <span class="wm"><span class="di">ı<b></b></span>brafdj</span> */
+.wm { font-family: var(--ibra-font-head); font-weight: 800; letter-spacing: -0.045em; line-height: 1; white-space: nowrap; }
+.wm .di { display: inline-block; letter-spacing: 0; margin-right: -0.045em; }
+.wm .di b { display: inline-block; width: .2em; height: .2em; border-radius: 50%; background: var(--ibra-amber); vertical-align: .61em; margin: 0 .086em 0 -.286em; }
+
+/* URL wordmark: ibrafdj.com in Sora 800, amber dots on the dotless ı and for the ".". "com" matches "ibrafdj".
+   <span class="ibra-url"><span class="i">ı<b></b></span>brafdj<b class="dot"></b>com</span>
+   Show it only where the URL appears; next to it, leave out the logo mark + ibrafdj lockup. */
+.ibra-url { font-family: var(--ibra-font-head); font-weight: 800; letter-spacing: -0.035em; white-space: nowrap; }
+.ibra-url .i { display: inline-block; letter-spacing: 0; margin-right: -0.035em; }
+.ibra-url .i b { display: inline-block; width: .2em; height: .2em; border-radius: 50%; background: var(--ibra-url-dot, var(--ibra-amber)); vertical-align: .61em; margin: 0 .086em 0 -.286em; }  /* same place as the dot in assets/logo/lockup-*.svg: centre .156em right of the ı origin, .71em above the baseline */
+.ibra-url .dot { display: inline-block; width: .2em; height: .2em; border-radius: 50%; background: var(--ibra-url-dot, var(--ibra-amber)); margin: 0 .04em 0 .05em; }
+/* the dots are always --ibra-amber, on sky and navy alike */

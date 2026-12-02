@@ -1,0 +1,16 @@
+{{- /* Interim header bar (phase 1). Phase 2 replaces it with the full Palung header:
+       lockup, CV pill, theme toggle and the phone menu sheet. */ -}}
+{{- $current := . }}
+<header class="site-bar">
+  <div class="wrap">
+    <a class="brand" href="{{ "/" | relURL }}" aria-label="ibrafdj, home">{{ partial "logo.html" . }}</a>
+    <nav aria-label="Main">
+      <ul>
+        {{- range site.Menus.main }}
+        {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) (and $current.Section (eq (strings.TrimSuffix "/" (strings.TrimPrefix "/" .URL)) $current.Section)) }}
+        <li><a href="{{ .URL | relURL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+  </div>
+</header>

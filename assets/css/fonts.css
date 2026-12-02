@@ -1,0 +1,25 @@
+{{- /* Rendered with resources.ExecuteAsTemplate in partials/head.html so each font is published with a fingerprinted URL. Files come from assets/brand/fonts/ (scripts/sync-brand.sh). */ -}}
+{{- $sora := resources.Get "brand/fonts/Sora-Variable.woff2" | fingerprint -}}
+{{- $sans := resources.Get "brand/fonts/SourceSans3-Variable.woff2" | fingerprint -}}
+{{- $sansItalic := resources.Get "brand/fonts/SourceSans3-Italic-Variable.woff2" | fingerprint -}}
+@font-face {
+  font-family: "Sora";
+  src: url("{{ $sora.RelPermalink }}") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("{{ $sans.RelPermalink }}") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("{{ $sansItalic.RelPermalink }}") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}

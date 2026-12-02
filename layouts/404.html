@@ -1,0 +1,13 @@
+{{- /* Interim 404 page (phase 1); phase 5 gives it its final design. */ -}}
+{{ define "main" }}
+<section class="page-head on-sky">
+  <div class="wrap measure">
+    <h1 class="t-h1">Lost at sea</h1>
+    <p class="lede">This page doesn't exist, or it has moved.</p>
+  </div>
+</section>
+{{ partial "wave-header.html" . }}
+<div class="wrap measure">
+  <p><a class="btn" href="{{ "/" | relURL }}">Back to the homepage</a></p>
+</div>
+{{ end }}

@@ -1,61 +1,65 @@
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-  <link rel="icon" href="{{ if (isset .Site.Params "favicon") }}{{ .Site.Params.favicon }}{{ else }}/favicon.ico{{ end }}">
+  {{- /* Apply the saved theme before the first paint (no flash). The toggle that writes it arrives in phase 2. */}}
+  <script>(function(){try{var t=localStorage.getItem("ibrafdj-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 
-  <title>
-  {{ if not .IsHome }}{{ .Title }} - {{ end }}{{ site.Params.homeTitle }}
-  </title>
-  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end -}}" />
-  {{- if .Keywords }}
-  <meta name="keywords" content="{{ delimit .Keywords "," }}" />
-  {{ end -}}
-  {{- if .Params.Author }}
-  <meta name="author" content="{{ .Params.Author}}" />
-  {{ end -}}
-
+  <title>{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ site.Params.homeTitle }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary | plainify | strings.TrimSpace }}{{ else }}{{ with site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
+  {{- with .Keywords }}
+  <meta name="keywords" content="{{ delimit . "," }}">
+  {{- end }}
+  {{- with .Params.author }}
+  <meta name="author" content="{{ . }}">
+  {{- end }}
+  <meta name="theme-color" content="#DCEFF6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#061A2B" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{{ site.Params.favicon | default "/favicon.ico" | relURL }}">
+  <link rel="canonical" href="{{ .Permalink }}">
   {{ hugo.Generator }}
 
-  {{- $styles := resources.Get "css/styles.css" | postCSS (dict "config" "./assets/css/") -}}
-  {{- if hugo.IsServer }}
-  <link rel="stylesheet" href="{{ $styles.RelPermalink }}" />
-  {{ else }}
-  {{- $styles := $styles| minify | fingerprint | resources.PostProcess -}}
-  <link
-    rel="stylesheet"
-    href="{{ $styles.Permalink }}"
-    integrity="{{ $styles.Data.Integrity }}"
-    crossorigin="anonymous"
-  />
-  {{ end -}}
+  {{- /* Fonts, brand tokens and the site stylesheet, bundled into one fingerprinted file. */}}
+  {{- $fonts := resources.Get "css/fonts.css" | resources.ExecuteAsTemplate "css/fonts.css" . }}
+  {{- $tokens := resources.Get "brand/palung.css" }}
+  {{- $site := resources.Get "css/site.css" }}
+  {{- $css := slice $fonts $tokens $site | resources.Concat "css/ibrafdj.css" }}
+  {{- if hugo.IsProduction }}
+    {{- $css = $css | minify | fingerprint "sha384" }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous">
+  {{- else }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{- end }}
+  {{- with resources.Get "brand/fonts/Sora-Variable.woff2" | fingerprint }}
+  <link rel="preload" href="{{ .RelPermalink }}" as="font" type="font/woff2" crossorigin>
+  {{- end }}
 
-  {{ $noop := .WordCount }}
-  {{ if .Page.Store.Get "hasMath" }}
-    {{ $katex_css_url := printf "https://cdn.jsdelivr.net/npm/katex@latest/dist/katex%s.css" (cond hugo.IsProduction ".min" "") -}}
-    {{ with try (resources.GetRemote $katex_css_url) -}}
-      {{ with .Err -}}
-        {{ errorf "Could not retrieve KaTeX css file from CDN. Reason: %s." . -}}
-      {{ else with.Value -}}
-        {{ with resources.Copy (printf "css/katex%s.css" (cond hugo.IsProduction ".min" "")) . }}
-          {{ $secureCSS := . | resources.Fingerprint "sha512" -}}
-<link rel="stylesheet" href="{{- .RelPermalink -}}" integrity="{{- $secureCSS.Data.Integrity -}}" crossorigin="anonymous">
-        {{ end -}}
-      {{ end -}}
-    {{ end -}}
-  {{ end }}
+  {{- /* KaTeX styles, only on pages that render maths (render-passthrough.html sets hasMath).
+         Pinned to the KaTeX version that Hugo's transform.ToMath embeds (Hugo 0.170.1 -> KaTeX 0.18.4),
+         downloaded at build time and self-hosted with a fingerprint. */}}
+  {{- $noop := .WordCount }}
+  {{- if .Store.Get "hasMath" }}
+    {{- $katexVersion := "0.18.4" }}
+    {{- $min := cond hugo.IsProduction ".min" "" }}
+    {{- $url := printf "https://cdn.jsdelivr.net/npm/katex@%s/dist/katex%s.css" $katexVersion $min }}
+    {{- with try (resources.GetRemote $url) }}
+      {{- with .Err }}
+        {{- errorf "Could not retrieve the KaTeX stylesheet from %s: %s" $url . }}
+      {{- else with .Value }}
+        {{- with resources.Copy (printf "css/katex-%s%s.css" $katexVersion $min) . | fingerprint "sha512" }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+        {{- end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
 
-  {{ range .AlternativeOutputFormats -}}
-    {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
-  {{ end -}}
+  {{- range .AlternativeOutputFormats }}
+  {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
+  {{- end }}
 
   {{ partial "opengraph.html" . }}
   {{ partial "twitter_cards.html" . }}
   {{ partial "schema.html" . }}
-
-  {{ if gt (len .Site.Languages) 1}}
-  <meta name="lang" content="{{ .Site.Language }}" />
-  {{ end }}
 
   {{ template "_internal/google_analytics.html" . }}
 </head>
