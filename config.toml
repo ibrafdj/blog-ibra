@@ -5,14 +5,15 @@ locale = "en"
 # No theme: every template lives in layouts/ (Palung redesign). The blist submodule
 # stays checked in, unused, until the cleanup phase removes it.
  
+# Header links (Blog, Projects, About, CV; decision 4). "Book a call" lives in the landing header.
 [[menu.main]]
     name = "Blog"
-    url = "blog"
+    url = "blog/"
     weight = 1
 
 [[menu.main]]
     name = "Projects"
-    url = "project"
+    url = "project/"
     weight = 2
 
 [[menu.main]]
@@ -21,14 +22,12 @@ locale = "en"
     weight = 3
 
 [[menu.main]]
+    identifier = "cv"
     name = "CV"
     url = "page/cv.pdf"
     weight = 4
-
-[[menu.main]]
-    name = "Call Me!"
-    url = "https://zcal.co/ibrafdj/meet"
-    weight = 5
+    [menu.main.params]
+      pill = true
 
 [params]
   # Site name in the browser tab
@@ -37,7 +36,7 @@ locale = "en"
   introSubtitle = "A Lead Robotics Engineer with 6 years of experience building field-tested mobile robotics systems"
   introPhoto = "/ibra.jpg"
 
-  copyright = "Copyright © 2026 - Ibrahim Fadhil Djauhari · All rights reserved"
+  author = "Ibrahim Fadhil Djauhari"
   favicon = "/favicon.ico"
 
   # Hide the date and reading time (site-wide, or per page in front matter)
@@ -49,35 +48,7 @@ locale = "en"
   # Hide the cover image on the post page (per page: hidePageThumbnail: true)
   hidePageThumbnail = false
 
-[params.homepage.social]
-  # Global params common for both languages
-  title = "Want to get in touch?"
-  description = "Contact me through my social media!"
-
-  [[params.homepage.social.icons]]
-    website = "phone"
-    url = "https://zcal.co/ibrafdj/meet"
-  [[params.homepage.social.icons]]
-    website = "email"
-    url = "ibrafdj@gmail.com"
-  [[params.homepage.social.icons]]
-    website = "linkedin"
-    url = "https://www.linkedin.com/in/ibrafdj/"
-  [[params.homepage.social.icons]]
-    website = "googlescholar"
-    url = "https://scholar.google.com/citations?user=LwwjG_IAAAAJ"
-  [[params.homepage.social.icons]]
-    website = "github"
-    url = "https://github.com/ibrafdj"
-  [[params.homepage.social.icons]]
-    website = "x"
-    url = "https://x.com/ibrafdj"
-  # [[params.homepage.social.icons]]
-  #   website = "instagram"
-  #   url = "https://www.instagram.com/ibrafdj/"
-  # [[params.homepage.social.icons]]
-  #   website = "youtube"
-  #   url = "https://www.youtube.com/channel/UCtICwiLkIR1QvWJdVCG85MQ"
+# Contact links (header sheet, footer, landing page) live in data/social.yaml.
 
 [outputs]
   # JSON (the blist search index) dropped with site search (decision 3)

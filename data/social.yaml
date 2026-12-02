@@ -1,0 +1,31 @@
+# One list of contact links for the header sheet, the footer and (phase 4) the landing page.
+#   icon:   name in layouts/partials/icon.html
+#   sheet:  show as a round icon at the foot of the phone menu sheet
+#   footer: show as a text link in the footer
+- name: Email
+  url: mailto:ibrafdj@gmail.com
+  icon: mail
+  footer: true
+- name: LinkedIn
+  url: https://www.linkedin.com/in/ibrafdj/
+  icon: linkedin
+  sheet: true
+  footer: true
+- name: Google Scholar
+  short: Scholar
+  url: https://scholar.google.com/citations?user=LwwjG_IAAAAJ
+  icon: scholar
+  sheet: true
+  footer: true
+- name: GitHub
+  url: https://github.com/ibrafdj
+  icon: github
+  sheet: true
+  footer: true
+- name: X
+  url: https://x.com/ibrafdj
+  icon: x
+  sheet: true
+- name: Book a call
+  url: https://zcal.co/ibrafdj/meet
+  icon: calendar

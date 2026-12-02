@@ -1,9 +1,22 @@
-{{- /* Interim footer (phase 1). Phase 2 adds "Back to the surface" and the text links. */ -}}
+{{- /* Seabed footer: "Back to the surface" button, contact links with amber underlines, copyright. */ -}}
 <footer class="site-foot">
   {{ partial "wave-seabed.html" . }}
   <div class="floor on-seabed">
     <div class="wrap">
-      <small>{{ site.Params.copyright }}</small>
+      <a class="btn" href="#top">{{ partial "icon.html" "arrow-up" }}Back to the surface</a>
+      <nav class="foot-links" aria-label="Contact">
+        {{- range where hugo.Data.social "footer" true }}
+        <a href="{{ .url }}">{{ .short | default .name }}</a>
+        {{- end }}
+        {{- range where site.Menus.main "Identifier" "cv" }}
+        <a href="{{ .URL | relURL }}">{{ .Name }}</a>
+        {{- end }}
+      </nav>
+      <small>© {{ now.Year }} {{ site.Params.author }}</small>
     </div>
   </div>
 </footer>
+<div class="toast" role="status" aria-live="polite" hidden data-toast></div>
+{{- with resources.Get "js/site.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2018") | fingerprint "sha384" }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" defer></script>
+{{- end }}

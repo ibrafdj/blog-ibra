@@ -283,14 +283,17 @@ a.tag:hover { text-decoration: underline; }
 }
 .toggle[aria-pressed="true"] { background: var(--ibra-card); color: var(--ibra-card-text); border-color: var(--ibra-card); }
 
-/* ---------------------------------------------------------------- interim shell
-   A plain header bar and footer so the site builds on its own layouts.
-   Phase 2 replaces these with the full header (lockup, CV pill, theme toggle, menu sheet)
-   and the seabed footer. */
-.site-bar { background: var(--site-bar); color: var(--site-bar-ink); }
-.site-bar .wrap {
+/* ---------------------------------------------------------------- header
+   Sky bar: lockup left; links, CV pill and the theme toggle right.
+   At 760 px and below the links hide and the menu button opens a full-width sheet. */
+.site-bar { position: relative; z-index: 30; background: var(--site-bar); color: var(--site-bar-ink); }
+body::before { /* paint the notch area the same colour as the bar */
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--site-bar);
+}
+.site-bar > .wrap {
+  position: relative;
+  z-index: 32; /* the bar stays above the scrim while the sheet is open */
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px 20px;
@@ -298,22 +301,102 @@ a.tag:hover { text-decoration: underline; }
 }
 .site-bar .brand { display: inline-flex; align-items: center; gap: .32em; font-size: 24px; color: inherit; text-decoration: none; min-height: 44px; }
 .site-bar .brand svg { width: 1.25em; height: 1.25em; flex: none; }
-.site-bar ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 0; padding: 0; }
+.bar-r { display: flex; align-items: center; gap: 6px 10px; }
+.site-bar ul { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 0; padding: 0; }
 .site-bar ul a {
   display: inline-flex; align-items: center; min-height: 44px;
-  color: var(--site-bar-ink); text-decoration: none; font-weight: 600; font-size: 15.5px;
+  color: var(--site-bar-muted); text-decoration: none; font-weight: 600; font-size: 15.5px;
   padding: 5px 10px; border-radius: 8px;
 }
-.site-bar ul a[aria-current] { font-weight: 800; }
-.site-bar ul a:hover { background: var(--site-tint); }
+.site-bar ul a[aria-current] { color: var(--site-bar-ink); font-weight: 800; }
+.site-bar ul a:hover { color: var(--site-bar-ink); background: var(--site-tint); }
+.site-bar ul a.pill {
+  position: relative; min-height: 34px;
+  color: var(--site-cv-ink); background: var(--site-cv-bg);
+  font-weight: 800; border-radius: var(--ibra-radius-pill); padding-inline: 14px;
+}
+.site-bar ul a.pill::before { content: ""; position: absolute; inset: -5px 0; } /* 44 px hit area */
+.site-bar ul a.pill:hover { color: var(--site-cv-ink); background: var(--site-cv-bg); filter: brightness(1.15); }
 
+.theme-t, .menu-btn {
+  width: 44px; height: 44px; flex: none;
+  display: grid; place-items: center;
+  padding: 0; border: 0; background: transparent; color: var(--site-bar-ink); cursor: pointer;
+}
+.theme-t { border-radius: 50%; }
+.menu-btn { display: none; border-radius: 12px; margin-right: -6px; }
+.theme-t:hover, .menu-btn:hover, .menu-btn[aria-expanded="true"] { background: var(--site-tint); }
+.theme-t svg, .menu-btn svg { width: 24px; height: 24px; }
+.theme-t .i-sun, .menu-btn .i-close { display: none; }
+.menu-btn[aria-expanded="true"] .i-close { display: block; }
+.menu-btn[aria-expanded="true"] .i-menu { display: none; }
+:root[data-theme="dark"] .theme-t .i-sun { display: block; }
+:root[data-theme="dark"] .theme-t .i-moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-t .i-sun { display: block; }
+  :root:not([data-theme="light"]) .theme-t .i-moon { display: none; }
+}
+
+.sheet {
+  position: absolute; left: 0; right: 0; top: 100%; z-index: 31;
+  background: var(--site-bar); color: var(--site-bar-ink);
+  border-bottom: 1px solid var(--site-line);
+  box-shadow: 0 24px 30px -20px rgba(0, 0, 0, .6);
+}
+.sheet .wrap { display: grid; padding-block: 0 16px; }
+.sheet a.big {
+  display: flex; align-items: center; min-height: 52px;
+  font-family: var(--site-font-head); font-weight: 700; font-size: 22px; letter-spacing: -.03em;
+  color: var(--site-bar-ink); text-decoration: none;
+  border-bottom: 1px solid var(--site-line);
+}
+.sheet .sheet-foot { padding-top: 14px; }
+.scrim { position: fixed; inset: 0; z-index: 29; background: rgba(6, 26, 43, .45); }
+
+@media (max-width: 760px) {
+  .site-bar > .wrap { padding-block: 8px; }
+  .bar-r { gap: 2px; margin-left: auto; }
+  .bar-r nav { display: none; }
+  .menu-btn { display: grid; }
+}
+@media (min-width: 761px) {
+  .sheet, .scrim { display: none !important; }
+}
+
+/* round icon links (sheet foot, landing hero) */
+.icons { display: flex; flex-wrap: wrap; gap: 6px; }
+.icons a {
+  width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%;
+  color: var(--site-bar-ink); background: var(--site-tint); border: 1px solid var(--site-line);
+}
+.icons a:hover { border-color: currentColor; }
+.icons svg { width: 18px; height: 18px; }
+
+/* ---------------------------------------------------------------- footer (seabed) */
 .site-foot { margin-top: 72px; }
 .site-foot .floor .wrap {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 14px 20px;
   padding-block: 8px calc(36px + env(safe-area-inset-bottom, 0px));
 }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.site-foot .foot-links a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 10px 8px;
+  color: var(--ibra-on-seabed-strong); font-weight: 700; font-size: 15px;
+  text-decoration: underline; text-decoration-color: var(--ibra-amber);
+  text-decoration-thickness: 2px; text-underline-offset: 4px;
+}
+.site-foot .foot-links a:hover { text-decoration-thickness: 3px; }
 .site-foot small { font-size: 14.5px; }
+
+/* status toast (copy email) */
+.toast {
+  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
+  z-index: 90; max-width: calc(100vw - 32px);
+  background: var(--ibra-navy); color: var(--ibra-on-sea);
+  padding: 10px 18px; border-radius: var(--ibra-radius-sm); font-weight: 700;
+  box-shadow: var(--site-shadow); user-select: all;
+}
 
 /* wordmark sizes (classes .wm and .ibra-url come from palung.css) */
 .wm { color: inherit; }
@@ -458,5 +541,5 @@ a.tag:hover { text-decoration: underline; }
 
 /* ---------------------------------------------------------------- motion */
 @media (prefers-reduced-motion: no-preference) {
-  .btn, .toggle, .site-bar ul a { transition: background-color .15s ease, filter .15s ease, transform .1s ease; }
+  .btn, .toggle, .site-bar ul a, .theme-t, .menu-btn, .icons a { transition: background-color .15s ease, filter .15s ease, transform .1s ease; }
 }
