@@ -8,6 +8,21 @@ date: "2025-09-24"
 # language: "english"
 thumbnail: "/project/rov-shipwreck-mapping.jpg"
 hideMeta: true
+weight: 3
+landing:
+  title: "Shipwreck mapping with an ROV"
+  summary: "Planned and piloted a three-day photogrammetry survey of two wrecks at 30 m, then built a CUDA pipeline to turn 10,000+ images into 3D models."
+  more: "See the survey images"
+gallery:
+  - src: rov-shipwreck.jpg
+    alt: "Photogrammetry view of the shipwreck survey"
+  - src: rov-operator.jpg
+    alt: "Ibrahim operating the ROV from the support vessel"
+outputs:
+  - kind: "Survey"
+    text: "Two wrecks at 30 m over three days, piloted from the support vessel."
+  - kind: "Pipeline"
+    text: "10,000+ images to textured 3D models with a CUDA photogrammetry pipeline."
 ---
 
 This project, part of a joint research mission between Rovostech with Bandung Institute of Technology (ITB), focused on developing and applying ROV-based photogrammetry methods for mapping underwater archaeological sites. The primary objective was to acquire high-resolution visual data of sunken shipwrecks (KM Posso and KM Tabularasa) at 30m depths, enabling detailed 3D reconstruction for maritime archaeology.

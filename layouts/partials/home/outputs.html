@@ -1,0 +1,15 @@
+{{- /* Output rows for a project: kind + text (+ DOI link, + patent number). Rows whose text is todo
+       are hidden on the live site; a missing DOI or number just leaves it off. */ -}}
+{{- with . }}
+<ul class="outputs">
+  {{- range . }}
+    {{- if or (partial "is-set.html" .text) hugo.IsServer }}
+  <li><span>{{ .kind }}</span><span>
+    {{- if partial "is-set.html" .text }}{{ .text }}{{ else }}{{ partial "todo.html" "title, journal, DOI" }}{{ end }}
+    {{- if partial "is-set.html" .doi }} <a href="{{ .doi }}">DOI</a>{{ end }}
+    {{- if isset . "number" }}{{ if partial "is-set.html" .number }} No. {{ .number }}{{ else }} {{ partial "todo.html" "no." }}{{ end }}{{ end -}}
+  </span></li>
+    {{- end }}
+  {{- end }}
+</ul>
+{{- end }}

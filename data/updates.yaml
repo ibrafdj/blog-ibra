@@ -1,0 +1,24 @@
+# "Latest updates" on the landing page, newest first; the first five show.
+# kind: Paper and Talk get the amber dot. link is optional.
+# Any field set to todo shows as a "to do" tag locally; an item with a todo field is
+# left out of the live site.
+all_url: todo        # "All updates" page; the link stays hidden until set
+items:
+  - date: "Sep 2026"
+    kind: Milestone
+    text: "Started my PhD at the University of Southampton."
+  - date: "May 2026"
+    kind: Writing
+    text: "Published an analysis of suspected UUV findings in Indonesia."
+    link: /blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/
+  - date: todo
+    kind: Paper
+    text: "Q1 journal paper on AUV subsea cable inspection."
+    link: todo
+  - date: "Mar 2025"
+    kind: Talk
+    text: "Presented graph-SLAM cable search at IEEE UT 2025, Taipei."
+    link: https://doi.org/10.1109/UT61067.2025.10947380
+  - date: "2024"
+    kind: Field
+    text: "AUV sea trials off Plymouth for the cable survey system."

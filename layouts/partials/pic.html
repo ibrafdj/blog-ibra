@@ -1,0 +1,12 @@
+{{- /* Responsive <img> from an image resource (page bundle or assets/).
+       dict: res (resource), alt, width (display width in CSS px, default 800), class, eager (bool) */ -}}
+{{- $res := .res }}{{ $w := .width | default 800 }}
+{{- $set := slice }}{{ $last := "" }}
+{{- range slice (int (div $w 2)) $w (mul $w 2) }}
+  {{- $target := cond (gt . $res.Width) $res.Width . }}
+  {{- $r := $res.Resize (printf "%dx webp q78" $target) }}
+  {{- if ne $r.RelPermalink $last }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) }}{{ $last = $r.RelPermalink }}{{ end }}
+{{- end }}
+{{- $main := $res.Resize (printf "%dx webp q78" (cond (gt $w $res.Width) $res.Width $w)) }}
+<img src="{{ $main.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="(min-width: 1160px) {{ $w }}px, 100vw" width="{{ $main.Width }}" height="{{ $main.Height }}" alt="{{ .alt }}"{{ with .class }} class="{{ . }}"{{ end }}{{ if not .eager }} loading="lazy" decoding="async"{{ end }}>
+{{- /* chomp */ -}}

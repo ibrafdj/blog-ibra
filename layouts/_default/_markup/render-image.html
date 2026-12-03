@@ -1,0 +1,11 @@
+{{- /* Markdown images. A standalone image becomes a figure, and its title becomes the caption:
+       ![Sea Wing glider](haiyi.jpg "Sea Wing (Haiyi) UUV. Source: [Sutton](https://www.hisutton.com/)")
+       The caption is Markdown, so links work; "Source: …" goes on its own line. */ -}}
+{{- partial "figure.html" (dict
+  "page" .Page
+  "src" .Destination
+  "alt" .PlainText
+  "caption" .Title
+  "block" .IsBlock
+) -}}
+{{- /* chomp */ -}}

@@ -1,0 +1,38 @@
+{{- /* Header bar on the sky ground: lockup, Blog / Projects / About / CV pill, theme toggle.
+       At 760 px and below the links move into a full-width sheet opened by the menu button. */ -}}
+{{- $current := . }}
+<header class="site-bar" id="top">
+  <div class="wrap">
+    <a class="brand" href="{{ "/" | relURL }}" aria-label="ibrafdj, home">{{ partial "logo.html" . }}</a>
+    <div class="bar-r">
+      <nav aria-label="Main">
+        <ul>
+          {{- range site.Menus.main }}
+          {{- $section := strings.TrimSuffix "/" (strings.TrimPrefix "/" .URL) }}
+          {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) (and $current.Section (eq $section $current.Section)) (eq (strings.TrimSuffix "/" $current.RelPermalink) (printf "/%s" $section)) }}
+          <li><a href="{{ .URL | relURL }}"{{ if .Params.pill }} class="pill"{{ end }}{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+          {{- end }}
+        </ul>
+      </nav>
+      <button class="theme-t" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode">
+        {{- partial "icon.html" (dict "name" "moon" "class" "i-moon") }}{{ partial "icon.html" (dict "name" "sun" "class" "i-sun") -}}
+      </button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-sheet" aria-label="Open menu" data-menu-button>
+        {{- partial "icon.html" (dict "name" "menu" "class" "i-menu") }}{{ partial "icon.html" (dict "name" "close" "class" "i-close") -}}
+      </button>
+    </div>
+  </div>
+  <div class="sheet" id="menu-sheet" hidden>
+    <nav class="wrap" aria-label="Menu">
+      {{- range site.Menus.main }}
+      <a class="big" href="{{ .URL | relURL }}">{{ .Name }}</a>
+      {{- end }}
+      <div class="sheet-foot icons">
+        {{- range where hugo.Data.social "sheet" true }}
+        <a href="{{ .url }}" aria-label="{{ .name }}">{{ partial "icon.html" .icon }}</a>
+        {{- end }}
+      </div>
+    </nav>
+  </div>
+  <div class="scrim" hidden data-menu-scrim></div>
+</header>

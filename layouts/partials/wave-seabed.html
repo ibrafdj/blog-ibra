@@ -1,0 +1,2 @@
+{{- /* Sea-to-seabed divider: inlines assets/brand/waves/web-seabed.svg. */ -}}
+<div class="wave wave--seabed" aria-hidden="true">{{ with resources.Get "brand/waves/web-seabed.svg" }}{{ .Content | replaceRE `<!--.*?-->` "" | replaceRE ` width="1440" height="7\d"` "" | replaceRE `<svg ` `<svg focusable="false" ` | safeHTML }}{{ end }}</div>

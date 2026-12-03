@@ -12,8 +12,7 @@ language: "indonesian"
 thumbnail: "/blog/merakit-rangkaian-mengarungi-lautan.jpg"
 ---
 
-{{<img caption="<i>Umm, I can explain.</i>"
-src="images/LOA.jpg" >}}
+![Umm, I can explain](images/LOA.jpg "<i>Umm, I can explain.</i>")
 
 *I know what you're (probably) thinking*.
 
@@ -47,9 +46,7 @@ Di banyak bidang lain, isu "Suatu saat robot akan menggantikan pekerjaan manusia
 
   ROV dapat melakukan pergerakan dengan presisi tinggi karena dikendalikan langsung oleh seorang operator. Namun jarak pengoperasiannya terbatas oleh panjang kabel yang dimiliki.
 
-{{<img caption="ROV Hercules"
-source="[NOAA Ocean Exploration](https://oceanexplorer.noaa.gov/technology/subs/rovs/rovs.html)"
-src="https://oceanexplorer.noaa.gov/technology/subs/rovs/media/hercules2-hires.jpg" >}}
+![ROV Hercules](https://oceanexplorer.noaa.gov/technology/subs/rovs/media/hercules2-hires.jpg "ROV Hercules Source: [NOAA Ocean Exploration](https://oceanexplorer.noaa.gov/technology/subs/rovs/rovs.html)")
 
 - *Autonomous Underwater Vehicle* (AUV)
 
@@ -57,9 +54,7 @@ src="https://oceanexplorer.noaa.gov/technology/subs/rovs/media/hercules2-hires.j
 
   AUV dapat menjalankan misi dalam jarak jauh dan jangka panjang. Namun presisi pergerakannya lebih rendah dan proses pembuatannya lebih rumit dibanding dengan ROV.
 
-{{<img caption="REMUS-600 AUV"
-source="[Ocean Observatories](https://oceanobservatories.org/marine-technologies/robotic-auvs/)"
-src="https://oceanobservatories.org/wp-content/uploads/2015/07/AUV_deployment.jpg" >}}
+![REMUS-600 AUV](https://oceanobservatories.org/wp-content/uploads/2015/07/AUV_deployment.jpg "REMUS-600 AUV Source: [Ocean Observatories](https://oceanobservatories.org/marine-technologies/robotic-auvs/)")
 
 *Underwater robotics* merupakan bidang yang sangat spesifik dan *niche*. Aku pun tidak akan bisa terekspos ke bidang ini tanpa pengalamanku pada tahun terakhir di Teknik Elektro ITB...
 
@@ -69,16 +64,13 @@ Aku pertama kali mengenal dunia *underwater robotics* saat aku kuliah tingkat ak
 
 Diantara puluhan topik TA yang tersedia, topik yang paling menarik perhatianku adalah topik tentang ITB *Hybrid Underwater Glider* (ITB-HUG). Riset tentang AUV ini telah dimulai di STEI ITB sejak sekitar tahun 2017. Dibawah bimbingan Prof. Bambang Riyanto Trilaksono, riset ini dijalankan oleh gabungan tim mahasiswa S1, S2, dan S3.
 
-{{<img caption="<i>I'm not allowed to publicly show a photo of the ITB-HUG, so here's an (old) 3D model of it</i> :)"
-src="images/ITB_HUG.jpg" >}}
+![I'm not allowed to publicly show a photo of the ITB-HUG, so here's an (old) 3D model of it :)](images/ITB_HUG.jpg "<i>I'm not allowed to publicly show a photo of the ITB-HUG, so here's an (old) 3D model of it</i> :)")
 
 Ketertarikanku ke ITB-HUG berakar dari besarnya potensi pemanfaatan AUV di Indonesia. Sebagai negara maritim dengan lautan yang sangat luas, aku percaya bahwa Indonesia perlu melakukan eksplorasi bawah laut dalam skala besar untuk memanfaatkan, mengamankan, dan melestarikan lautannya.
 
 HUG merupakan AUV yang dapat bergerak dalam dua mode pergerakan: *propulsion* dan *glide*. Dalam mode *propulsion*, HUG bergerak menggunakan dorongan dari *thruster* (Baling-baling) yang kemudian disetir oleh *rudder* (Sirip). Dalam mode *glide*, HUG bergerak secara *gliding* dengan menenggelamkan dan mengapungkan diri berulang kali dalam suatu siklus.
 
-{{<img caption="Contoh gerakan <i>glide</i> yang dapat dilakukan oleh AUV"
-source="[SeaGlide](http://seaglide.org/about)"
-src="https://images.squarespace-cdn.com/content/v1/52f69916e4b0393d858e6f9f/1391897542872-AHSFKSCSSGJ9WF7VMAZ4/GliderMecnaicsOverview.png?format=2500w" >}}
+![Contoh gerakan glide yang dapat dilakukan oleh AUV](https://images.squarespace-cdn.com/content/v1/52f69916e4b0393d858e6f9f/1391897542872-AHSFKSCSSGJ9WF7VMAZ4/GliderMecnaicsOverview.png?format=2500w "Contoh gerakan <i>glide</i> yang dapat dilakukan oleh AUV Source: [SeaGlide](http://seaglide.org/about)")
 
 Dari membaca deskripsi topik ini saja, aku tau topik ini akan sangat sulit. Membuat robot saja sudah kompleks, apalagi robot yang bisa bergerak di bawah air?
 
@@ -104,8 +96,7 @@ Dalam hari-hari menjelang wisuda, berbagai ide tentang rencana karirku kedepanny
 
 Karena pada saat itu aku belum menemukan alasan kuat untuk kuliah S2, aku pun mencoba melamar pekerjaan dalam berbagai bidang dan posisi. Tujuanku adalah untuk bekerja sambil mengeksplor berbagai bidang baru sebelum menentukan jalur karir jangka panjangku. Selain  itu, tentu aku juga melakukannya karena ingin "tebar jala" agar tidak menjadi pengangguran (Alasan tipikal *job-seeker fresh graduate*).
 
-{{<img caption="Hari terakhirku sebagai <i>software engineer</i> di <i>Samsung Research Indonesia</i> (SRIN)"
-src="images/SRIN.jpg" >}}
+![Hari terakhirku sebagai software engineer di Samsung Research Indonesia (SRIN)](images/SRIN.jpg "Hari terakhirku sebagai <i>software engineer</i> di <i>Samsung Research Indonesia</i> (SRIN)")
 
 Pada akhirnya, *demand* yang tinggi ditambah gaji yang besar dibanding profesi lain berhasil merayuku untuk bekerja *full-time* sebagai *software engineer*. Walaupun berkarir di bidang ini cukup nyaman dan sangat berpotensi untuk diperdalam, pada akhirnya aku belum merasa "terpanggil" disini. Aku tidak menemukan masalah spesifik yang ingin aku selesaikan atau keahlian tertentu yang ingin aku kuasai sebagai *software engineer*. **Pada saat itulah aku sadar bahwa karirku sebagai *software engineer* ini hanyalah pemberhentian sementara**. Berkarir di bidang ini adalah proses ekplorasiku untuk menemukan pekerjaan sebenernya yang ingin aku tekuni.
 
@@ -113,17 +104,13 @@ Selama bekerja menjadi *software engineer*, aku tetap berkecimpung di dunia *und
 
 ### Tragedi di Laut Bali
 
-{{<img caption="KRI Nanggala 402"
-source="[AP](https://apnews.com/article/indonesia-missing-submarine-kri-nanggala-402-0f713512d5e53131863a67c99016db64)"
-src="https://dims.apnews.com/dims4/default/188aaba/2147483647/strip/true/crop/3000x1992+0+0/resize/1440x956!/format/webp/quality/90/?url=https%3A%2F%2Fstorage.googleapis.com%2Fafs-prod%2Fmedia%2F7609fe7410b84049ac3d03b1c597fc45%2F3000.jpeg" >}}
+![KRI Nanggala 402](https://dims.apnews.com/dims4/default/188aaba/2147483647/strip/true/crop/3000x1992+0+0/resize/1440x956!/format/webp/quality/90/?url=https%3A%2F%2Fstorage.googleapis.com%2Fafs-prod%2Fmedia%2F7609fe7410b84049ac3d03b1c597fc45%2F3000.jpeg "KRI Nanggala 402 Source: [AP](https://apnews.com/article/indonesia-missing-submarine-kri-nanggala-402-0f713512d5e53131863a67c99016db64)")
 
 Pada tanggal 24 April 2021, 838 meter di bawah permukaan laut Bali, kapal selam KRI Nanggala 402 menemukan tempat peristirahatan terakhirnya. Seluruh Indonesia berduka cita atas hilangnya sang kapal selam beserta 53 awaknya. Tanpa peralatan yang memadai untuk melakukan pencarian dalam kedalaman lebih dari 800 meter di bawah air, Indonesia harus bergantung dengan peralatan pinjaman dari para negara tetangga.
 
 Salah satu aset kunci dalam pencarian KRI Nanggala 402 adalah kapal [MV Swift Rescue](https://katadata.co.id/sortatobing/berita/6083c1b7f0536/mv-swift-rescue-kapal-milik-singapura-yang-ikut-mencari-kri-nanggala) milik Angkatan Laut Singapura. Kapal ini merupakan satu-satunya *Submarine Rescue Vessel* di Asia Tenggara yang dilengkapi oleh sebuah ROV untuk pencarian kapal selam. Dengan bantuan ROV tersebut, tim pencarian berhasil mendapatkan foto dan video pertama di lokasi tenggelamnya KRI Nanggala 402.
 
-{{<img caption="Kronologi Penemuan KRI Nanggala 402"
-source="[ANTARANEWS](https://www.antaranews.com/infografik/2123446/kronologi-penemuan-kri-nanggala-402)"
-src="https://img.antaranews.com/cache/infografis/1140x2100/2021/04/26/20210426kronologi-nanggala-ditemukan.jpg?quality=85" >}}
+![Kronologi Penemuan KRI Nanggala 402](https://img.antaranews.com/cache/infografis/1140x2100/2021/04/26/20210426kronologi-nanggala-ditemukan.jpg?quality=85 "Kronologi Penemuan KRI Nanggala 402 Source: [ANTARANEWS](https://www.antaranews.com/infografik/2123446/kronologi-penemuan-kri-nanggala-402)")
 
 Insiden ini menyadarkanku bahwa kurangnya keahlian *underwater robotics* di Indonesia sudah menjadi isu keamanan nasional; dan aku, sebagai seseorang yang telah berkecimpung di bidang ini, tidak bisa tinggal diam.
 
@@ -137,9 +124,7 @@ Namun pada akhirnya aku yakin bahwa menjadi *underwater robotics engineer* merup
 
 ### *Ikigai*
 
-{{<img caption="Diagram <i>Ikigai</i>"
-source="[TheMindFool](https://themindfool.com/ikigai/)"
-src="https://themindfool.com/wp-content/uploads/2020/09/Ikigai_doagram-15-15-1024x1024.jpg" >}}
+![Diagram Ikigai](https://themindfool.com/wp-content/uploads/2020/09/Ikigai_doagram-15-15-1024x1024.jpg "Diagram <i>Ikigai</i> Source: [TheMindFool](https://themindfool.com/ikigai/)")
 
 *Ikigai* adalah sebuah konsep dari Jepang yang dapat digunakan untuk menentukan **tujuan hidup**. Tujuan hidup dalam *Ikigai* merupakan irisan dari empat aspek:
 
@@ -180,8 +165,7 @@ Aku, sebagai orang yang ber-*privilege* mendapatkan kesempatan melakukan riset p
 
 Dengan menjawab empat pertanyaan di atas, aku membuat diagram *Ikigai* sebagai berikut:
 
-{{<img caption="Ilustrasi <i>Ikigai</i> Ibra"
-src="images/Ikigai_Ibra.jpg" >}}
+![Ilustrasi Ikigai Ibra](images/Ikigai_Ibra.jpg "Ilustrasi <i>Ikigai</i> Ibra")
 
 Proses refleksi dalam mencari *Ikigai* ini meyakinkanku bahwa menjadi *underwater robotics engineer* adalah tujuan hidup yang cocok untukku.
 
@@ -197,9 +181,7 @@ Untuk menjawab dua pertanyaan yang menghantuiku ini, aku menerawang kembali ke *
 
 ### Mimpi
 
-{{<img caption="<i>What motivates me to keep pushing forward</i>"
-source="[Pinterest](https://www.pinterest.com/pin/488359153320778468/)"
-src="https://i.pinimg.com/originals/bf/41/cd/bf41cdcb78d70e939578774053efa147.jpg" >}}
+![What motivates me to keep pushing forward](https://i.pinimg.com/originals/bf/41/cd/bf41cdcb78d70e939578774053efa147.jpg "<i>What motivates me to keep pushing forward</i> Source: [Pinterest](https://www.pinterest.com/pin/488359153320778468/)")
 
 Sejak kecil, aku sering membaca kisah tentang orang-orang sukses dunia. Dua orang diantara mereka meninggalkan kisah yang paling berkesan bagiku: Bill Gates & Steve Jobs. Kedua pengusaha muda yang "seangkatan" ini terkenal dengan kesuksesannya membangun Microsoft dan Apple, dua nama besar dari *Silicon Valley* yang masih disegani dunia sampai hari ini. Terlepas dari beragam kontroversi mereka, kemampuan mereka untuk membuat suatu **inovasi teknologi** kemudian mengembangkan inovasi tersebut menjadi **perusahaan penghasil teknologi** sebagai seorang *technopreneur* telah menginspirasiku untuk mengikuti jalan mereka.
 
@@ -217,21 +199,17 @@ Karena bidang *underwater robotics* adalah keilmuan yang multidisiplin, aku perl
 
 Konsep *T-shaped person* beserta turunannya seperti *M-shaped person* sering digunakan untuk mendeskripsikan tingkat keahlian seseorang. Garis horizontal dalam "T" menggambarkan bidang-bidang keahlian yang berbeda, sedangkan garis vertikal menggambarkan kedalaman pemahaman seseorang di salah satu bidang tersebut.
 
-{{<img caption="Penjelasan <i>I-shaped</i>, <i>T-shaped</i>, dan <i>M-shaped person</i>"
-source="[Mäd](https://www.mad.co/insights/the-mad-m-shaped-person)"
-src="https://assets-global.website-files.com/62454cf2c3e61dfda26dfade/624aa4164c04f5a361442550__m-shape-02.png" >}}
+![Penjelasan I-shaped, T-shaped, dan M-shaped person](https://assets-global.website-files.com/62454cf2c3e61dfda26dfade/624aa4164c04f5a361442550__m-shape-02.png "Penjelasan <i>I-shaped</i>, <i>T-shaped</i>, dan <i>M-shaped person</i> Source: [Mäd](https://www.mad.co/insights/the-mad-m-shaped-person)")
 
 Seseorang disebut *T-shaped* saat ia memiliki keahlian dasar dalam banyak bidang, namun juga memiliki keahlian mendalam di salah satu bidang tersebut. Sebagai contoh, inilah gambaran keahlianku sebagai *T-shaped person* saat aku lulus kuliah S1 Teknik Elektro ITB:
 
-{{<img caption="Ilustrasi <i>T-Shaped skills</i> Ibra"
-src="images/T.jpg" >}}
+![Ilustrasi T-Shaped skills Ibra](images/T.jpg "Ilustrasi <i>T-Shaped skills</i> Ibra")
 
 Saat aku baru lulus S1, aku memiliki dasar keahlian matematika dan fisika yang dimiliki mahasiswa teknik secara umum, ditambah keahlian mendalam di bidang teknik elektro yang kupelajari dari jurusanku.
 
 Saat aku mulai berkarir sebagai *Software Engineer*, bidang keahlian yang kudalami bertambah. Keahlianku sekarang dapat digambarkan seperti berikut:
 
-{{<img caption="Ilustrasi <i>π-Shaped skills</i> Ibra"
-src="images/Pi.jpg" >}}
+![Ilustrasi π-Shaped skills Ibra](images/Pi.jpg "Ilustrasi <i>π-Shaped skills</i> Ibra")
 
 Seseorang dengan bentuk keahlian seperti diatas sering disebut sebagai *π-shaped person* (Karena bentuknya mirip simbol pi atau π).
 
@@ -253,8 +231,7 @@ Pilihanku mempelajari *maritime engineering* ini juga merupakan suatu langkah pr
 
 Oleh karena itu, aku berharap setelah aku lulus S2 dan bekerja di bidang *underwater robotics* aku akan memiliki keahlian seperti berikut:
 
-{{<img caption="Ilustrasi <i>M-Shaped skills</i> Ibra"
-src="images/M.jpg" >}}
+![Ilustrasi M-Shaped skills Ibra](images/M.jpg "Ilustrasi <i>M-Shaped skills</i> Ibra")
 
 Seseorang dengan keahlian mendalam di tiga bidang inilah yang disebut sebagai *M-Shaped person*. Inilah gambaran keahlian diriku yang menjadi pedomanku untuk merealisasikan impianku menjadi *underwater robotics engineer*.
 
@@ -287,9 +264,7 @@ Dan aku yang memberanikan diri pindah karir dan pindah jurusan baru.
 
 Maka kalau bukan aku, siapa lagi?
 
-{{<img caption="<i>So do I, Zelda. So do I.</i>"
-source="<i>The Legend of Zelda: Tears of the Kingdom</i>"
-src="images/Zelda.jpg" >}}
+![So do I, Zelda](images/Zelda.jpg "<i>So do I, Zelda. So do I.</i> Source: <i>The Legend of Zelda: Tears of the Kingdom</i>")
 
 [^1]: Carnevale, A. P., Cheah, B., & Hanson, A. (2015). The Economic Value of College Majors. Georgetown University Center on Education and the Workforce. Retrieved August 31, 2023, from https://repository.library.georgetown.edu/handle/10822/1050288
 

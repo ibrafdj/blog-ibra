@@ -1,0 +1,34 @@
+{{- $e := hugo.Data.experience }}
+{{- $f := $e.feature }}
+{{- $photos := slice }}{{ range $f.photos }}{{ if partial "is-set.html" .src }}{{ $photos = $photos | append . }}{{ end }}{{ end }}
+{{- $showMedia := or (eq (len $photos) (len $f.photos)) hugo.IsServer }}
+<article class="card on-sky feature flip{{ if not $showMedia }} no-media{{ end }}">
+  {{- if $showMedia }}
+  <div class="media">
+    {{- range $i, $ph := $f.photos }}
+      {{- if eq $i 1 }}<div class="ph-row">{{ end }}
+      {{- if partial "is-set.html" $ph.src }}{{ with resources.Get $ph.src }}{{ partial "pic.html" (dict "res" . "alt" $ph.alt "width" (cond (eq $i 0) 600 300)) }}{{ end }}
+      {{- else }}<div class="ph{{ if eq $i 0 }} wide{{ end }}"><span>Photo: {{ $ph.alt | lower }}</span>{{ partial "todo.html" "your photo" }}</div>{{ end }}
+    {{- end }}
+    {{- if gt (len $f.photos) 1 }}</div>{{ end }}
+  </div>
+  {{- end }}
+  <div class="f-copy">
+    <h3>{{ $f.title }}</h3>
+    <p class="summary">{{ $f.summary }}</p>
+    <div class="facts">
+      {{- range $f.facts }}<div><b>{{ .value }}</b><span>{{ .label }}</span></div>{{ end }}
+    </div>
+    <ul class="points">
+      {{- range $f.points }}<li>{{ . }}</li>{{ end }}
+    </ul>
+  </div>
+</article>
+<ol class="roles" aria-label="Earlier roles">
+  {{- range $e.roles }}
+  <li class="on-sky"><span class="yrs">{{ .years }}</span><strong>{{ .title }}</strong><span>{{ .org }}</span></li>
+  {{- end }}
+  {{- range where site.Menus.main "Identifier" "cv" }}
+  <li class="cvlink"><a class="more" href="{{ .URL | relURL }}">Full CV</a></li>
+  {{- end }}
+</ol>

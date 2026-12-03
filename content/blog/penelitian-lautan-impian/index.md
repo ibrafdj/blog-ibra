@@ -51,9 +51,7 @@ Ketiga, karena proyek penelitian ini sudah berjalan, tim penelitian sebelumnya s
 
 Keempat, AUV yang dipakai dalam penelitian ini memiliki sistem yang sangat mirip dengan AUV yang kugunakan di Tugas Akhir S1-ku. Karena aku sudah sangat *familiar* dengan sistemnya, aku yakin bisa mengerjakan riset ini dengan cepat.
 
-{{<img caption="AUV Smarty200 yang dimiliki dan dioperasikan oleh lab <i>Ocean Perception</i> di University of Southampton"
-source="[Ocean Perception Lab](https://oceanperception.com/platforms/smarty200/)"
-src="https://oceanperception.com/media/go_smarty200_hu0d909133655de29696a8529f168fa936_433222_1920x1920_fit_q75_h2_lanczos_3.webp" >}}
+![AUV Smarty200 yang dimiliki dan dioperasikan oleh lab Ocean Perception di University of Southampton](https://oceanperception.com/media/go_smarty200_hu0d909133655de29696a8529f168fa936_433222_1920x1920_fit_q75_h2_lanczos_3.webp "AUV Smarty200 yang dimiliki dan dioperasikan oleh lab <i>Ocean Perception</i> di University of Southampton Source: [Ocean Perception Lab](https://oceanperception.com/platforms/smarty200/)")
 
 Tanpa pikir panjang, aku menyanggupi mengerjakan topik tersebut untuk disertasiku. Blair pun dengan senang hati bersedia untuk membimbingku.
 
@@ -99,9 +97,7 @@ Tertipu gimana? Tertipu dengan berpikir bahwa koneksi internet di dunia sudah ti
 
 Realitanya, di bawah tapak kaki kita, terdapat kabel-kabel panjang yang teruntai di dasar laut demi merealisasikan hobi scrolling kita. Setiap detik, jutaan gigabyte data bepergian dari satu ujung dunia ke ujung lainnya melalui "jalan tol" bawah laut ini. Saat ini, sebanyak 95% data dari seluruh dunia ditransmisikan melalui kabel bawah laut [^1].
 
-{{<img caption="Peta kabel bawah laut yang menghubungkan dunia. Saking banyaknya kabel di Indonesia, di peta ini sampai ketutupan!"
-source="[Ars Technica](https://arstechnica.com/information-technology/2016/05/how-the-internet-works-submarine-cables-data-centres-last-mile/#page-2)"
-src="https://cdn.arstechnica.net/wp-content/uploads/sites/3/2016/05/world-submarine-cable-map.png" >}}
+![Peta kabel bawah laut yang menghubungkan dunia](https://cdn.arstechnica.net/wp-content/uploads/sites/3/2016/05/world-submarine-cable-map.png "Peta kabel bawah laut yang menghubungkan dunia. Saking banyaknya kabel di Indonesia, di peta ini sampai ketutupan! Source: [Ars Technica](https://arstechnica.com/information-technology/2016/05/how-the-internet-works-submarine-cables-data-centres-last-mile/#page-2)")
 
 Tentu infrastruktur sepenting kabel-kabel ini akan aman di dasar laut, kan?
 
@@ -127,23 +123,17 @@ Analogi sederhana ini menggambarkan tantangan besar dalam memantau kabel bawah l
 
 Ada beberapa cara. Pertama, kita bisa mendeteksi medan elektromagnetik yang dihasilkan oleh kabel menggunakan magnetometer. Kedua, kita dapat memetakan bentuk kabel di dasar laut menggunakan sensor sonar, sehingga topografinya terlihat dalam 3D. Ketiga, kita bisa langsung melihat kabel tersebut secara visual menggunakan kamera. Dalam penelitianku, aku memilih menggunakan kamera karena metode ini lebih murah dibandingkan alternatif lainnya, sekaligus memberikan hasil yang akurat.
 
-{{<img caption="Contoh foto-foto kabel di dasar laut yang diambil oleh sebuah AUV."
-source="[Real-time subsea communication cable detection for AUV-based inspection (2024)](https://eprints.soton.ac.uk/493608/)"
-src="images/cable_images.jpg" >}}
+![Contoh foto-foto kabel di dasar laut yang diambil oleh sebuah AUV.](images/cable_images.jpg "Contoh foto-foto kabel di dasar laut yang diambil oleh sebuah AUV. Source: [Real-time subsea communication cable detection for AUV-based inspection (2024)](https://eprints.soton.ac.uk/493608/)")
 
 Kamera yang terpasang di AUV dapat mengambil gambar setiap detik (atau lebih cepat). Dengan bantuan model *computer vision* yang telah dilatih menggunakan *dataset* gambar kabel bawah laut, AUV dapat menganalisis gambar tersebut untuk menentukan apakah kabel terlihat. Jika kabel terdeteksi, sistem ini secara otomatis mengarahkan AUV untuk mengikuti jalur kabel tersebut.
 
-{{<img caption="Metode deteksi kabel bawah laut menggunakan kamera. AUV membagi setiap gambar menjadi kotak 3x3. Model Computer Vision dapat mendeteksi keberadaan kabel di setiap kotak. Sebuah garis dapat ditarik melalui setiap kotak yang mengandung kabel untuk menentukan posisi dan orientasi kabel. Orientasi kabel digunakan untuk mengarahkan AUV untuk mengikuti bagian kabel selanjutnya."
-source="[Real-time subsea communication cable detection for AUV-based inspection (2024)](https://eprints.soton.ac.uk/493608/)"
-src="images/cable_detection.png" >}}
+![Metode deteksi kabel bawah laut menggunakan kamera](images/cable_detection.png "Metode deteksi kabel bawah laut menggunakan kamera. AUV membagi setiap gambar menjadi kotak 3x3. Model Computer Vision dapat mendeteksi keberadaan kabel di setiap kotak. Sebuah garis dapat ditarik melalui setiap kotak yang mengandung kabel untuk menentukan posisi dan orientasi kabel. Orientasi kabel digunakan untuk mengarahkan AUV untuk mengikuti bagian kabel selanjutnya. Source: [Real-time subsea communication cable detection for AUV-based inspection (2024)](https://eprints.soton.ac.uk/493608/)")
 
 Bagaimana jika kabel tidak dapat dilihat?
 
 AUV harus dapat "mengingat" dimana posisi kabel terakhir yang ia lihat. Berdasarkan posisi kabel terakhir, AUV dapat memprediksi lanjutan kabel tersebut ada dimana. Kemudian AUV dapat mencari di area posisi kabel yang diprediksi tersebut.
 
-{{<img caption="Ilustrasi sistem pencarian kabel bawah laut dengan AUV. AUV mengetahui prediksi awal posisi kabel (Hijau) kemudian dapat memperbarui prediksi posisinya (Biru) berdasarkan posisi kabel terakhir yang terdeteksi (Merah)."
-source="[Autonomous robotic monitoring of subsea communication cables (2024)](https://eprints.soton.ac.uk/491722/)"
-src="images/cable_survey_udt2024.png" >}}
+![Ilustrasi sistem pencarian kabel bawah laut dengan AUV. AUV mengetahui prediksi awal posisi kabel (Hijau) kemudian dapat memperbarui…](images/cable_survey_udt2024.png "Ilustrasi sistem pencarian kabel bawah laut dengan AUV. AUV mengetahui prediksi awal posisi kabel (Hijau) kemudian dapat memperbarui prediksi posisinya (Biru) berdasarkan posisi kabel terakhir yang terdeteksi (Merah). Source: [Autonomous robotic monitoring of subsea communication cables (2024)](https://eprints.soton.ac.uk/491722/)")
 
 Kombinasi kemampuan AUV menindaklanjuti saat ia **melihat** dan **tidak melihat** kabel adalah kunci untuk AUV dapat memantau kabel bawah laut secara otonom.
 
@@ -165,15 +155,13 @@ Sekitar empat hari sebelum pengujian di lab, aku baru mulai mengimplementasi sis
 
 Pada akhirnya, sistemku baru bisa berjalan dengan baik pada hari keempat atau hari terakhirku pengujian di *towing tank*.
 
-{{<img caption="Foto bersama Smarty200 AUV setelah pengujian di lab towing tank University of Southampton."
-src="images/towing_tank.jpg" >}}
+![Foto bersama Smarty200 AUV setelah pengujian di lab towing tank University of Southampton](images/towing_tank.jpg "Foto bersama Smarty200 AUV setelah pengujian di lab towing tank University of Southampton.")
 
 Lab *towing tank* adalah kolam panjang dan sempit yang dilengkapi alat untuk membuat ombak artifisial dan untuk menarik model kapal. Fungsi utamanya adalah mempelajari dinamika fluida, seperti hambatan, gaya dorong, dan stabilitas, dalam kondisi yang menyerupai situasi nyata di laut. University of Southampton memang cukup terkenal dengan fasilitas *towing tank*-nya yang merupakan *towing tank* terbesar (yang dimiliki kampus) di Inggris.
 
 Setelah hampir delapan bulan mengerjakan penelitianku, ternyata waktu hanya beberapa jam di hari terakhir sudah cukup untuk menguji semua fitur-fitur di sistem yang kubuat.
 
-{{<img caption="Foto bersama poster disertasiku setelah selesai presentasi poster."
-src="images/presentasi_poster.jpg" >}}
+![Foto bersama poster disertasiku setelah selesai presentasi poster](images/presentasi_poster.jpg "Foto bersama poster disertasiku setelah selesai presentasi poster.")
 
 Tanpa membuang waktu, aku segera mengolah data-data dari pengujian *towing tank* untuk dimasukkan ke dalam disertasiku. Aku pun berhasil presentasi poster dengan lancar dan mengumpulkan disertasiku J-10 menit dari *deadline*.
 
@@ -207,8 +195,8 @@ Namun aku sangat bersyukur, keluarga dan pasanganku mendukung keputusanku.
 Satu hari setelah lamaranku pada tanggal 26 Oktober 2024, aku langsung kembali ke Inggris.
 
 <!-- FOTO LAMARAN -->
-{{<img caption="Melamar Zahra adalah oase ketenangan di tengah kekeosan bolak-balik terbang Indonesia—Inggris."
-src="images/lamaran.jpg" >}}
+
+![Melamar Zahra adalah oase ketenangan di tengah kekeosan bolak-balik terbang Indonesia—Inggris](images/lamaran.jpg "Melamar Zahra adalah oase ketenangan di tengah kekeosan bolak-balik terbang Indonesia—Inggris.")
 
 Pengujian di laut berlangsung selama empat hari penuh, dari tanggal 5 hingga 8 November, di pesisir kota Plymouth. Lokasinya? Di *Plymouth Marine Autonomous Zone*, sebuah area perairan khusus yang didedikasikan untuk menguji teknologi perkapalan otonom.
 
@@ -218,8 +206,7 @@ Tantangan? Tentu saja ada. Pada hari ketiga, aku akhirnya tumbang, kalah oleh ma
 
 Pengujian di laut Plymouth bukan hanya ujian bagi sistem yang kubuat, tapi juga uji mental, fisik, dan ketangguhan tim. Hasilnya? Sebuah langkah maju yang layak dirayakan di tengah deburan ombak dan dinginnya angin pesisir.
 
-{{<img caption="Foto bersama Smarty200 AUV setelah pengujian di Plymouth."
-src="images/plymouth.jpg" >}}
+![Foto bersama Smarty200 AUV setelah pengujian di Plymouth](images/plymouth.jpg "Foto bersama Smarty200 AUV setelah pengujian di Plymouth.")
 
 ## Menuai yang Telah Ditabur
 

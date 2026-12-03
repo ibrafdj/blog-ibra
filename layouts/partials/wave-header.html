@@ -1,0 +1,2 @@
+{{- /* Sky-to-sea divider: inlines assets/brand/waves/web-header.svg so its fills follow the tokens in both themes. */ -}}
+<div class="wave wave--header" aria-hidden="true">{{ with resources.Get "brand/waves/web-header.svg" }}{{ .Content | replaceRE `<!--.*?-->` "" | replaceRE ` width="1440" height="7\d"` "" | replaceRE `<svg ` `<svg focusable="false" ` | safeHTML }}{{ end }}</div>

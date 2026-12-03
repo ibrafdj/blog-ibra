@@ -1,0 +1,21 @@
+{{- $r := hugo.Data.profile.research }}
+<article class="card on-sky phd">
+  {{ partial "home/phd-diagram.svg.html" . }}
+  <h3>{{ $r.title }}</h3>
+  <p class="summary">{{ $r.summary | markdownify }}</p>
+  {{- if partial "is-set.html" $r.url }}
+  <a class="more" href="{{ $r.url }}">Read about my PhD research</a>
+  {{- else }}{{ partial "todo.html" "PhD research page link" }}{{ end }}
+  <div class="funders">
+    <span class="t-label muted">Funded by</span>
+    <ul>
+      {{- range hugo.Data.funders }}
+      <li>
+        {{- $f := . }}{{ if partial "is-set.html" .logo }}{{ with resources.Get .logo }}<img src="{{ .RelPermalink }}" alt="{{ $f.name }}" height="28">{{ end }}
+        {{- else }}{{ .name }}{{ end -}}
+      </li>
+      {{- end }}
+    </ul>
+    {{- if where hugo.Data.funders "logo" "todo" }}{{ partial "todo.html" "swap in logo files" }}{{ end }}
+  </div>
+</article>

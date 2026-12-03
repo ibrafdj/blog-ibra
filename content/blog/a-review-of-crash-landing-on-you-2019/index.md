@@ -20,8 +20,7 @@ I dearly believe that one cannot fairly judge a work of fiction before experienc
 
 ## Overview
 
-{{<img caption="Lovers from different worlds” trope has been done to death already. Or has it?"
-src="/blog/a-review-of-crash-landing-on-you-2019.png" >}}
+![Lovers from different worlds” trope has been done to death already](/blog/a-review-of-crash-landing-on-you-2019.png "Lovers from different worlds” trope has been done to death already. Or has it?")
 
 Crash Landing on You is a 2019 South Korean romantic drama about the love story between fabulous South Korean businesswoman **Yoon Se-Ri (Son Ye Jin)** and heroic North Korean army Captain **Ri Jeong-Hyeok (Hyun Bin)** after an accident left Se-Ri crash landing into North Korea.
 
@@ -31,9 +30,7 @@ As someone who has never watched a single K-Drama before, the premise of Crash L
 
 The complicated historical, cultural, economical, and ideological differences between the two Korean States creates a perfect setting for this kind of story. It enables the show to highlight the contrast between the principles, lifestyle, and world view of its two main leads and their respective homeland. To illustrate the steep difference between the two Korean states, simply take a look at this graph of the GDP per capita of South Korea compared to North Korea from 1960 to 2010:
 
-{{<img caption="One word to describe this graph: 'Ouch'"
-source="[https://theatlas.com/charts/BkkclADlX](https://theatlas.com/charts/BkkclADlX)"
-src="https://lh5.googleusercontent.com/CdH2zY5RyCl7lm5LwuvoSJGGmcQZM2Cj2i3dMkxH5eJmxg_qHjCeyO3b3bDN1Eoye4Z4aXq2eEri5Qw8IeJNSuFCwx0qNZOaLfsj6MdGZPJzpIAxwyu1pC1bAywDTFpGJIcpmQ36" >}}
+![One word to describe this graph](https://lh5.googleusercontent.com/CdH2zY5RyCl7lm5LwuvoSJGGmcQZM2Cj2i3dMkxH5eJmxg_qHjCeyO3b3bDN1Eoye4Z4aXq2eEri5Qw8IeJNSuFCwx0qNZOaLfsj6MdGZPJzpIAxwyu1pC1bAywDTFpGJIcpmQ36 "One word to describe this graph: 'Ouch' Source: [https://theatlas.com/charts/BkkclADlX](https://theatlas.com/charts/BkkclADlX)")
 
 Throughout the series we are shown sights of poor North Korean villages with its constant blackouts, unpaved roads, and traditional marketplace; compared to the neat, civilized, and well-constructed streets of Pyongyang; which in turn pales to the neon-lit high rise and bustling metropolis of Seoul. The totalitarian hierarchy of North Korea’s military and government elites is shown in contrast to South Korea’s crazy rich conglomerates to highlight the conflicting ideologies and societal systems of both countries. Every character is also present to represent these differing values, from their clothing, dialect, background, and personality. Sadly, there’s a missed opportunity in that the series explores both lower and upper class North Korean society, but only explores the upper castes of South Korea. 
 
@@ -41,9 +38,7 @@ What makes this setting works so well lies not only in its stark differences, bu
 
 While it is easy to paint North Korea as the poor, evil, and incompetent nation that the rest of the world paints them to be; the creators have done their homework to recreate life inside the isolated North Korea as accurately as possible, though not without some creative liberties. As it is in every conflict, there are good and evil on both sides.
 
-{{<img caption="“Wait, why did we put our capital so close to their border again?” - South Korea"
-source="[https://www.history.com/news/north-south-korea-divided-reasons-facts](https://www.history.com/news/north-south-korea-divided-reasons-facts)" 
-src="https://lh6.googleusercontent.com/7DxgrdDAJeBhWFjgHM7grxOiqE1Or_PHRwSadiXMOgVfc51TVSUy7DJuIGduQeKXrFhAn1niBUVeDzDXAYAD1wXT5PBNyRIVA0FwbYcIdrqwqQFBsHSZ-k4nP76PpwaKy6yVlWuX" >}}
+![Wait, why did we put our capital so close to their border again?](https://lh6.googleusercontent.com/7DxgrdDAJeBhWFjgHM7grxOiqE1Or_PHRwSadiXMOgVfc51TVSUy7DJuIGduQeKXrFhAn1niBUVeDzDXAYAD1wXT5PBNyRIVA0FwbYcIdrqwqQFBsHSZ-k4nP76PpwaKy6yVlWuX "“Wait, why did we put our capital so close to their border again?” - South Korea Source: [https://www.history.com/news/north-south-korea-divided-reasons-facts](https://www.history.com/news/north-south-korea-divided-reasons-facts)")
 
 All in all, the setting is definitely one of the series’ biggest strengths. It treats North Korea’s isolated totalitarian society with respect while drawing parallels of both its highs and lows to its counterpart in South Korea.  The series also carries a hopeful message of an idealistic, distant dream that is the reunification of Korea.
 
@@ -53,8 +48,7 @@ The story begins with a brief introduction to Se-Ri’s life and family drama as
 
 The premise then kicks off as an incident leaves Se-Ri stranded behind enemy lines in the hands of Ri Jeong-Hyeok. Despite their differences, Se-Ri and Ri Jeong-Hyeok eventually fall in love with one another as they work together in order to send Se-Ri back to South Korea. All the while evading the watchful eyes and ears of North Korean authorities spearheaded by state security officer **Cho Cheol-gang (Oh Man-seok)**. 
 
-{{<img caption="We all secretly wish for this kind of accidents in our life, don't we? "
-src="images/img-6082-e1583690589617.png" >}}
+![We all secretly wish for this kind of accidents in our life, don't we](images/img-6082-e1583690589617.png "We all secretly wish for this kind of accidents in our life, don't we?")
 
 Circumstances grow even more complicated as people from their respective past, daughter of North Korean elites **Seo Dan (Seo Ji-hye)** and con man **Gu Seung-jun (Kim Jung-hyun)** arrived in North Korea to intervene with Se-Ri and Ri Jeong-Hyeok’s relationship. Stranded in hostile lands with no way out, Se-Ri must learn to trust Ri Jeong-Hyeok and struggle with the love that blossoms between them, despite the impossible divide between their two countries…
 
@@ -64,8 +58,7 @@ However, some moments really feel like they’re forced to happen without much b
 
 Forcing many of these dramatic scenes to happen also weakens the emotional impact of some of the actual heart-wrenching moments that this series delivers. It’s frustrating to count how many times that Se-Ri and Ri Jeong-Hyeok shared a tear-jerking or heart-warming moment together every other episode that is present just to… bait the audience for emotions? Granted, I’m probably not the target demographic for this series. But these left me with reactions ranging from absurd laughter, nonchalant eye-rolls, to full-on cringe.
 
-{{<img caption="Like the rest of its society, North Korean fashion style shows little progress since the 1960s"
-src="https://lh5.googleusercontent.com/51N5dM8fhW8ygsn7HOojdIwNJ_Nelmac7udNZuOayfcakjHvfFnERDrst5nqOYvcPk4xLsGSLx_1C-CJnDfJxTs2EhWwFf_irpZXvuAT4WJw5-8MOmTKtaZIoJsbGtRTTzTYr1zc">}}
+![Like the rest of its society, North Korean fashion style shows little progress since the 1960s](https://lh5.googleusercontent.com/51N5dM8fhW8ygsn7HOojdIwNJ_Nelmac7udNZuOayfcakjHvfFnERDrst5nqOYvcPk4xLsGSLx_1C-CJnDfJxTs2EhWwFf_irpZXvuAT4WJw5-8MOmTKtaZIoJsbGtRTTzTYr1zc "Like the rest of its society, North Korean fashion style shows little progress since the 1960s")
 
 The first half of the story delivers on its “love against all odds” premise brilliantly with excellent use of its realistic setting and constant dramatic tension. However, the second half of the series falters as the setting and focus shifts in another direction. While the main story of Se-Ri and Ri Jeong-Hyeok maintains its pace and quality throughout, the “B-plot” of So Dan and Gu Seung-jun suffers from a lack of focus and tension.
 
@@ -89,15 +82,13 @@ The chemistry between Se-Ri and Ri Jeong-Hyeok is the knot that ties the entire 
 
 The series’ other two “main” characters, Seo-Dan and Gu Seung-jun, fall flat in comparison. Both of them are set-up as rivals for Se-RI and Ri Jeong-Hyeok’s relationship. This set-up works in the first half, but for some reason the series elevates them to be main characters of their own in the latter half. Sadly, they serve better as supporting characters as both their storyline and chemistry are massive let downs. 
 
-{{<img caption="Fun fact: You can crop this picture to a 1:1 ratio image from its center and still fit in all the main characters "
-src="https://lh3.googleusercontent.com/4G1Lg_u3RPY__XM3s8wREtYJmQqfkpDq6k-TwqvkR88qUSxv4pVZTZMYkdsoGmd9AaLLg5G7N53sP6KhIS7zMxXXlgc67vuNmPXULYor_FhkRHn6eGTrJCBwF4GToHqrcJFTUkd_" >}}
+![Fun fact](https://lh3.googleusercontent.com/4G1Lg_u3RPY__XM3s8wREtYJmQqfkpDq6k-TwqvkR88qUSxv4pVZTZMYkdsoGmd9AaLLg5G7N53sP6KhIS7zMxXXlgc67vuNmPXULYor_FhkRHn6eGTrJCBwF4GToHqrcJFTUkd_ "Fun fact: You can crop this picture to a 1:1 ratio image from its center and still fit in all the main characters")
 
 Seo-Dan is introduced as a fierce and calculating woman with strong ties to Ri Jeong-Hyeok. Her personal development actually works well enough, eventually becoming an independent woman that stands on her own. Gu Seung-jun, on the other hand, is introduced as an unlikable con man that’s not hesitant to lie and cheat his way to success. Eventually we find out the reasons behind his behaviour and how he develops into a better man. But by that point it was too late, and as mentioned before, his story with Seo-Dan leaves little to no significance to the overall narrative. Ultimately these two characters feel out of place and belong on another show other than this.
 
 Moving on to the supporting cast, I will begin by highlighting the best side character in the series: **Jeong Man-bok (Kim Young-min)**. Man-bok is a cowardly North Korean wiretapper that plays a huge role in the plot as well as getting the most development of all the supporting characters. Man-bok constantly struggles between good and evil throughout the series and eventually stands up to his own beliefs after conquering his internal conflict. Sadly, very few other side characters receive this treatment.
 
-{{<img caption="And the winner of the “Deserves his own show” award is... Jeong Man-bok! "
-src="https://lh4.googleusercontent.com/haJuDRD82XCdLo1GmZP1WHJDkBe5g2CeIn6NGGnUmDV6_BrTQqTjB5Z6ew-mUBEH6a7lZ1npRYANR7OjggqmBCpREwZR6ScX58c86DbBDTc20YPOTJdOVODH6CDoRk_Q3CsWBbex" >}}
+![And the winner of the “Deserves his own show” award is..](https://lh4.googleusercontent.com/haJuDRD82XCdLo1GmZP1WHJDkBe5g2CeIn6NGGnUmDV6_BrTQqTjB5Z6ew-mUBEH6a7lZ1npRYANR7OjggqmBCpREwZR6ScX58c86DbBDTc20YPOTJdOVODH6CDoRk_Q3CsWBbex "And the winner of the “Deserves his own show” award is... Jeong Man-bok!")
 
 The other set of characters that deserve highlight is Ri Jeong-Hyeok’s trusty companions: Master Sergeant Major **Pyo Chi-Su (Yang Kyung-Won)**, Staff Sergeant **Park Kwang-Beom (Lee Sin-Young)**, Corporal Kim **Ju-Meok (Yoo Su-Bin)**, and Private **Geum** **Eun-Dong (Tang Joon-Sang)**. The four of them have their own unique personality traits and serve under the command of Captain Ri. Their comradery with each other, Ri Jeong-Hyeok, and Se-Ri is what makes some of the series’ most hilarious and heartwarming moments. However, in the end they are no more than one-dimensional characters with minimal development and some of their humor gets old really quickly.
 
@@ -105,8 +96,7 @@ Other side characters include Se-Ri and Ri Jeong-Hyeok respective families, the 
 
 The biggest disappointment of this series is definitely the antagonists. Each and every one of them are power-hungry ambitious maniacs that are never properly explored and developed. The main antagonist of the series, Cho Cheol-gang, is introduced early as an arrogant North Korean state security officer that serves as a polar opposite of Ri Jeong-Hyeok. He gets a lot of screen time and action throughout the series, but we never dig deeper behind his motives and his intricate personality. He has a lot of cunning plans but they are never properly explained, which in turn left him no room to dig deeper into his intelligence, morals, and resourcefulness. Ultimately him, and other antagonists that are not even worth mentioning, are a huge waste of potential that could have become much better characters.
 
-{{<img caption="So much screen time, yet so little depth (Unlike this image)"
-src="https://lh3.googleusercontent.com/ZzivGxFI2sb324CyATAvWwXl1IjrHp0DFvPlf2FE9VOx6vOnvzNCW6Ti5WKxxBZ_Ht7ylmEiAClwJJjiT6x_tmL1S8JBb7g_zvwZFgNyp8ApWcL0Q0Nym1sUvirz5yqqbYH9m6q8" >}}
+![So much screen time, yet so little depth (Unlike this image)](https://lh3.googleusercontent.com/ZzivGxFI2sb324CyATAvWwXl1IjrHp0DFvPlf2FE9VOx6vOnvzNCW6Ti5WKxxBZ_Ht7ylmEiAClwJJjiT6x_tmL1S8JBb7g_zvwZFgNyp8ApWcL0Q0Nym1sUvirz5yqqbYH9m6q8 "So much screen time, yet so little depth (Unlike this image)")
 
 
 In conclusion, Crash Landing on You shines the brightest when it shines its spotlight on it’s two main leads: Se-Ri and Ri Jeong-Hyeok. However the waste of two other main characters, terrible antagonists, and lack of memorable side characters (Outside of a select few) bogs this series down from what could have been a well-rounded story. 
@@ -117,8 +107,7 @@ Crash Landing on You shows off a variety of vistas from rural North Korean villa
 
 The sets and costumes showcasing the rugged-down streets, crowded marketplace, and small intimate family homes shows the huge amount of research, effort, and love put into creating them. This helps ground the series in its realistic setting and brings the scenes and characters to life. The rest of the locales such as the cities of Pyongyang and Seoul deliver a believable setting, but don't get the same amount of focus nor character as the rural villages.
 
-{{<img caption="Sadly, the living conditions at the village shooting set is probably better than in actual North Korea"
-src="https://lh6.googleusercontent.com/prC5r1KN3cwnfIfAUJWmRGhC7Jedw_cUs2DRtkY84SpiJHsRpS8WbyXrnb6VS5FoeH2xsA67YhTcGmKM0LN-0J60m5yANy2vC-CPTyhnMalgZtjzOaEqkyPUlpqau_5YxvhGRrF9" >}}
+![Sadly, the living conditions at the village shooting set is probably better than in actual North Korea](https://lh6.googleusercontent.com/prC5r1KN3cwnfIfAUJWmRGhC7Jedw_cUs2DRtkY84SpiJHsRpS8WbyXrnb6VS5FoeH2xsA67YhTcGmKM0LN-0J60m5yANy2vC-CPTyhnMalgZtjzOaEqkyPUlpqau_5YxvhGRrF9 "Sadly, the living conditions at the village shooting set is probably better than in actual North Korea")
 
 
 On the audio side, Crash Landing on You features a soundtrack with a variety of music tracks from cheerful pop, dramatic tunes, and classical piano pieces that accompany its various emotional story beats. Sadly I can’t say much more about the deeper meaning behind each track and its lyrics as I am unfamiliar with Korean music. But even as I don’t understand them, I can say with certainty that it does its job excellently.
@@ -143,8 +132,7 @@ Some people say that Crash Landing on You is one of the best Korean drama series
 
 **tl;dr: Don’t crash land into North Korea.**
 
-{{<img caption="Can't even think of a joke to fit in this caption. This image is simply... beautiful"
-src="images/crash-1.jpg" >}}
+![Can't even think of a joke to fit in this caption](images/crash-1.jpg "Can't even think of a joke to fit in this caption. This image is simply... beautiful")
 
 ## Spoiler Section
 **SPOILER WARNING!**  

@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="page-head on-sky">
+  <div class="wrap">
+    <p class="crumbs">404</p>
+    <h1 class="t-h1">Lost at sea</h1>
+    <p class="lede">There's nothing at this address. The page may have moved, or the link has a typo.</p>
+  </div>
+</section>
+{{ partial "wave-header.html" . }}
+<div class="wrap on-sea">
+  <p class="lost">
+    <a class="btn" href="{{ "/" | relURL }}">Back to the homepage</a>
+    <a class="btn btn--navy" href="{{ "blog/" | relURL }}">Read the blog</a>
+  </p>
+</div>
+{{ end }}

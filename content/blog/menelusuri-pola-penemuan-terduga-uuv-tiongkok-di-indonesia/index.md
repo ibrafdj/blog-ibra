@@ -7,18 +7,16 @@ keywords: ["maritime robotics","underwater robotics","uuv","lombok","gili trawan
 tags: 
   - "indonesian"
   - "professional"
+translationKey: "uuv-findings-indonesia"
 language: "indonesian"
 thumbnail: "/blog/auv_intrusion_map.png"
 ---
 
 > Catatan: **Tulisan ini disertai dengan sebuah [peta interaktif](/uuv-discoveries-map-indonesia/?lang=id)!** 
-> 
-> Read this article in [English](/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia)
 
 Empat tahun yang lalu, saat aku mendaftar beasiswa LPDP untuk kuliah S2, aku menuliskan tentang kondisi keamanan bawah laut Indonesia:
 
-{{<img caption="Potongan dari esai komitmenku saat pendaftaran beasiswa LPDP S2 (2022)"
-src="/blog/uuv-discoveries/essay_lpdp_2022.png" >}}
+![Potongan dari esai komitmenku saat pendaftaran beasiswa LPDP S2 (2022)](/blog/uuv-discoveries/essay_lpdp_2022.png "Potongan dari esai komitmenku saat pendaftaran beasiswa LPDP S2 (2022)")
 
 Fast forward 4 years later, to three weeks ago. Pada hari Senin, 6 April 2026, telah ditemukan wahana yang diduga Autonomous/Unmanned Underwater Vehicle (AUV/UUV) milik Tiongkok di pulau Gili Trawangan, Lombok. 
 
@@ -30,53 +28,39 @@ Sebagai bentuk kontribusi dan tindak lanjut dari isu yang telah kubawa pada esai
 
 ### Pulau Poto, Kabupaten Bintan, Kepulauan Riau (Maret 2019)
 
-{{<img caption="Penemuan wahana di Pulau Poto (2019)"
-source="[Harian Kepri](https://www.hariankepri.com/benda-asing-temuan-warga-mirip-torpedo-ternyata-itu-drone-laut/)"
-src="https://www.hariankepri.com/wp-content/uploads/2019/03/IMG-20190326-WA0085.jpg" >}}
+![Penemuan wahana di Pulau Poto (2019)](https://www.hariankepri.com/wp-content/uploads/2019/03/IMG-20190326-WA0085.jpg "Penemuan wahana di Pulau Poto (2019) Source: [Harian Kepri](https://www.hariankepri.com/benda-asing-temuan-warga-mirip-torpedo-ternyata-itu-drone-laut/)")
 
 Penemuan pertama terjadi di perairan kampung Tenggel, Pulau Poto. Seorang nelayan menemukan wahana berbentuk torpedo bersayap kuning, sekitar dua meter panjangnya, mengapung di permukaan. Aparat TNI setempat kemudian mengamankan wahana tersebut untuk diidentifikasi lebih lanjut [^3].
 
 ### Kepulauan Masalembu, Kabupaten Sumenep, Jawa Timur (Januari 2020)
 
-{{<img caption="Penemuan wahana di Kepulauan Masalembu (2020)"
-source="[Portal Madura](https://portalmadura.com/benda-mirip-rudal-gegerkan-nelayan-masalembu-sumenep-218981/)"
-src="https://portalmadura.com/wp-content/uploads/2020/01/Benda-mirip-rudal.webp" >}}
+![Penemuan wahana di Kepulauan Masalembu (2020)](https://portalmadura.com/wp-content/uploads/2020/01/Benda-mirip-rudal.webp "Penemuan wahana di Kepulauan Masalembu (2020) Source: [Portal Madura](https://portalmadura.com/benda-mirip-rudal-gegerkan-nelayan-masalembu-sumenep-218981/)")
 
 Nelayan di Masalembu menemukan wahana mirip rudal: warna kuning, sangat berat, dengan tulisan Mandarin, dua benda mirip kamera, tombol merah, dan kabel-kabel. Wahana ini ditemukan di tengah laut sekitar dua mil dari pantai, kemudian ditarik ke pinggir. Satu malam kemudian, warga menghanyutkan kembali wahana itu ke laut karena takut jika "rudal" tersebut meledak [^4].
 
 ### Kecamatan Pasimarannu, Kepulauan Selayar, Sulawesi Selatan (Desember 2020)
 
-{{<img caption="Penemuan wahana di Kepulauan Selayar (2020)"
-source="[Detik](https://news.detik.com/berita/d-5312598/benda-mirip-rudal-dan-terpasang-kamera-ditemukan-nelayan-di-laut-selayar)"
-src="https://akcdn.detik.net.id/community/media/visual/2020/12/28/benda-asing-mirip-rudal-dan-terpasang-kamera-ditemukan-di-laut-selayar-dok-istimewa_169.jpeg?w=700&q=90" >}}
+![Penemuan wahana di Kepulauan Selayar (2020)](https://akcdn.detik.net.id/community/media/visual/2020/12/28/benda-asing-mirip-rudal-dan-terpasang-kamera-ditemukan-di-laut-selayar-dok-istimewa_169.jpeg?w=700&q=90 "Penemuan wahana di Kepulauan Selayar (2020) Source: [Detik](https://news.detik.com/berita/d-5312598/benda-mirip-rudal-dan-terpasang-kamera-ditemukan-nelayan-di-laut-selayar)")
 
 Seorang nelayan bernama Saerudin (60) menemukan wahana mirip rudal dengan 2 buah sayap masing-masing panjangnya 50cm, ekor 18cm, antena belakang 93cm, dan panjang badan wahana 225cm. Enam hari setelah ditemukan, wahana ini diamankan oleh pihak TNI [^5].
 
 ### Desa Air Putih, Kepulauan Anambas, Kepulauan Riau (Januari 2021)
 
-{{<img caption="Penemuan wahana di Kepulauan Anambas (2021)"
-source="[Warta Kepri](https://wartakepri.co.id/2021/01/20/heboh-warga-desa-air-putih-anambas-temukan-benda-mirip-roket-pelacak/)"
-src="https://wartakepri.co.id/wp-content/uploads/2021/01/Roket-Pantai-Anambas.jpg" >}}
+![Penemuan wahana di Kepulauan Anambas (2021)](https://wartakepri.co.id/wp-content/uploads/2021/01/Roket-Pantai-Anambas.jpg "Penemuan wahana di Kepulauan Anambas (2021) Source: [Warta Kepri](https://wartakepri.co.id/2021/01/20/heboh-warga-desa-air-putih-anambas-temukan-benda-mirip-roket-pelacak/)")
 
 Warga Desa Air Putih, Siantan Timur, menemukan benda silinder biru di tepi pantai. Panjangnya 1.5 meter dan beratnya 25 kg. Salah satu ujungnya terbuka, dan ujung satunya memiliki baling-baling kecil empat, dengan plat logam berlabel aksara Mandarin [^61]. Wahana ini kemudian diamankan oleh aparat TNI setempat.
 
-{{<img caption="Huruf Mandarin yang terukir di wahana yang ditemukan di Kepulauan Anambas"
-source="[Kumparan](https://kumparan.com/kepripedia/warga-anambas-kepri-temukan-benda-mirip-rudal-bertulisan-china-1v1JZOGzftA/1)"
-src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_1024/v1611201046/k0r510ubnumjpyxkdttj.jpg" >}}
+![Huruf Mandarin yang terukir di wahana yang ditemukan di Kepulauan Anambas](https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_1024/v1611201046/k0r510ubnumjpyxkdttj.jpg "Huruf Mandarin yang terukir di wahana yang ditemukan di Kepulauan Anambas Source: [Kumparan](https://kumparan.com/kepripedia/warga-anambas-kepri-temukan-benda-mirip-rudal-bertulisan-china-1v1JZOGzftA/1)")
 
 ### Desa Mataru Selatan, Pulau Alor, Nusa Tenggara Timur (Maret 2022)
 
-{{<img caption="Penemuan wahana di Desa Mataru Selatan (2022)"
-source="[Kata NTT](https://www.katantt.com/artikel/44390/warga-di-alor-heboh-dengan-penemuan-benda-asing-mirip-bahan-peledak/)"
-src="https://www.katantt.com/webmin/images/posts/1/2022/2022-03-30/2383e51324efa1de66ac51bf18dbeb32_1.jpeg" >}}
+![Penemuan wahana di Desa Mataru Selatan (2022)](https://www.katantt.com/webmin/images/posts/1/2022/2022-03-30/2383e51324efa1de66ac51bf18dbeb32_1.jpeg "Penemuan wahana di Desa Mataru Selatan (2022) Source: [Kata NTT](https://www.katantt.com/artikel/44390/warga-di-alor-heboh-dengan-penemuan-benda-asing-mirip-bahan-peledak/)")
 
 Warga bernama Bernadus Kamata (42) menemukan wahana mirip rudal yang terbawa arus ke pesisir pantai Kalunan. Wahana ini panjangnya 2.5m dan terbuat dari plastik fiber padat. Wahana ini telah diamanakan oleh aparat TNI setempat [^6].
 
 ### Gili Trawangan, Lombok, Nusa Tenggara Barat (April 2026)
 
-{{<img caption="Penemuan wahana di pulau Gili Trawangan (2026)"
-source="[SCMP](https://www.scmp.com/week-asia/politics/article/3350349/chinese-drone-exposes-indonesias-insufficient-undersea-capabilities)"
-src="https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/04/16/520d0b5d-d27f-4257-80cf-d94a68e441cd_f845a592.jpg" >}}
+![Penemuan wahana di pulau Gili Trawangan (2026)](https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/04/16/520d0b5d-d27f-4257-80cf-d94a68e441cd_f845a592.jpg "Penemuan wahana di pulau Gili Trawangan (2026) Source: [SCMP](https://www.scmp.com/week-asia/politics/article/3350349/chinese-drone-exposes-indonesias-insufficient-undersea-capabilities)")
 
 
 Seorang nelayan bernama Ariyanto (38) menemukan wahana mirip UUV di perairan Selat Utara Trawangan, 10 mil dari pulau Gili Trawangan. Wahana ini panjangnya 3.8m, bentuknya berbeda dari penemuan-penemuan wahana sebelumnya. Di badan wahada tersebut terdapat tulisan "CSIC" dan tulisan dalam huruf mandarin. Saat ini wahana telah diamankan pihak TNI di Lanal Mataram [^7]. 
@@ -102,16 +86,13 @@ Dari keenam penemuan di atas, ada tiga jenis UUV yang bisa diidentifikasi: Under
 
 ### Sea Wing (Haiyi) Underwater Glider
 
-{{<img caption="UUV Sea Wing (Haiyi)"
-src="/blog/uuv-discoveries/haiyi.jpg" >}}
+![UUV Sea Wing (Haiyi)](/blog/uuv-discoveries/haiyi.jpg "UUV Sea Wing (Haiyi)")
 
 Tiga wahana pertama (2019--2020) diduga kuat merupakan UUV **Sea Wing (Haiyi)**, sebuah underwater glider yang dikembangkan oleh Shenyang Institute of Automation, Chinese Academy of Sciences. Ketiga wahana ini dapat diidentifikasikan dari tiga fitur yang sama persis: konfigurasi sensor di kepala wahana, posisi sayap di wahana, dan antena panjang di ekor wahana. Wahana kelima (2022) memiliki bentuk yang sangat menyerupai UUV jenis underwater glider namun tidak persis sama dengan bentuk UUV Sea Wing. Perbedaan bentuk terdapat di posisi sayap terlalu dekat dengan sisi ekornya, tidak seperti posisi sayap UUV Sea Wing yang lebih di tengah.
 
 Underwater glider dapat bergerak jarak jauh untuk mengumpulkan data bawah laut. Kemampuan menempuh jarak puluhan sampai ratusan kilometer Underwater glider tidak menggunakan propeller atau baling-baling untuk bergerak maju. UUV ini bergerak secara gliding dengan mengendalikan gaya apungnya. 
 
-{{<img caption="Gerakan <i>glide</i> untuk menggerakkan <i>underwater glider</i>"
-source="[SeaGlide](http://seaglide.org/about)"
-src="https://images.squarespace-cdn.com/content/v1/52f69916e4b0393d858e6f9f/1391897542872-AHSFKSCSSGJ9WF7VMAZ4/GliderMecnaicsOverview.png?format=2500w" >}}
+![Gerakan glide untuk menggerakkan underwater glider](https://images.squarespace-cdn.com/content/v1/52f69916e4b0393d858e6f9f/1391897542872-AHSFKSCSSGJ9WF7VMAZ4/GliderMecnaicsOverview.png?format=2500w "Gerakan <i>glide</i> untuk menggerakkan <i>underwater glider</i> Source: [SeaGlide](http://seaglide.org/about)")
 
 Gaya apung dapat dikendalikan menggunakan buoyancy engine, sebuah pompa yang memindahkan cairan dari penyimpanan internal wahana ke bladder di luar badan wahana. Saat bladder mengembang, volume wahana menjadi lebih besar dan massanya menjadi lebih ringan dari air, membuat wahana bergerak naik ke permukaan. Sebaliknya, saat bladder mengempis, wahana tenggelam. Kedua sayap wahana fungsinya mendorong wahana maju saat wahana sedang bergerak naik dan turun, persis seperti sayap pesawat terbang. Spesifikasi lengkap dari UUV Sea Wing adalah sebagai berikut [^107]:
 
@@ -128,15 +109,11 @@ Gaya apung dapat dikendalikan menggunakan buoyancy engine, sebuah pompa yang mem
 
 ### Profiling Float? (2021)
 
-{{<img caption="Terduga komponen-komponen dari wahana <i>Profiling Float</i> yang ditemukan di Pulau Anambas (2021)"
-source="[Covert Shores](https://www.hisutton.com/Object-found-on-Indonesian-beach.html)"
-src="https://www.hisutton.com/images/China-Sensor-Float-Indonesia-Jan19-2021.jpg" >}}
+![Terduga komponen-komponen dari wahana Profiling Float yang ditemukan di Pulau Anambas (2021)](https://www.hisutton.com/images/China-Sensor-Float-Indonesia-Jan19-2021.jpg "Terduga komponen-komponen dari wahana <i>Profiling Float</i> yang ditemukan di Pulau Anambas (2021) Source: [Covert Shores](https://www.hisutton.com/Object-found-on-Indonesian-beach.html)")
 
 Beberapa fitur di wahana yang ditemukan tahun 2021 memiliki kemiripan dengan wahana profiling float atau biasa dikenal dengan argo float [^9]. Profiling float adalah wahana yang mengumpulkan data bawah laut selama jangka panjang di suatu titik tertenty. Profiling float bergerak naik dan turun di bawah laut sambil mengumpulkan data di berbagai tingkat kedalaman. Wahana ini **tidak dapat bergerak maju** dengan sendirinya, ia hanya bisa bergerak mengikuti arus laut.
 
-{{<img caption="Cara kerja <i>Profiling Float</i>"
-source="[Argo](https://argo.ucsd.edu/how-do-floats-work/)"
-src="https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/06/float_cycle_1.png" >}}
+![Cara kerja Profiling Float](https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/06/float_cycle_1.png "Cara kerja <i>Profiling Float</i> Source: [Argo](https://argo.ucsd.edu/how-do-floats-work/)")
 
 Namun, tidak ditemukan model profiling float spesifik yang sama persis dengan wahana yang ditemukan di pulau Anambas. Terlebih lagi, ada beberapa fitur wahana yang tidak sesuai dengan desain profiling float pada umumnya. Pertama, wahana yang ditemukan menggunakan propeller di ujung bawahnya. Profiling float umumnya bergerak naik dan turun dalam air dengan mengendalikan keterapungannya menggunakan buoyancy engine (sama seperti underwater glider) bukan menggunakan propeller. Kedua, tidak ditemukan sensor-sensor pengumpulan data seperti sensor CTD di badan wahana yang ditemukan, berbeda dengan penemuan wahana UUV Sea Wing yang masih memiliki sensor utuh. 
 
@@ -144,15 +121,11 @@ Oleh karena itu, teori bahwa wahana wahana yang ditemukan di Kepulauan Anambas (
 
 ### Deep-Sea Real-Time Transmission Mooring System (2026)
 
-{{<img caption="Tampilan wahana <i>Deep-Sea Real-Time Transmission Mooring System</i> dari CSIC"
-source="[Qingdao Hishun Ocean Equipment Co., Ltd.](https://www.qdhisun.com/pd.jsp?fromColId=106&id=15)"
-src="/blog/uuv-discoveries/subbuoy.jpg" >}}
+![Tampilan wahana Deep-Sea Real-Time Transmission Mooring System dari CSIC](/blog/uuv-discoveries/subbuoy.jpg "Tampilan wahana <i>Deep-Sea Real-Time Transmission Mooring System</i> dari CSIC Source: [Qingdao Hishun Ocean Equipment Co., Ltd.](https://www.qdhisun.com/pd.jsp?fromColId=106&id=15)")
 
 Wahana yang ditemukan di pulai Gili Trawangan (2026) diidentifikasi sebagai Sub-buoy atau Deep-Sea Real-Time Transmission Mooring System yang dikembangkan oleh 710 / Yichang Research Institute, bagian dari China Shipbuilding Industry Corporation (CSIC). Wahana ini sudah diuji coba sejak 2016 oleh Institute of Oceanology, Chinese Academy of Sciences, dan waktu itu berhasil mentransmisikan data laut dalam secara real-time selama 190 hari dari Pasifik Barat [^10].
 
-{{<img caption="Diagram wahana Deep-Sea Real-Time Transmission Mooring System"
-source="Chen, S., Li, X. (2022). Underwater Information Sensing Technology. In: Cui, W., Fu, S., Hu, Z. (eds) Encyclopedia of Ocean Engineering."
-src="/blog/uuv-discoveries/subbuoy-diagram.png" >}}
+![Diagram wahana Deep-Sea Real-Time Transmission Mooring System](/blog/uuv-discoveries/subbuoy-diagram.png "Diagram wahana Deep-Sea Real-Time Transmission Mooring System Source: Chen, S., Li, X. (2022). Underwater Information Sensing Technology. In: Cui, W., Fu, S., Hu, Z. (eds) Encyclopedia of Ocean Engineering.")
 
 Sama seperti profiling float, wahana ini tidak bisa bergerak maju, namun wahana ini juga tidak bisa bergerak ke atas atau bawah. Wahana ini benar-benar **tidak bisa bergerak** dan harus dipasang secara fixed. Wahana hanya bisa ditambatkan ke dasar laut dengan anchor dan mooring line dengan daya tahan hingga 12 bulan. Wahana ini bisa beroperasi di kedalaman 4,000 meter dari permukaan laut, namun dapat ditambatkan di kedalaman 80--300m dari permukaan laut [^11].
 
@@ -160,10 +133,10 @@ Di wahana ini terdapat dua ADCP (300 kHz dan 75 kHz), satu CTD, dan satu sensor 
 
 ## Menelusuri Pola Penemuan UUV
 
-<iframe id="uuv-discoveries-map-indonesia" title="Peta Penemuan Terduga UUV Tiongkok di Indonesia 2019--2026" src="/uuv-discoveries-map-indonesia/?lang=id" style="width: 100%; height: clamp(350px, 35vh, 600px); border: none; border-radius: 8px; margin: 1rem 0;"></iframe>
-<p style="text-align: center; font-size: 0.9em; color: gray; margin-top: -1rem;">
-  Peta Penemuan Terduga UUV Tiongkok di Indonesia 2019–2026. Buka peta <i>full</i> di <a href="/uuv-discoveries-map-indonesia/?lang=id" target="_blank" rel="noopener noreferrer">sini.</a>
-</p>
+<figure class="map-embed">
+<iframe id="uuv-discoveries-map-indonesia" title="Peta Penemuan Terduga UUV Tiongkok di Indonesia 2019--2026" src="/uuv-discoveries-map-indonesia/?lang=id" loading="lazy"></iframe>
+<figcaption>Peta Penemuan Terduga UUV Tiongkok di Indonesia 2019–2026. Buka peta <i>full</i> di <a href="/uuv-discoveries-map-indonesia/?lang=id" target="_blank" rel="noopener noreferrer">sini.</a></figcaption>
+</figure>
 
 Ketika keenam lokasi penemuan UUV dipetakan, tidak terdapat pola yang langsung jelas terlihat. Namun, dengan mempertimbangkan jangkauan underwater glider Sea Wing (500km), terdapat pola besar yang dapat dilihat dari posisi penemuan UUV tersebut: Alur Laut Kepulauan Indonesia (ALKI). Spesifiknya, UUV ditemukan di sekitar tiga jalur ALKI: ALKI I, ALKI II, dan ALKI IIIA.
 
@@ -194,9 +167,7 @@ Apakah mungkin wahana ini diluncurkan dari kapal yang sedang bergerak? **Sangat 
 
 Meluncurkan UUV dari kapal jauh lebih sederhana dari meluncurkan UUV dari kapal selam. Peralatan Launch & Recovery System dapat dipasang di bagian belakang kapal untuk meluncurkan UUV dengan cepat. Dengan sistem ini, UUV dapat diluncurkan saat kapal melintas dengan lambat atau berhenti sejenak saat melewati ALKI.
 
-{{<img caption="Launch & Recovery System dari perusahaan HII yang digunakan untuk meluncurkan AUV/UUV REMUS."
-source="[Naval News](https://www.navalnews.com/naval-news/2026/01/hii-successfully-demonstrates-sea-launcher-ship-based-automated-launch-and-recovery-of-remus-auv/)"
-src="https://www.navalnews.com/wp-content/uploads/2026/01/hii-remus-scaled.png.webp" >}}
+![Launch & Recovery System dari perusahaan HII yang digunakan untuk meluncurkan AUV/UUV REMUS.](https://www.navalnews.com/wp-content/uploads/2026/01/hii-remus-scaled.png.webp "Launch & Recovery System dari perusahaan HII yang digunakan untuk meluncurkan AUV/UUV REMUS. Source: [Naval News](https://www.navalnews.com/naval-news/2026/01/hii-successfully-demonstrates-sea-launcher-ship-based-automated-launch-and-recovery-of-remus-auv/)")
 
 Maka, skenario yang memungkinkan adalah: kapal Tiongkok melintasi ALKI secara legal, lalu di tengah jalan, kapal tersebut melepas UUV Sea Wing ini. Wahana UUV lalu dibiarkan menjalankan misi dengan mandiri selama berhari-hari atau berminggu-minggu. Setelah selesai, UUV akan kembali ke permukaan untuk mentransmisikan data melalui satelit. Di permukaan, UUV bisa kembali dijemput oleh kapal atau dibiarkan hanyut terbawa arus laut.
 
@@ -218,9 +189,7 @@ Selain itu, jalur-jalur laut dalam ini merupakan koridor utama **Arus Lintas Ind
 
 Saat gelombang suara/akustik dari sonar kapal permukaan menabrak lapisan termoklin ini, suara akan membiaskan (refraction) melengkung ke bawah. Pembiasan ekstrem ini menciptakan fenomena yang disebut ***shadow zone*** sebuah area "titik buta" di kolom air tempat gelombang sonar permukaan sama sekali tidak bisa menjangkaunya [^14]. Di sinilah tempat paling aman bagi kapal selam untuk bermanuver sulit terdeteksi oleh sonar.
 
-{{<img caption="Visualisasi pembiasan gelombang sonar di <i>shadow zone</i> bawah laut."
-source="[Naval Gazing](https://www.navalgazing.net/Sound-in-the-Ocean)"
-src="https://www.navalgazing.net/attach/SurfaceDuct.png?v=1653056267.png" >}}
+![Visualisasi pembiasan gelombang sonar di shadow zone bawah laut](https://www.navalgazing.net/attach/SurfaceDuct.png?v=1653056267.png "Visualisasi pembiasan gelombang sonar di <i>shadow zone</i> bawah laut. Source: [Naval Gazing](https://www.navalgazing.net/Sound-in-the-Ocean)")
 
 Basically, the perfect place for a submarine to move undetected (not like they're easily detectable to begin with).
 

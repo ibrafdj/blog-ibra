@@ -18,8 +18,7 @@ Ribuan kata bisa kutuliskan untuk menjawab pertanyaan tersebut. Tapi saat berpik
 
 ## Altruis
 
-{{<img caption="Zahra menyusuri kampung kota di Jakarta"
-src="images/zahra_kampung.jpg" >}}
+![Zahra menyusuri kampung kota di Jakarta](images/zahra_kampung.jpg "Zahra menyusuri kampung kota di Jakarta")
 
 Aku percaya manusia adalah mahluk yang egois. Secara sadar maupun tidak sadar, kita memiliki kebutuhan untuk bertahan hidup. Di lain sisi, jumlah sumber daya di dunia sangatlah terbatas. Maka, kita pasti cenderung mementingkan kebutuhan diri (egois) dibanding kebutuhan bersama (altruis).
 
@@ -41,8 +40,7 @@ Bagiku, Zahra adalah "jendela" untuk melihat dunia dari sudut pandangnya. Jendel
 
 ## Idealis
 
-{{<img caption="Zahra berunjuk rasa mendukung pencabutan Pergub DKI 207/2016 tentang Penertiban Pemakaian / Penguasaan Tanah Tanpa Izin yang Berhak"
-src="images/zahra_pidato_2.jpg" >}}
+![Zahra berunjuk rasa mendukung pencabutan Pergub DKI 207/2016 tentang Penertiban Pemakaian / Penguasaan Tanah Tanpa Izin yang Berhak](images/zahra_pidato_2.jpg "Zahra berunjuk rasa mendukung pencabutan Pergub DKI 207/2016 tentang Penertiban Pemakaian / Penguasaan Tanah Tanpa Izin yang Berhak")
 
 Empati dan kerendahan hati akan memijakkan kita ke bumi, namun ambisi dan dedikasi juga diperlukan untuk menggapai bintang di angkasa.
 
@@ -54,8 +52,7 @@ Visi tersebut tidak akan pernah terealisasikan jika Zahra tidak memiliki idealis
 
 Di saat banyak orang lain ragu, Zahra berani mengambil risiko dan mengorbankan banyak hal demi mencapai tujuannya. Terutama saat ia bekerja di suatu NGO tata kota di Jakarta setelah lulus S1. Dengan pendapatan yang tidak sebanding, ia rela menghabiskan pagi sampai malamnya menelusuri tiap sudut kampung kota di Jakarta dengan kondisi lingkungan dan ekonomi yang sangat beragam. Semua hal ini ia perjuangkan demi bisa membersamai advokasi hak-hak warga serta penataan wilayah kampung mereka.
 
-{{<img caption="Wisuda Zahra dari program MSc Social Development Practice di University College London (UCL)"
-src="images/zahra_wisuda.jpg" >}}
+![Wisuda Zahra dari program MSc Social Development Practice di University College London (UCL)](images/zahra_wisuda.jpg "Wisuda Zahra dari program MSc Social Development Practice di University College London (UCL)")
 
 Setelah lulus kuliah *MSc Social Development Practice* di University College London (UCL) dengan beasiswa penuh dari negara, ia sekarang mulai merintis karir sebagai seorang akademisi. Memilih untuk memperjuangkan visinya sebagai akademisi adalah jalur yang sulit namun cocok untuk Zahra. Isu-isu rendahnya kesejahteraan dosen dan kurangnya kajian akademis dalam perumusan kebijikan akan menjadi hambatan besar perjuangan di jalur akademisi. Namun di lain sisi, kebebasan akademik menjamin Zahra bisa mengkaji dan menentukan siakp tentang isu-isu perumahan secara objektif, ilmiah, dan independen.  
 
@@ -76,7 +73,7 @@ Thus, I will do my part. \
 I will make sure Zahra gets to stand on the biggest stage in the world. \
 So that many others will follow in her footsteps.*
 
-{{<img src="images/zahra_ibra.JPG" >}}
+![zahra ibra](images/zahra_ibra.JPG)
 
 *With love*, \
 Ibrahim Fadhil Djauhari

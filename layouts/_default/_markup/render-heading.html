@@ -1,0 +1,7 @@
+{{- /* Headings keep Hugo's ids (so existing #anchors still work) and pass through Markdown
+       attributes, e.g. ## Sea Wing glider {data-short="Sea Wing"} for a shorter contents label later. */ -}}
+<h{{ .Level }} id="{{ .Anchor }}"
+  {{- range $k, $v := .Attributes }}{{ if ne $k "id" }} {{ $k }}="{{ $v }}"{{ end }}{{ end }}>
+  {{- .Text -}}
+</h{{ .Level }}>
+{{- /* chomp */ -}}

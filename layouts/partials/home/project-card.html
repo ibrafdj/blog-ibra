@@ -1,0 +1,15 @@
+{{- $p := . }}
+{{- $g := $p.Params.gallery | default slice }}
+<article class="card on-sky pcard">
+  {{- with $g }}
+  <div class="thumbs{{ if eq (len .) 1 }} one{{ end }}">
+    {{- range first 2 . }}{{ $it := . }}{{ with $p.Resources.Get .src }}{{ partial "pic.html" (dict "res" . "alt" $it.alt "width" 560) }}{{ end }}{{ end }}
+  </div>
+  {{- end }}
+  <div class="body">
+    <h3>{{ $p.Params.landing.title | default $p.Title }}</h3>
+    <p>{{ $p.Params.landing.summary | default $p.Description }}</p>
+    {{ partial "home/outputs.html" $p.Params.outputs }}
+    <a class="more" href="{{ $p.RelPermalink }}">{{ $p.Params.landing.more | default "Read more" }}<span class="visually-hidden">: {{ $p.Title }}</span></a>
+  </div>
+</article>

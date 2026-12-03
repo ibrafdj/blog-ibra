@@ -1,0 +1,33 @@
+{{- /* The featured project: video still (a YouTube link once front matter video is set),
+       three thumbnails, three fact tiles, outputs. */ -}}
+{{- $p := . }}
+{{- $g := $p.Params.gallery | default slice }}
+<article class="card on-sky feature">
+  <div class="media">
+    {{- with index $g 0 }}
+      {{- with $p.Resources.Get .src }}
+        {{- $img := partial "pic.html" (dict "res" . "alt" (index $g 0).alt "width" 600) }}
+        {{- if partial "is-set.html" $p.Params.video }}
+    <a class="video" href="{{ $p.Params.video }}" aria-label="Watch the sea trial video on YouTube">{{ $img }}<span class="play"><i></i>Watch the sea trial</span></a>
+        {{- else }}
+    <div class="still">{{ $img }}{{ partial "todo.html" "YouTube link" }}</div>
+        {{- end }}
+      {{- end }}
+    {{- end }}
+    {{- if gt (len $g) 1 }}
+    <div class="thumbs3">
+      {{- range after 1 $g }}{{ $it := . }}{{ with $p.Resources.Get .src }}{{ partial "pic.html" (dict "res" . "alt" $it.alt "width" 200) }}{{ end }}{{ end }}
+    </div>
+    {{- end }}
+  </div>
+  <div class="f-copy">
+    <h3><a href="{{ $p.RelPermalink }}">{{ $p.Params.landing.title | default $p.Title }}</a></h3>
+    <p class="summary">{{ $p.Params.landing.summary | default $p.Description }}</p>
+    {{- with $p.Params.facts }}
+    <div class="facts">
+      {{- range . }}<div><b>{{ .value }}</b><span>{{ .label }}</span></div>{{ end }}
+    </div>
+    {{- end }}
+    {{ partial "home/outputs.html" $p.Params.outputs }}
+  </div>
+</article>
