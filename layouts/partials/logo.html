@@ -1,6 +1,6 @@
 {{- /* Logo lockup: the mark (inlined from assets/brand/logo/mark.svg) + the ıbrafdj wordmark with the amber dot.
        The surrounding link carries the accessible name, so the SVG is hidden from screen readers. */ -}}
 {{- with resources.Get "brand/logo/mark.svg" -}}
-{{- .Content | replaceRE `<\?xml[^>]*>` "" | replaceRE `<title>.*?</title>` "" | replaceRE ` width="100" height="100"` "" | replaceRE `id="c"` `id="ibra-mark-clip"` | replaceRE `url\(#c\)` `url(#ibra-mark-clip)` | replaceRE `<svg ` `<svg aria-hidden="true" focusable="false" ` | safeHTML -}}
+{{- .Content | replaceRE `<\?xml[^>]*>` "" | replaceRE `<title>.*?</title>` "" | replaceRE `(<svg[^>]*?) width="100" height="100"` "$1" | replaceRE `id="c"` `id="ibra-mark-clip"` | replaceRE `url\(#c\)` `url(#ibra-mark-clip)` | replaceRE `<svg ` `<svg aria-hidden="true" focusable="false" ` | safeHTML -}}
 {{- end -}}
 <span class="wm"><span class="di">ı<b></b></span>brafdj</span>

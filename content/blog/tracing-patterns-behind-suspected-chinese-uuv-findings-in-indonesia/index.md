@@ -19,7 +19,7 @@ Four years ago, when I applied for the Indonesia Endowment Fund for Education Ag
 
 ![Excerpt from my application essay for the LPDP master's scholarship (2022)](/blog/uuv-discoveries/essay_lpdp_2022.png "Excerpt from my application essay for the LPDP master's scholarship (2022)")
 
-Fast forward four years later, to three weeks ago. On Monday, April 6, 2026, a device suspected to be a Chinese Autonomous/Unmanned Underwater Vehicle (AUV/UUV) was discovered off the island of Gili Trawangan, Lombok.
+Fast forward four years later, to three weeks ago. On Monday, April 6, 2026, a device suspected to be a Chinese-made Autonomous/Unmanned Underwater Vehicle (AUV/UUV) was discovered off the island of Gili Trawangan, Lombok.
 
 With this latest case, six such devices have now been found in Indonesia since 2019 (Yes, turns out I missed some when I wrote my LPDP essay back then). One or two might be a coincidence. But when it happens six times, can we really be sure there's no pattern behind it?
 
@@ -148,7 +148,7 @@ The ALKI regulations are established under Government Regulation No. 37 of 2002,
 
 There are conditions, however. Ships transiting through ALKI must maintain continuous and expeditious transit, may not stop except in emergencies, and must not deviate significantly from the lane's axis (no more than 25 nautical miles or 10% of the distance to the nearest island boundary).
 
-In other words, Chinese ships actually have a legal right to transit through ALKI. This fact is highly relevant to the pattern of UUV discoveries we see.
+In other words, Chinese-flagged ships actually have a legal right to transit through ALKI. This fact is highly relevant to the pattern of UUV discoveries we see.
 
 ### Potential Underwater Glider Launch Locations
 
@@ -197,7 +197,7 @@ So what valuable data can be obtained from devices placed in these strategic wat
 
 ## Conclusion
 
-Over the past seven years, at least six suspected Chinese UUVs have been found within 18–385 km of ALKI routes I, II, and IIIA. All UUVs were discovered by fishermen near island coastlines and/or near the sea surface.
+Over the past seven years, at least six suspected Chinese-made UUVs have been found within 18–385 km of ALKI routes I, II, and IIIA. All UUVs were discovered by fishermen near island coastlines and/or near the sea surface.
 
 Analysis of the UUV types reveals that:
 
