@@ -161,6 +161,7 @@ a { color: var(--ibra-link-on-sea); text-underline-offset: 3px; }
   --ground-link: var(--ibra-link-on-sea);
   --ibra-hl-bg: var(--ibra-hl-on-dark-bg);
   --ibra-hl-ink: var(--ibra-hl-on-dark-ink);
+  --ibra-dot-ring: none; /* dark ground: no ring round the wordmark and URL dots */
 }
 .on-seabed {
   background: var(--ibra-ground-seabed);
@@ -169,6 +170,7 @@ a { color: var(--ibra-link-on-sea); text-underline-offset: 3px; }
   --ground-link: var(--ibra-on-seabed-strong);
   --ibra-hl-bg: var(--ibra-hl-on-dark-bg);
   --ibra-hl-ink: var(--ibra-hl-on-dark-ink);
+  --ibra-dot-ring: none; /* dark ground: no ring round the wordmark and URL dots */
 }
 .on-sky a, .on-sea a, .on-seabed a { color: var(--ground-link); }
 .muted { color: var(--ground-muted); }
